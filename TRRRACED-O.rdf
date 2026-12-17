@@ -1,0 +1,1533 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="https://www.w3id.org/TRRRACED-O#"
+     xml:base="https://www.w3id.org/TRRRACED-O"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:bibo="http://purl.org/ontology/bibo/"
+     xmlns:foaf="http://xmlns.com/foaf/0.1/"
+     xmlns:qudt="http://qudt.org/schema/qudt/"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+     xmlns:time="http://www.w3.org/2006/time#"
+     xmlns:vaem="http://www.linkedmodel.org/schema/vaem#"
+     xmlns:vann="http://purl.org/vocab/vann/"
+     xmlns:dtype="http://www.linkedmodel.org/schema/dtype#"
+     xmlns:terms="http://purl.org/dc/terms/"
+     xmlns:schema="http://schema.org/"
+     xmlns:wisdom="https://burbachs.github.io/WISDOM/wisdom.owl#">
+    <owl:Ontology rdf:about="https://www.w3id.org/TRRRACED-O">
+        <owl:versionIRI rdf:resource="https://www.w3id.org/TRRRACED-O/1.0"/>
+        <owl:imports rdf:resource="https://burbachs.github.io/WISDOM/documentation/ontology.ttl"/>
+        <terms:abstract xml:lang="en">Ontology for stress experiments, sessions, interventions, annotations and sensor data.</terms:abstract>
+        <terms:author rdf:resource="https://orcid.org/0000-0003-3458-4748"/>
+        <terms:author rdf:resource="https://orcid.org/0009-0004-0088-8633"/>
+        <terms:author rdf:resource="https://orcid.org/0009-0009-5585-2183"/>
+        <terms:contributor rdf:resource="https://orcid.org/0000-0003-3458-4748"/>
+        <terms:contributor rdf:resource="https://orcid.org/0009-0004-0088-8633"/>
+        <terms:contributor rdf:resource="https://orcid.org/0009-0009-5585-2183"/>
+        <terms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-10-06</terms:created>
+        <terms:creator rdf:resource="https://orcid.org/0000-0003-3458-4748"/>
+        <terms:creator rdf:resource="https://orcid.org/0009-0004-0088-8633"/>
+        <terms:creator rdf:resource="https://orcid.org/0009-0009-5585-2183"/>
+        <terms:description xml:lang="en">Vocabulary for configuring experiments and capturing temporally structured stress annotations and observations.</terms:description>
+        <terms:license rdf:resource="https://creativecommons.org/licenses/by-nc-sa/4.0/"/>
+        <terms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-11-13</terms:modified>
+        <terms:subject xml:lang="en">Experiment, Stress</terms:subject>
+        <terms:title xml:lang="en">TRRRACED-O</terms:title>
+        <vann:preferredNamespacePrefix>stress</vann:preferredNamespacePrefix>
+        <vann:preferredNamespaceUri>https://www.w3id.org/TRRRACED-O#</vann:preferredNamespaceUri>
+        <schema:codeRepository rdf:resource="https://github.com/doernern/TRRRACED-O/"/>
+        <rdfs:comment xml:lang="en">Ontology for studies, protocols, timed interventions, human annotations, self-reports and sensor recordings.</rdfs:comment>
+        <rdfs:label xml:lang="en">TRRRACED-O</rdfs:label>
+        <owl:versionInfo>1.0</owl:versionInfo>
+        <skos:altLabel xml:lang="en">TRRRACED-O</skos:altLabel>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://purl.org/dc/terms/abstract -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/abstract"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/author -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/author"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/contributor -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/contributor"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/created -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/created"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/creator -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/creator"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/description -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/description"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/identifier -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/identifier"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/license -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/license"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/modified -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/modified"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/references -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/references"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/subject -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/subject"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/title -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/title"/>
+    
+
+
+    <!-- http://schema.org/codeRepository -->
+
+    <owl:AnnotationProperty rdf:about="http://schema.org/codeRepository"/>
+    
+
+
+    <!-- http://www.w3.org/2004/02/skos/core#altLabel -->
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#altLabel"/>
+    
+
+
+    <!-- http://xmlns.com/foaf/0.1/homepage -->
+
+    <owl:AnnotationProperty rdf:about="http://xmlns.com/foaf/0.1/homepage"/>
+    
+
+
+    <!-- http://xmlns.com/foaf/0.1/mbox -->
+
+    <owl:AnnotationProperty rdf:about="http://xmlns.com/foaf/0.1/mbox"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.w3.org/ns/sosa/hasMember -->
+
+    <owl:ObjectProperty rdf:about="http://www.w3.org/ns/sosa/hasMember"/>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#activeIntervention -->
+
+    <owl:ObjectProperty rdf:about="https://www.w3id.org/TRRRACED-O#activeIntervention">
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#ExperimentalSession"/>
+        <rdfs:range rdf:resource="https://www.w3id.org/TRRRACED-O#Intervention"/>
+        <rdfs:comment xml:lang="en">Currently running intervention in a session, if any.</rdfs:comment>
+        <rdfs:label xml:lang="en">active intervention</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#actualSamplingFrequency -->
+
+    <owl:ObjectProperty rdf:about="https://www.w3id.org/TRRRACED-O#actualSamplingFrequency">
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#SignalRecording"/>
+        <rdfs:range rdf:resource="http://qudt.org/schema/qudt/QuantityValue"/>
+        <rdfs:comment xml:lang="en">Effective sampling frequency of an individual signal recording, if different from a sensor&apos;s configured sampling frequency.</rdfs:comment>
+        <rdfs:label xml:lang="en">actual sampling frequency</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#administersInstrument -->
+
+    <owl:ObjectProperty rdf:about="https://www.w3id.org/TRRRACED-O#administersInstrument">
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#Intervention"/>
+        <rdfs:range rdf:resource="https://www.w3id.org/TRRRACED-O#SelfReportInstrument"/>
+        <rdfs:comment xml:lang="en">Identifies the self-report instrument used in a self-report-kind intervention.</rdfs:comment>
+        <rdfs:label xml:lang="en">administers instrument</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#annotationType -->
+
+    <owl:ObjectProperty rdf:about="https://www.w3id.org/TRRRACED-O#annotationType">
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#AnnotationRecording"/>
+        <rdfs:range rdf:resource="https://www.w3id.org/TRRRACED-O#AnnotationType"/>
+        <rdfs:comment xml:lang="en">Classifies an annotation as exactly one of the controlled values Comment or Posture.</rdfs:comment>
+        <rdfs:label xml:lang="en">annotation type</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#assessesIntervention -->
+
+    <owl:ObjectProperty rdf:about="https://www.w3id.org/TRRRACED-O#assessesIntervention">
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#SelfReport"/>
+        <rdfs:range rdf:resource="https://www.w3id.org/TRRRACED-O#Intervention"/>
+        <rdfs:comment xml:lang="en">Relates a completed self-report to the intervention it assesses.</rdfs:comment>
+        <rdfs:label xml:lang="en">assesses intervention</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#baselineSelfReportInstrument -->
+
+    <owl:ObjectProperty rdf:about="https://www.w3id.org/TRRRACED-O#baselineSelfReportInstrument">
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#StudyProtocol"/>
+        <rdfs:range rdf:resource="https://www.w3id.org/TRRRACED-O#SelfReportInstrument"/>
+        <rdfs:label xml:lang="en">baseline self-report instrument</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#bodyHeight -->
+
+    <owl:ObjectProperty rdf:about="https://www.w3id.org/TRRRACED-O#bodyHeight">
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#Participant"/>
+        <rdfs:range rdf:resource="http://qudt.org/schema/qudt/QuantityValue"/>
+        <rdfs:comment xml:lang="en">Participant body height as a numeric QUDT value with a unit (for example unit:CentiM).</rdfs:comment>
+        <rdfs:label xml:lang="en">body height</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#bodyMass -->
+
+    <owl:ObjectProperty rdf:about="https://www.w3id.org/TRRRACED-O#bodyMass">
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#Participant"/>
+        <rdfs:range rdf:resource="http://qudt.org/schema/qudt/QuantityValue"/>
+        <rdfs:comment xml:lang="en">Participant body mass as a numeric QUDT value with a unit (for example unit:KiloGM).</rdfs:comment>
+        <rdfs:label xml:lang="en">body mass</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#definesStimulus -->
+
+    <owl:ObjectProperty rdf:about="https://www.w3id.org/TRRRACED-O#definesStimulus">
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#StudyProtocol"/>
+        <rdfs:range rdf:resource="https://www.w3id.org/TRRRACED-O#Stimulus"/>
+        <rdfs:comment xml:lang="en">Associates a study protocol with a reusable stimulus definition.</rdfs:comment>
+        <rdfs:label xml:lang="en">defines stimulus</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#followsInTimeline -->
+
+    <owl:ObjectProperty rdf:about="https://www.w3id.org/TRRRACED-O#followsInTimeline">
+        <owl:inverseOf rdf:resource="https://www.w3id.org/TRRRACED-O#precedesInTimeline"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#TimelineEvent"/>
+        <rdfs:range rdf:resource="https://www.w3id.org/TRRRACED-O#TimelineEvent"/>
+        <rdfs:comment xml:lang="en">Later in the total timeline order of one session, irrespective of interval overlap.</rdfs:comment>
+        <rdfs:label xml:lang="en">follows in timeline</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#hasAnnotation -->
+
+    <owl:ObjectProperty rdf:about="https://www.w3id.org/TRRRACED-O#hasAnnotation">
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#Intervention"/>
+        <rdfs:range rdf:resource="https://www.w3id.org/TRRRACED-O#AnnotationRecording"/>
+        <rdfs:comment xml:lang="en">Associates an intervention with an annotation made during it.</rdfs:comment>
+        <rdfs:label xml:lang="en">has annotation</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#hasAnnotationRecording -->
+
+    <owl:ObjectProperty rdf:about="https://www.w3id.org/TRRRACED-O#hasAnnotationRecording">
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#ExperimentalSession"/>
+        <rdfs:range rdf:resource="https://www.w3id.org/TRRRACED-O#AnnotationRecording"/>
+        <rdfs:comment xml:lang="en">Links a session to all its annotations, including comments entered after completion.</rdfs:comment>
+        <rdfs:label xml:lang="en">has annotation recording</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#hasEthicalReview -->
+
+    <owl:ObjectProperty rdf:about="https://www.w3id.org/TRRRACED-O#hasEthicalReview">
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#ExperimentalSession"/>
+        <rdfs:range rdf:resource="https://www.w3id.org/TRRRACED-O#EthicalReview"/>
+        <rdfs:comment xml:lang="en">Associates an experimental session with its applicable ethical review.</rdfs:comment>
+        <rdfs:label xml:lang="en">has ethical review</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#hasExperimentalSession -->
+
+    <owl:ObjectProperty rdf:about="https://www.w3id.org/TRRRACED-O#hasExperimentalSession">
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#StudyProtocol"/>
+        <rdfs:range rdf:resource="https://www.w3id.org/TRRRACED-O#ExperimentalSession"/>
+        <rdfs:comment xml:lang="en">Links a study protocol to the sessions conducted under it.</rdfs:comment>
+        <rdfs:label xml:lang="en">has experimental session</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#hasIntervention -->
+
+    <owl:ObjectProperty rdf:about="https://www.w3id.org/TRRRACED-O#hasIntervention">
+        <owl:inverseOf rdf:resource="https://www.w3id.org/TRRRACED-O#occursInSession"/>
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#ExperimentalSession"/>
+        <rdfs:range rdf:resource="https://www.w3id.org/TRRRACED-O#Intervention"/>
+        <rdfs:comment xml:lang="en">Connects an experimental session with an individually timed intervention.</rdfs:comment>
+        <rdfs:label xml:lang="en">has intervention</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#hasInterventionKind -->
+
+    <owl:ObjectProperty rdf:about="https://www.w3id.org/TRRRACED-O#hasInterventionKind">
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#Intervention"/>
+        <rdfs:range rdf:resource="https://www.w3id.org/TRRRACED-O#InterventionKind"/>
+        <rdfs:comment xml:lang="en">Indicates the baseline, introduction, stimulus, self-report, rest or recovery kind of an intervention.</rdfs:comment>
+        <rdfs:label xml:lang="en">has intervention kind</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#hasParticipant -->
+
+    <owl:ObjectProperty rdf:about="https://www.w3id.org/TRRRACED-O#hasParticipant">
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#ExperimentalSession"/>
+        <rdfs:range rdf:resource="https://www.w3id.org/TRRRACED-O#Participant"/>
+        <rdfs:comment xml:lang="en">Identifies the participant enrolled in an experimental session.</rdfs:comment>
+        <rdfs:label xml:lang="en">has participant</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#hasQuestionnaireItem -->
+
+    <owl:ObjectProperty rdf:about="https://www.w3id.org/TRRRACED-O#hasQuestionnaireItem">
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#SelfReportInstrument"/>
+        <rdfs:range rdf:resource="https://www.w3id.org/TRRRACED-O#QuestionnaireItem"/>
+        <rdfs:comment xml:lang="en">Links a reusable self-report instrument to its individual questionnaire items, when these are modeled.</rdfs:comment>
+        <rdfs:label xml:lang="en">has questionnaire item</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#hasResponse -->
+
+    <owl:ObjectProperty rdf:about="https://www.w3id.org/TRRRACED-O#hasResponse">
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#SelfReport"/>
+        <rdfs:range rdf:resource="https://www.w3id.org/TRRRACED-O#SelfReportResponse"/>
+        <rdfs:comment xml:lang="en">Links a completed self-report to its individual questionnaire responses.</rdfs:comment>
+        <rdfs:label xml:lang="en">has response</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#hasSelfReport -->
+
+    <owl:ObjectProperty rdf:about="https://www.w3id.org/TRRRACED-O#hasSelfReport">
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#ExperimentalSession"/>
+        <rdfs:range rdf:resource="https://www.w3id.org/TRRRACED-O#SelfReport"/>
+        <rdfs:comment xml:lang="en">Associates an experimental session with actual self-report records, not catalog definitions.</rdfs:comment>
+        <rdfs:label xml:lang="en">has self-report</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#hasSessionDeployment -->
+
+    <owl:ObjectProperty rdf:about="https://www.w3id.org/TRRRACED-O#hasSessionDeployment">
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#ExperimentalSession"/>
+        <rdfs:range rdf:resource="https://www.w3id.org/TRRRACED-O#SensorDeployment"/>
+        <rdfs:comment xml:lang="en">Relates a participant session to actual deployed SOSA sensors and devices when deployment details are recorded.</rdfs:comment>
+        <rdfs:label xml:lang="en">has session deployment</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#hasSessionStatus -->
+
+    <owl:ObjectProperty rdf:about="https://www.w3id.org/TRRRACED-O#hasSessionStatus">
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#ExperimentalSession"/>
+        <rdfs:range rdf:resource="https://www.w3id.org/TRRRACED-O#SessionStatus"/>
+        <rdfs:comment xml:lang="en">Stores the session lifecycle state: ready, in progress or complete.</rdfs:comment>
+        <rdfs:label xml:lang="en">has session status</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#hasSignalRecording -->
+
+    <owl:ObjectProperty rdf:about="https://www.w3id.org/TRRRACED-O#hasSignalRecording">
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#ExperimentalSession"/>
+        <rdfs:range rdf:resource="https://www.w3id.org/TRRRACED-O#SignalRecording"/>
+        <rdfs:comment xml:lang="en">Links a participant session to an imported or recorded sensor observation collection.</rdfs:comment>
+        <rdfs:label xml:lang="en">has signal recording</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#hasStimulusCycle -->
+
+    <owl:ObjectProperty rdf:about="https://www.w3id.org/TRRRACED-O#hasStimulusCycle">
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#ExperimentalSession"/>
+        <rdfs:range rdf:resource="https://www.w3id.org/TRRRACED-O#StimulusCycle"/>
+        <rdfs:comment xml:lang="en">Connects an experimental session with a repeatable stimulus cycle.</rdfs:comment>
+        <rdfs:label xml:lang="en">has stimulus cycle</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#hasStimulusReportLink -->
+
+    <owl:ObjectProperty rdf:about="https://www.w3id.org/TRRRACED-O#hasStimulusReportLink">
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#StudyProtocol"/>
+        <rdfs:range rdf:resource="https://www.w3id.org/TRRRACED-O#StimulusReportLink"/>
+        <rdfs:comment xml:lang="en">Stores the experiment-specific stimulus/self-report many-to-many associations.</rdfs:comment>
+        <rdfs:label xml:lang="en">has stimulus-to-report link</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#hasStudyProtocol -->
+
+    <owl:ObjectProperty rdf:about="https://www.w3id.org/TRRRACED-O#hasStudyProtocol">
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#Study"/>
+        <rdfs:range rdf:resource="https://www.w3id.org/TRRRACED-O#StudyProtocol"/>
+        <rdfs:comment xml:lang="en">Associates a study with its configured protocol.</rdfs:comment>
+        <rdfs:label xml:lang="en">has study protocol</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#hasSupervisor -->
+
+    <owl:ObjectProperty rdf:about="https://www.w3id.org/TRRRACED-O#hasSupervisor">
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#ExperimentalSession"/>
+        <rdfs:range rdf:resource="https://www.w3id.org/TRRRACED-O#Supervisor"/>
+        <rdfs:comment xml:lang="en">Identifies the person supervising a participant session.</rdfs:comment>
+        <rdfs:label xml:lang="en">has supervisor</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#hasTimeInterval -->
+
+    <owl:ObjectProperty rdf:about="https://www.w3id.org/TRRRACED-O#hasTimeInterval">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2006/time#hasTime"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2006/time#Interval"/>
+        <rdfs:comment xml:lang="en">Links a session, intervention, posture annotation or signal recording to an OWL-Time interval.</rdfs:comment>
+        <rdfs:label xml:lang="en">has time interval</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#inStimulusCycle -->
+
+    <owl:ObjectProperty rdf:about="https://www.w3id.org/TRRRACED-O#inStimulusCycle">
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#Intervention"/>
+        <rdfs:range rdf:resource="https://www.w3id.org/TRRRACED-O#StimulusCycle"/>
+        <rdfs:comment xml:lang="en">Groups an introduction, stimulus, self-report or rest intervention into a repeatable cycle.</rdfs:comment>
+        <rdfs:label xml:lang="en">in stimulus cycle</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#isAppliedTo -->
+
+    <owl:ObjectProperty rdf:about="https://www.w3id.org/TRRRACED-O#isAppliedTo">
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#Intervention"/>
+        <rdfs:range rdf:resource="https://www.w3id.org/TRRRACED-O#Participant"/>
+        <rdfs:comment xml:lang="en">Relates an intervention to the participant to whom it was applied.</rdfs:comment>
+        <rdfs:label xml:lang="en">is applied to</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#linkInstrument -->
+
+    <owl:ObjectProperty rdf:about="https://www.w3id.org/TRRRACED-O#linkInstrument">
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#StimulusReportLink"/>
+        <rdfs:range rdf:resource="https://www.w3id.org/TRRRACED-O#SelfReportInstrument"/>
+        <rdfs:comment xml:lang="en">Specifies the self-report instrument on one experiment-specific link.</rdfs:comment>
+        <rdfs:label xml:lang="en">link instrument</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#linkStimulus -->
+
+    <owl:ObjectProperty rdf:about="https://www.w3id.org/TRRRACED-O#linkStimulus">
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#StimulusReportLink"/>
+        <rdfs:range rdf:resource="https://www.w3id.org/TRRRACED-O#Stimulus"/>
+        <rdfs:comment xml:lang="en">Identifies the stimulus definition associated with a self-report instrument in a study protocol.</rdfs:comment>
+        <rdfs:label xml:lang="en">link stimulus</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#nextInTimeline -->
+
+    <owl:ObjectProperty rdf:about="https://www.w3id.org/TRRRACED-O#nextInTimeline">
+        <rdfs:subPropertyOf rdf:resource="https://www.w3id.org/TRRRACED-O#precedesInTimeline"/>
+        <owl:inverseOf rdf:resource="https://www.w3id.org/TRRRACED-O#previousInTimeline"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#TimelineEvent"/>
+        <rdfs:range rdf:resource="https://www.w3id.org/TRRRACED-O#TimelineEvent"/>
+        <rdfs:comment xml:lang="en">Immediately following timestamped record in the same session ordered by start time, breaking equal-time ties lexically by record IRI. Does not imply time:before or non-overlap.</rdfs:comment>
+        <rdfs:label xml:lang="en">next in timeline</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#occursInSession -->
+
+    <owl:ObjectProperty rdf:about="https://www.w3id.org/TRRRACED-O#occursInSession">
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#Intervention"/>
+        <rdfs:range rdf:resource="https://www.w3id.org/TRRRACED-O#ExperimentalSession"/>
+        <rdfs:comment xml:lang="en">Relates an intervention to the session in which it occurs.</rdfs:comment>
+        <rdfs:label xml:lang="en">occurs in session</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#offersSelfReportInstrument -->
+
+    <owl:ObjectProperty rdf:about="https://www.w3id.org/TRRRACED-O#offersSelfReportInstrument">
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#StudyProtocol"/>
+        <rdfs:range rdf:resource="https://www.w3id.org/TRRRACED-O#SelfReportInstrument"/>
+        <rdfs:comment xml:lang="en">Assigns a reusable self-report instrument to a specific experiment protocol.</rdfs:comment>
+        <rdfs:label xml:lang="en">offers self-report instrument</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#postureValue -->
+
+    <owl:ObjectProperty rdf:about="https://www.w3id.org/TRRRACED-O#postureValue">
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#PostureAnnotation"/>
+        <rdfs:range rdf:resource="https://www.w3id.org/TRRRACED-O#PostureValue"/>
+        <rdfs:comment xml:lang="en">Records sitting, walking or standing for a posture-annotation interval.</rdfs:comment>
+        <rdfs:label xml:lang="en">posture value</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#precedesInTimeline -->
+
+    <owl:ObjectProperty rdf:about="https://www.w3id.org/TRRRACED-O#precedesInTimeline">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#TimelineEvent"/>
+        <rdfs:range rdf:resource="https://www.w3id.org/TRRRACED-O#TimelineEvent"/>
+        <rdfs:comment xml:lang="en">Earlier in the total timeline order of one session (timestamp with IRI tie-break), including when intervals overlap. This is not time:before.</rdfs:comment>
+        <rdfs:label xml:lang="en">precedes in timeline</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#previousInTimeline -->
+
+    <owl:ObjectProperty rdf:about="https://www.w3id.org/TRRRACED-O#previousInTimeline">
+        <rdfs:subPropertyOf rdf:resource="https://www.w3id.org/TRRRACED-O#followsInTimeline"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#TimelineEvent"/>
+        <rdfs:range rdf:resource="https://www.w3id.org/TRRRACED-O#TimelineEvent"/>
+        <rdfs:comment xml:lang="en">Immediately preceding timestamped record in the same session.</rdfs:comment>
+        <rdfs:label xml:lang="en">previous in timeline</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#recordsSelfReport -->
+
+    <owl:ObjectProperty rdf:about="https://www.w3id.org/TRRRACED-O#recordsSelfReport">
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#Intervention"/>
+        <rdfs:range rdf:resource="https://www.w3id.org/TRRRACED-O#SelfReport"/>
+        <rdfs:comment xml:lang="en">Links a self-report-kind intervention to its completed self-report record.</rdfs:comment>
+        <rdfs:label xml:lang="en">records self-report</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#reportedBy -->
+
+    <owl:ObjectProperty rdf:about="https://www.w3id.org/TRRRACED-O#reportedBy">
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#SelfReport"/>
+        <rdfs:range rdf:resource="https://www.w3id.org/TRRRACED-O#Participant"/>
+        <rdfs:comment xml:lang="en">Identifies the participant who provided a self-report.</rdfs:comment>
+        <rdfs:label xml:lang="en">reported by</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#respondsTo -->
+
+    <owl:ObjectProperty rdf:about="https://www.w3id.org/TRRRACED-O#respondsTo">
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#SelfReportResponse"/>
+        <rdfs:range rdf:resource="https://www.w3id.org/TRRRACED-O#QuestionnaireItem"/>
+        <rdfs:comment xml:lang="en">Identifies the questionnaire item answered by a self-report response.</rdfs:comment>
+        <rdfs:label xml:lang="en">responds to</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#samplingFrequency -->
+
+    <owl:ObjectProperty rdf:about="https://www.w3id.org/TRRRACED-O#samplingFrequency">
+        <rdfs:domain rdf:resource="http://www.w3.org/ns/sosa/Sensor"/>
+        <rdfs:range rdf:resource="http://qudt.org/schema/qudt/QuantityValue"/>
+        <rdfs:comment xml:lang="en">Configured sensor sampling frequency as a QUDT quantity value, normally expressed in hertz (unit:HZ).</rdfs:comment>
+        <rdfs:label xml:lang="en">sampling frequency</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#supervises -->
+
+    <owl:ObjectProperty rdf:about="https://www.w3id.org/TRRRACED-O#supervises">
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#Supervisor"/>
+        <rdfs:range rdf:resource="https://www.w3id.org/TRRRACED-O#Participant"/>
+        <rdfs:comment xml:lang="en">Relates a session supervisor to a participant under supervision.</rdfs:comment>
+        <rdfs:label xml:lang="en">supervises</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#targetsConstruct -->
+
+    <owl:ObjectProperty rdf:about="https://www.w3id.org/TRRRACED-O#targetsConstruct">
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#Stimulus"/>
+        <rdfs:range rdf:resource="https://www.w3id.org/TRRRACED-O#Target"/>
+        <rdfs:comment xml:lang="en">Indicates the target construct that an intervention is intended to elicit or affect.</rdfs:comment>
+        <rdfs:label xml:lang="en">targets construct</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#usesDevice -->
+
+    <owl:ObjectProperty rdf:about="https://www.w3id.org/TRRRACED-O#usesDevice">
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#StudyProtocol"/>
+        <rdfs:range rdf:resource="https://www.w3id.org/TRRRACED-O#Device"/>
+        <rdfs:comment xml:lang="en">Assigns a catalog device to an experiment in setup; the session displays it without selecting it again.</rdfs:comment>
+        <rdfs:label xml:lang="en">uses device</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#usesInstrument -->
+
+    <owl:ObjectProperty rdf:about="https://www.w3id.org/TRRRACED-O#usesInstrument">
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#SelfReport"/>
+        <rdfs:range rdf:resource="https://www.w3id.org/TRRRACED-O#SelfReportInstrument"/>
+        <rdfs:comment xml:lang="en">Identifies the reusable questionnaire or scale used in an actual self-report.</rdfs:comment>
+        <rdfs:label xml:lang="en">uses instrument</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#usesStimulus -->
+
+    <owl:ObjectProperty rdf:about="https://www.w3id.org/TRRRACED-O#usesStimulus">
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#Intervention"/>
+        <rdfs:range rdf:resource="https://www.w3id.org/TRRRACED-O#Stimulus"/>
+        <rdfs:comment xml:lang="en">Identifies the reusable stimulus definition used by a particular stimulus-kind intervention.</rdfs:comment>
+        <rdfs:label xml:lang="en">uses stimulus</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#afterCompletion -->
+
+    <owl:DatatypeProperty rdf:about="https://www.w3id.org/TRRRACED-O#afterCompletion">
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#CommentAnnotation"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:comment xml:lang="en">Whether a comment was entered after the session finished, as displayed by the prototype.</rdfs:comment>
+        <rdfs:label xml:lang="en">after completion</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#ageYears -->
+
+    <owl:DatatypeProperty rdf:about="https://www.w3id.org/TRRRACED-O#ageYears">
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#Participant"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#positiveInteger"/>
+        <rdfs:comment xml:lang="en">Age in completed years entered for a participant.</rdfs:comment>
+        <rdfs:label xml:lang="en">age in years</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#buzzerEnabled -->
+
+    <owl:DatatypeProperty rdf:about="https://www.w3id.org/TRRRACED-O#buzzerEnabled">
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#Stimulus"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:comment xml:lang="en">Whether this stimulus allows a mistake buzzer. Runtime audio availability is checked separately.</rdfs:comment>
+        <rdfs:label xml:lang="en">buzzer enabled</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#commentText -->
+
+    <owl:DatatypeProperty rdf:about="https://www.w3id.org/TRRRACED-O#commentText">
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#CommentAnnotation"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">Text of a timestamped comment annotation.</rdfs:comment>
+        <rdfs:label xml:lang="en">comment text</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#cycleNumber -->
+
+    <owl:DatatypeProperty rdf:about="https://www.w3id.org/TRRRACED-O#cycleNumber">
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#StimulusCycle"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#positiveInteger"/>
+        <rdfs:comment xml:lang="en">One-based sequence number of a repeated stimulus cycle within a session.</rdfs:comment>
+        <rdfs:label xml:lang="en">cycle number</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#gender -->
+
+    <owl:DatatypeProperty rdf:about="https://www.w3id.org/TRRRACED-O#gender">
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#Participant"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">Participant&apos;s optional selected or self-described gender category.</rdfs:comment>
+        <rdfs:label xml:lang="en">gender</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#hairDensity -->
+
+    <owl:DatatypeProperty rdf:about="https://www.w3id.org/TRRRACED-O#hairDensity">
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#Participant"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">Optional hair-density category: Low, Medium or High in the current interface.</rdfs:comment>
+        <rdfs:label xml:lang="en">hair density</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#hasLocation -->
+
+    <owl:DatatypeProperty rdf:about="https://www.w3id.org/TRRRACED-O#hasLocation">
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#Stimulus"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">Location associated with a reusable stimulus or task definition.</rdfs:comment>
+        <rdfs:label xml:lang="en">has location</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#hasMaterial -->
+
+    <owl:DatatypeProperty rdf:about="https://www.w3id.org/TRRRACED-O#hasMaterial">
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#Stimulus"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">Material associated with a reusable stimulus or task definition.</rdfs:comment>
+        <rdfs:label xml:lang="en">has material</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#hasPlannedDuration -->
+
+    <owl:DatatypeProperty rdf:about="https://www.w3id.org/TRRRACED-O#hasPlannedDuration">
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#Stimulus"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#duration"/>
+        <rdfs:comment xml:lang="en">Expected duration of a reusable stimulus or task, expressed as xsd:duration.</rdfs:comment>
+        <rdfs:label xml:lang="en">has planned duration</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#hasSelfReportDescription -->
+
+    <owl:DatatypeProperty rdf:about="https://www.w3id.org/TRRRACED-O#hasSelfReportDescription">
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#SelfReportInstrument"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">Free-text description of a reusable self-report instrument.</rdfs:comment>
+        <rdfs:label xml:lang="en">has self-report description</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#hasSelfReportName -->
+
+    <owl:DatatypeProperty rdf:about="https://www.w3id.org/TRRRACED-O#hasSelfReportName">
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#SelfReportInstrument"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">Display name of a reusable self-report instrument.</rdfs:comment>
+        <rdfs:label xml:lang="en">has self-report name</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#hasSelfReportReference -->
+
+    <owl:DatatypeProperty rdf:about="https://www.w3id.org/TRRRACED-O#hasSelfReportReference">
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#SelfReportInstrument"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">Free-text citation or reference describing a self-report instrument.</rdfs:comment>
+        <rdfs:label xml:lang="en">has self-report reference</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#interventionOrder -->
+
+    <owl:DatatypeProperty rdf:about="https://www.w3id.org/TRRRACED-O#interventionOrder">
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#Intervention"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#positiveInteger"/>
+        <rdfs:comment xml:lang="en">Optional one-based ordering of an intervention within its session.</rdfs:comment>
+        <rdfs:label xml:lang="en">intervention order</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#lastSavedAt -->
+
+    <owl:DatatypeProperty rdf:about="https://www.w3id.org/TRRRACED-O#lastSavedAt">
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#ExperimentalSession"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTimeStamp"/>
+        <rdfs:comment xml:lang="en">Timestamp of the latest saved state of a participant session.</rdfs:comment>
+        <rdfs:label xml:lang="en">last saved at</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#occupation -->
+
+    <owl:DatatypeProperty rdf:about="https://www.w3id.org/TRRRACED-O#occupation">
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#Participant"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">Participant&apos;s optional occupation or role.</rdfs:comment>
+        <rdfs:label xml:lang="en">occupation</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#sensorPlacement -->
+
+    <owl:DatatypeProperty rdf:about="https://www.w3id.org/TRRRACED-O#sensorPlacement">
+        <rdfs:domain rdf:resource="http://www.w3.org/ns/sosa/Sensor"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">Position or placement description for a sensor in a device definition.</rdfs:comment>
+        <rdfs:label xml:lang="en">sensor placement</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#separateBaselineReport -->
+
+    <owl:DatatypeProperty rdf:about="https://www.w3id.org/TRRRACED-O#separateBaselineReport">
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#ExperimentalSession"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:label xml:lang="en">separate baseline self-report step</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#skinColorDescription -->
+
+    <owl:DatatypeProperty rdf:about="https://www.w3id.org/TRRRACED-O#skinColorDescription">
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#Participant"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">Optional self-described skin-color text, subject to applicable data-protection safeguards.</rdfs:comment>
+        <rdfs:label xml:lang="en">skin color description</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.w3.org/ns/sosa/Deployment -->
+
+    <owl:Class rdf:about="http://www.w3.org/ns/sosa/Deployment"/>
+    
+
+
+    <!-- http://www.w3.org/ns/sosa/ObservationCollection -->
+
+    <owl:Class rdf:about="http://www.w3.org/ns/sosa/ObservationCollection"/>
+    
+
+
+    <!-- http://xmlns.com/foaf/0.1/Person -->
+
+    <owl:Class rdf:about="http://xmlns.com/foaf/0.1/Person"/>
+    
+
+
+    <!-- https://burbachs.github.io/WISDOM/wisdom.owl#Activity -->
+
+    <owl:Class rdf:about="https://burbachs.github.io/WISDOM/wisdom.owl#Activity"/>
+    
+
+
+    <!-- https://burbachs.github.io/WISDOM/wisdom.owl#HumanObserver -->
+
+    <owl:Class rdf:about="https://burbachs.github.io/WISDOM/wisdom.owl#HumanObserver"/>
+    
+
+
+    <!-- https://burbachs.github.io/WISDOM/wisdom.owl#Subject -->
+
+    <owl:Class rdf:about="https://burbachs.github.io/WISDOM/wisdom.owl#Subject"/>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#AnnotationRecording -->
+
+    <owl:Class rdf:about="https://www.w3id.org/TRRRACED-O#AnnotationRecording">
+        <rdfs:subClassOf rdf:resource="https://www.w3id.org/TRRRACED-O#TimelineEvent"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://www.w3id.org/TRRRACED-O#annotationType"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="https://www.w3id.org/TRRRACED-O#AnnotationType"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="en">A comment at an instant or a posture annotation over an interval in a participant session.</rdfs:comment>
+        <rdfs:label xml:lang="en">Annotation recording</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#AnnotationType -->
+
+    <owl:Class rdf:about="https://www.w3id.org/TRRRACED-O#AnnotationType">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:oneOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://www.w3id.org/TRRRACED-O#Comment"/>
+                    <rdf:Description rdf:about="https://www.w3id.org/TRRRACED-O#Posture"/>
+                </owl:oneOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:comment xml:lang="en">Closed set of annotation categories: Comment and Posture.</rdfs:comment>
+        <rdfs:label xml:lang="en">Annotation type</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#CommentAnnotation -->
+
+    <owl:Class rdf:about="https://www.w3id.org/TRRRACED-O#CommentAnnotation">
+        <rdfs:subClassOf rdf:resource="https://www.w3id.org/TRRRACED-O#AnnotationRecording"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.w3.org/2006/time#hasTime"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2006/time#Instant"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://www.w3id.org/TRRRACED-O#annotationType"/>
+                <owl:hasValue rdf:resource="https://www.w3id.org/TRRRACED-O#Comment"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <owl:disjointWith rdf:resource="https://www.w3id.org/TRRRACED-O#PostureAnnotation"/>
+        <rdfs:comment xml:lang="en">A free-text comment associated with one time instant, including comments made after session completion.</rdfs:comment>
+        <rdfs:label xml:lang="en">Comment annotation</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#Device -->
+
+    <owl:Class rdf:about="https://www.w3id.org/TRRRACED-O#Device">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/sosa/Platform"/>
+        <rdfs:comment xml:lang="en">Reusable physical device acting as a SOSA platform that hosts one or more sensors.</rdfs:comment>
+        <rdfs:label xml:lang="en">Device</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#EthicalReview -->
+
+    <owl:Class rdf:about="https://www.w3id.org/TRRRACED-O#EthicalReview">
+        <rdfs:comment xml:lang="en">Ethics committee review or decision applicable to a research procedure.</rdfs:comment>
+        <rdfs:label xml:lang="en">Ethical review</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#ExperimentalSession -->
+
+    <owl:Class rdf:about="https://www.w3id.org/TRRRACED-O#ExperimentalSession">
+        <rdfs:comment xml:lang="en">A participant experiment run with interventions, repeated cycles, annotations and sensor recordings.</rdfs:comment>
+        <rdfs:label xml:lang="en">Experimental session</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#Intervention -->
+
+    <owl:Class rdf:about="https://www.w3id.org/TRRRACED-O#Intervention">
+        <rdfs:subClassOf rdf:resource="https://burbachs.github.io/WISDOM/wisdom.owl#Activity"/>
+        <rdfs:subClassOf rdf:resource="https://www.w3id.org/TRRRACED-O#TimelineEvent"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://www.w3id.org/TRRRACED-O#hasTimeInterval"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2006/time#Interval"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://www.w3id.org/TRRRACED-O#hasInterventionKind"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="https://www.w3id.org/TRRRACED-O#InterventionKind"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="en">One temporally delimited intervention in a participant session, covering baseline, introduction, stimulus, self-report, rest or recovery.</rdfs:comment>
+        <rdfs:label xml:lang="en">Intervention</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#InterventionKind -->
+
+    <owl:Class rdf:about="https://www.w3id.org/TRRRACED-O#InterventionKind">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:oneOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://www.w3id.org/TRRRACED-O#BaselineKind"/>
+                    <rdf:Description rdf:about="https://www.w3id.org/TRRRACED-O#IntroductionKind"/>
+                    <rdf:Description rdf:about="https://www.w3id.org/TRRRACED-O#RecoveryKind"/>
+                    <rdf:Description rdf:about="https://www.w3id.org/TRRRACED-O#RestKind"/>
+                    <rdf:Description rdf:about="https://www.w3id.org/TRRRACED-O#SelfReportKind"/>
+                    <rdf:Description rdf:about="https://www.w3id.org/TRRRACED-O#StimulusKind"/>
+                </owl:oneOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:comment xml:lang="en">Controlled type of an intervention: baseline, introduction, stimulus, self-report, rest or recovery.</rdfs:comment>
+        <rdfs:label xml:lang="en">Intervention kind</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#Participant -->
+
+    <owl:Class rdf:about="https://www.w3id.org/TRRRACED-O#Participant">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/sosa/FeatureOfInterest"/>
+        <rdfs:subClassOf rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
+        <rdfs:subClassOf rdf:resource="https://burbachs.github.io/WISDOM/wisdom.owl#Subject"/>
+        <rdfs:comment xml:lang="en">Human subject taking part in one or more experimental sessions.</rdfs:comment>
+        <rdfs:label xml:lang="en">Participant</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#PostureAnnotation -->
+
+    <owl:Class rdf:about="https://www.w3id.org/TRRRACED-O#PostureAnnotation">
+        <rdfs:subClassOf rdf:resource="https://www.w3id.org/TRRRACED-O#AnnotationRecording"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://www.w3id.org/TRRRACED-O#hasTimeInterval"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2006/time#Interval"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://www.w3id.org/TRRRACED-O#annotationType"/>
+                <owl:hasValue rdf:resource="https://www.w3id.org/TRRRACED-O#Posture"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="en">A timed posture interval that ends when posture changes or the session finishes.</rdfs:comment>
+        <rdfs:label xml:lang="en">Posture annotation</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#PostureValue -->
+
+    <owl:Class rdf:about="https://www.w3id.org/TRRRACED-O#PostureValue">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:oneOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://www.w3id.org/TRRRACED-O#Sitting"/>
+                    <rdf:Description rdf:about="https://www.w3id.org/TRRRACED-O#Standing"/>
+                    <rdf:Description rdf:about="https://www.w3id.org/TRRRACED-O#Walking"/>
+                </owl:oneOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:comment xml:lang="en">Closed set of body postures selectable in the current prototype.</rdfs:comment>
+        <rdfs:label xml:lang="en">Posture value</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#QuestionnaireItem -->
+
+    <owl:Class rdf:about="https://www.w3id.org/TRRRACED-O#QuestionnaireItem">
+        <rdfs:comment xml:lang="en">An individual item or question belonging to a self-report instrument.</rdfs:comment>
+        <rdfs:label xml:lang="en">Questionnaire item</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#SelfReport -->
+
+    <owl:Class rdf:about="https://www.w3id.org/TRRRACED-O#SelfReport">
+        <rdfs:subClassOf rdf:resource="https://www.w3id.org/TRRRACED-O#TimelineEvent"/>
+        <rdfs:comment xml:lang="en">A concrete self-report record from a participant, distinct from its reusable instrument definition.</rdfs:comment>
+        <rdfs:label xml:lang="en">Self-report</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#SelfReportInstrument -->
+
+    <owl:Class rdf:about="https://www.w3id.org/TRRRACED-O#SelfReportInstrument">
+        <rdfs:comment xml:lang="en">Reusable rating scale or questionnaire selectable in experiment setup.</rdfs:comment>
+        <rdfs:label xml:lang="en">Self-report instrument</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#SelfReportResponse -->
+
+    <owl:Class rdf:about="https://www.w3id.org/TRRRACED-O#SelfReportResponse">
+        <rdfs:comment xml:lang="en">An answer to an item in a participant&apos;s concrete self-report.</rdfs:comment>
+        <rdfs:label xml:lang="en">Self-report response</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#SensorDeployment -->
+
+    <owl:Class rdf:about="https://www.w3id.org/TRRRACED-O#SensorDeployment">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/sosa/Deployment"/>
+        <rdfs:comment xml:lang="en">Use of a sensor and its hosting device for a particular participant session; modeled with SOSA deployment properties.</rdfs:comment>
+        <rdfs:label xml:lang="en">Sensor deployment</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#SessionStatus -->
+
+    <owl:Class rdf:about="https://www.w3id.org/TRRRACED-O#SessionStatus">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:oneOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://www.w3id.org/TRRRACED-O#Complete"/>
+                    <rdf:Description rdf:about="https://www.w3id.org/TRRRACED-O#InProgress"/>
+                    <rdf:Description rdf:about="https://www.w3id.org/TRRRACED-O#Ready"/>
+                </owl:oneOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:comment xml:lang="en">Closed set of session lifecycle states.</rdfs:comment>
+        <rdfs:label xml:lang="en">Session status</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#SignalRecording -->
+
+    <owl:Class rdf:about="https://www.w3id.org/TRRRACED-O#SignalRecording">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/sosa/ObservationCollection"/>
+        <rdfs:subClassOf rdf:resource="https://www.w3id.org/TRRRACED-O#TimelineEvent"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.w3.org/ns/sosa/hasMember"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/ns/sosa/Observation"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="en">Sensor signal record represented as a collection whose direct members are SOSA observations.</rdfs:comment>
+        <rdfs:label xml:lang="en">Signal recording</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#Stimulus -->
+
+    <owl:Class rdf:about="https://www.w3id.org/TRRRACED-O#Stimulus">
+        <rdfs:subClassOf rdf:resource="https://burbachs.github.io/WISDOM/wisdom.owl#Activity"/>
+        <rdfs:comment xml:lang="en">Reusable stimulus or task definition selected in experiment setup, with metadata such as dcterms:description and dcterms:references.</rdfs:comment>
+        <rdfs:label xml:lang="en">Stimulus</rdfs:label>
+        <skos:altLabel xml:lang="en">Stimulus definition</skos:altLabel>
+    </owl:Class>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#StimulusCycle -->
+
+    <owl:Class rdf:about="https://www.w3id.org/TRRRACED-O#StimulusCycle">
+        <rdfs:comment xml:lang="en">One numbered repetition of introduction, stimulus, self-report and rest interventions.</rdfs:comment>
+        <rdfs:label xml:lang="en">Stimulus cycle</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#StimulusReportLink -->
+
+    <owl:Class rdf:about="https://www.w3id.org/TRRRACED-O#StimulusReportLink">
+        <rdfs:comment xml:lang="en">A study-specific association between a reusable stimulus and a self-report instrument.</rdfs:comment>
+        <rdfs:label xml:lang="en">Stimulus-to-report link</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#Study -->
+
+    <owl:Class rdf:about="https://www.w3id.org/TRRRACED-O#Study">
+        <rdfs:comment xml:lang="en">An experiment or study containing configured protocols and participant sessions.</rdfs:comment>
+        <rdfs:label xml:lang="en">Study</rdfs:label>
+        <skos:altLabel xml:lang="en">Experiment</skos:altLabel>
+    </owl:Class>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#StudyProtocol -->
+
+    <owl:Class rdf:about="https://www.w3id.org/TRRRACED-O#StudyProtocol">
+        <rdfs:comment xml:lang="en">Configured study protocol selecting reusable stimuli, self-report instruments, device definitions and their associations.</rdfs:comment>
+        <rdfs:label xml:lang="en">Study protocol</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#Supervisor -->
+
+    <owl:Class rdf:about="https://www.w3id.org/TRRRACED-O#Supervisor">
+        <rdfs:subClassOf rdf:resource="https://burbachs.github.io/WISDOM/wisdom.owl#HumanObserver"/>
+        <rdfs:comment xml:lang="en">Human researcher supervising or observing a session.</rdfs:comment>
+        <rdfs:label xml:lang="en">Supervisor</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#Target -->
+
+    <owl:Class rdf:about="https://www.w3id.org/TRRRACED-O#Target">
+        <rdfs:comment xml:lang="en">Construct or outcome targeted by an intervention, such as physical or social stress.</rdfs:comment>
+        <rdfs:label xml:lang="en">Target</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#TimelineEvent -->
+
+    <owl:Class rdf:about="https://www.w3id.org/TRRRACED-O#TimelineEvent">
+        <rdfs:comment xml:lang="en">A session-owned, timestamped record that may appear in the chronological start-time sequence. The session itself is not an event in its own sequence.</rdfs:comment>
+        <rdfs:label xml:lang="en">Timeline event</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://orcid.org/0000-0003-3458-4748 -->
+
+    <owl:NamedIndividual rdf:about="https://orcid.org/0000-0003-3458-4748">
+        <rdf:type rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
+        <foaf:homepage rdf:resource="https://orcid.org/0000-0003-3458-4748"/>
+        <foaf:mbox rdf:resource="mailto:maleshkm@hsu-hh.de"/>
+        <foaf:name>Maria Maleshkova</foaf:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://orcid.org/0009-0004-0088-8633 -->
+
+    <owl:NamedIndividual rdf:about="https://orcid.org/0009-0004-0088-8633">
+        <rdf:type rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
+        <foaf:homepage rdf:resource="https://orcid.org/0009-0004-0088-8633"/>
+        <foaf:mbox rdf:resource="mailto:doernern@hsu-hh.de"/>
+        <foaf:name>Niklas Doerner</foaf:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://orcid.org/0009-0009-5585-2183 -->
+
+    <owl:NamedIndividual rdf:about="https://orcid.org/0009-0009-5585-2183">
+        <rdf:type rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
+        <foaf:homepage rdf:resource="https://orcid.org/0009-0009-5585-2183"/>
+        <foaf:mbox rdf:resource="mailto:schreibp@hsu-hh.de"/>
+        <foaf:name>Paul Vincenz Schreiber</foaf:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#BaselineKind -->
+
+    <owl:NamedIndividual rdf:about="https://www.w3id.org/TRRRACED-O#BaselineKind">
+        <rdf:type rdf:resource="https://www.w3id.org/TRRRACED-O#InterventionKind"/>
+        <rdfs:comment xml:lang="en">Initial baseline intervention, occurring once per session.</rdfs:comment>
+        <rdfs:label xml:lang="en">Baseline</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#Comment -->
+
+    <owl:NamedIndividual rdf:about="https://www.w3id.org/TRRRACED-O#Comment">
+        <rdf:type rdf:resource="https://www.w3id.org/TRRRACED-O#AnnotationType"/>
+        <owl:differentFrom rdf:resource="https://www.w3id.org/TRRRACED-O#Posture"/>
+        <rdfs:comment xml:lang="en">Free-text annotation at a single timestamp.</rdfs:comment>
+        <rdfs:label xml:lang="en">Comment</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#Complete -->
+
+    <owl:NamedIndividual rdf:about="https://www.w3id.org/TRRRACED-O#Complete">
+        <rdf:type rdf:resource="https://www.w3id.org/TRRRACED-O#SessionStatus"/>
+        <rdfs:comment xml:lang="en">The final recovery intervention of the session has finished.</rdfs:comment>
+        <rdfs:label xml:lang="en">Complete</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#InProgress -->
+
+    <owl:NamedIndividual rdf:about="https://www.w3id.org/TRRRACED-O#InProgress">
+        <rdf:type rdf:resource="https://www.w3id.org/TRRRACED-O#SessionStatus"/>
+        <rdfs:comment xml:lang="en">Session has started and recovery has not yet finished.</rdfs:comment>
+        <rdfs:label xml:lang="en">In progress</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#IntroductionKind -->
+
+    <owl:NamedIndividual rdf:about="https://www.w3id.org/TRRRACED-O#IntroductionKind">
+        <rdf:type rdf:resource="https://www.w3id.org/TRRRACED-O#InterventionKind"/>
+        <rdfs:comment xml:lang="en">Task introduction before each stimulus intervention.</rdfs:comment>
+        <rdfs:label xml:lang="en">Introduction</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#Posture -->
+
+    <owl:NamedIndividual rdf:about="https://www.w3id.org/TRRRACED-O#Posture">
+        <rdf:type rdf:resource="https://www.w3id.org/TRRRACED-O#AnnotationType"/>
+        <rdfs:comment xml:lang="en">Interval annotation recording a participant posture.</rdfs:comment>
+        <rdfs:label xml:lang="en">Posture</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#Ready -->
+
+    <owl:NamedIndividual rdf:about="https://www.w3id.org/TRRRACED-O#Ready">
+        <rdf:type rdf:resource="https://www.w3id.org/TRRRACED-O#SessionStatus"/>
+        <rdfs:comment xml:lang="en">Session is configured but has not started.</rdfs:comment>
+        <rdfs:label xml:lang="en">Ready</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#RecoveryKind -->
+
+    <owl:NamedIndividual rdf:about="https://www.w3id.org/TRRRACED-O#RecoveryKind">
+        <rdf:type rdf:resource="https://www.w3id.org/TRRRACED-O#InterventionKind"/>
+        <rdfs:comment xml:lang="en">Final recovery intervention ending a participant session.</rdfs:comment>
+        <rdfs:label xml:lang="en">Recovery</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#RestKind -->
+
+    <owl:NamedIndividual rdf:about="https://www.w3id.org/TRRRACED-O#RestKind">
+        <rdf:type rdf:resource="https://www.w3id.org/TRRRACED-O#InterventionKind"/>
+        <rdfs:comment xml:lang="en">Rest intervention within a repeatable stimulus cycle.</rdfs:comment>
+        <rdfs:label xml:lang="en">Rest</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#SelfReportKind -->
+
+    <owl:NamedIndividual rdf:about="https://www.w3id.org/TRRRACED-O#SelfReportKind">
+        <rdf:type rdf:resource="https://www.w3id.org/TRRRACED-O#InterventionKind"/>
+        <rdfs:comment xml:lang="en">Intervention in which a self-report instrument is administered.</rdfs:comment>
+        <rdfs:label xml:lang="en">Self-Report</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#Sitting -->
+
+    <owl:NamedIndividual rdf:about="https://www.w3id.org/TRRRACED-O#Sitting">
+        <rdf:type rdf:resource="https://www.w3id.org/TRRRACED-O#PostureValue"/>
+        <rdfs:comment xml:lang="en">The participant is sitting.</rdfs:comment>
+        <rdfs:label xml:lang="en">Sitting</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#Standing -->
+
+    <owl:NamedIndividual rdf:about="https://www.w3id.org/TRRRACED-O#Standing">
+        <rdf:type rdf:resource="https://www.w3id.org/TRRRACED-O#PostureValue"/>
+        <rdfs:comment xml:lang="en">The participant is standing.</rdfs:comment>
+        <rdfs:label xml:lang="en">Standing</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#StimulusKind -->
+
+    <owl:NamedIndividual rdf:about="https://www.w3id.org/TRRRACED-O#StimulusKind">
+        <rdf:type rdf:resource="https://www.w3id.org/TRRRACED-O#InterventionKind"/>
+        <rdfs:comment xml:lang="en">Intervention in which a selected stimulus or task is performed.</rdfs:comment>
+        <rdfs:label xml:lang="en">Stimulus</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://www.w3id.org/TRRRACED-O#Walking -->
+
+    <owl:NamedIndividual rdf:about="https://www.w3id.org/TRRRACED-O#Walking">
+        <rdf:type rdf:resource="https://www.w3id.org/TRRRACED-O#PostureValue"/>
+        <rdfs:comment xml:lang="en">The participant is walking.</rdfs:comment>
+        <rdfs:label xml:lang="en">Walking</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // General axioms
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+        <owl:distinctMembers rdf:parseType="Collection">
+            <rdf:Description rdf:about="https://www.w3id.org/TRRRACED-O#BaselineKind"/>
+            <rdf:Description rdf:about="https://www.w3id.org/TRRRACED-O#IntroductionKind"/>
+            <rdf:Description rdf:about="https://www.w3id.org/TRRRACED-O#RecoveryKind"/>
+            <rdf:Description rdf:about="https://www.w3id.org/TRRRACED-O#RestKind"/>
+            <rdf:Description rdf:about="https://www.w3id.org/TRRRACED-O#SelfReportKind"/>
+            <rdf:Description rdf:about="https://www.w3id.org/TRRRACED-O#StimulusKind"/>
+        </owl:distinctMembers>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+        <owl:distinctMembers rdf:parseType="Collection">
+            <rdf:Description rdf:about="https://www.w3id.org/TRRRACED-O#Complete"/>
+            <rdf:Description rdf:about="https://www.w3id.org/TRRRACED-O#InProgress"/>
+            <rdf:Description rdf:about="https://www.w3id.org/TRRRACED-O#Ready"/>
+        </owl:distinctMembers>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+        <owl:distinctMembers rdf:parseType="Collection">
+            <rdf:Description rdf:about="https://www.w3id.org/TRRRACED-O#Sitting"/>
+            <rdf:Description rdf:about="https://www.w3id.org/TRRRACED-O#Standing"/>
+            <rdf:Description rdf:about="https://www.w3id.org/TRRRACED-O#Walking"/>
+        </owl:distinctMembers>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+

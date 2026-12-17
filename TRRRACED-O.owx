@@ -1,0 +1,2430 @@
+<?xml version="1.0"?>
+<Ontology xmlns="http://www.w3.org/2002/07/owl#"
+     xml:base="https://www.w3id.org/TRRRACED-O"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     ontologyIRI="https://www.w3id.org/TRRRACED-O"
+     versionIRI="https://www.w3id.org/TRRRACED-O/1.0">
+    <Prefix name="owl" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="rdf" IRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
+    <Prefix name="xml" IRI="http://www.w3.org/XML/1998/namespace"/>
+    <Prefix name="xsd" IRI="http://www.w3.org/2001/XMLSchema#"/>
+    <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#"/>
+    <Import>https://burbachs.github.io/WISDOM/documentation/ontology.ttl</Import>
+    <Annotation>
+        <AnnotationProperty IRI="http://purl.org/dc/terms/abstract"/>
+        <Literal xml:lang="en">Ontology for stress experiments, sessions, interventions, annotations and sensor data.</Literal>
+    </Annotation>
+    <Annotation>
+        <AnnotationProperty IRI="http://purl.org/dc/terms/author"/>
+        <IRI>https://orcid.org/0000-0003-3458-4748</IRI>
+    </Annotation>
+    <Annotation>
+        <AnnotationProperty IRI="http://purl.org/dc/terms/author"/>
+        <IRI>https://orcid.org/0009-0004-0088-8633</IRI>
+    </Annotation>
+    <Annotation>
+        <AnnotationProperty IRI="http://purl.org/dc/terms/author"/>
+        <IRI>https://orcid.org/0009-0009-5585-2183</IRI>
+    </Annotation>
+    <Annotation>
+        <AnnotationProperty IRI="http://purl.org/dc/terms/contributor"/>
+        <IRI>https://orcid.org/0000-0003-3458-4748</IRI>
+    </Annotation>
+    <Annotation>
+        <AnnotationProperty IRI="http://purl.org/dc/terms/contributor"/>
+        <IRI>https://orcid.org/0009-0004-0088-8633</IRI>
+    </Annotation>
+    <Annotation>
+        <AnnotationProperty IRI="http://purl.org/dc/terms/contributor"/>
+        <IRI>https://orcid.org/0009-0009-5585-2183</IRI>
+    </Annotation>
+    <Annotation>
+        <AnnotationProperty IRI="http://purl.org/dc/terms/created"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#date">2026-10-06</Literal>
+    </Annotation>
+    <Annotation>
+        <AnnotationProperty IRI="http://purl.org/dc/terms/creator"/>
+        <IRI>https://orcid.org/0000-0003-3458-4748</IRI>
+    </Annotation>
+    <Annotation>
+        <AnnotationProperty IRI="http://purl.org/dc/terms/creator"/>
+        <IRI>https://orcid.org/0009-0004-0088-8633</IRI>
+    </Annotation>
+    <Annotation>
+        <AnnotationProperty IRI="http://purl.org/dc/terms/creator"/>
+        <IRI>https://orcid.org/0009-0009-5585-2183</IRI>
+    </Annotation>
+    <Annotation>
+        <AnnotationProperty IRI="http://purl.org/dc/terms/description"/>
+        <Literal xml:lang="en">Vocabulary for configuring experiments and capturing temporally structured stress annotations and observations.</Literal>
+    </Annotation>
+    <Annotation>
+        <AnnotationProperty IRI="http://purl.org/dc/terms/license"/>
+        <IRI>https://creativecommons.org/licenses/by-nc-sa/4.0/</IRI>
+    </Annotation>
+    <Annotation>
+        <AnnotationProperty IRI="http://purl.org/dc/terms/modified"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#date">2026-11-13</Literal>
+    </Annotation>
+    <Annotation>
+        <AnnotationProperty IRI="http://purl.org/dc/terms/subject"/>
+        <Literal xml:lang="en">Experiment, Stress</Literal>
+    </Annotation>
+    <Annotation>
+        <AnnotationProperty IRI="http://purl.org/dc/terms/title"/>
+        <Literal xml:lang="en">TRRRACED-O</Literal>
+    </Annotation>
+    <Annotation>
+        <AnnotationProperty IRI="http://purl.org/vocab/vann/preferredNamespacePrefix"/>
+        <Literal>stress</Literal>
+    </Annotation>
+    <Annotation>
+        <AnnotationProperty IRI="http://purl.org/vocab/vann/preferredNamespaceUri"/>
+        <Literal>https://www.w3id.org/TRRRACED-O#</Literal>
+    </Annotation>
+    <Annotation>
+        <AnnotationProperty IRI="http://schema.org/codeRepository"/>
+        <IRI>https://github.com/doernern/TRRRACED-O/</IRI>
+    </Annotation>
+    <Annotation>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <Literal xml:lang="en">Ontology for studies, protocols, timed interventions, human annotations, self-reports and sensor recordings.</Literal>
+    </Annotation>
+    <Annotation>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <Literal xml:lang="en">TRRRACED-O</Literal>
+    </Annotation>
+    <Annotation>
+        <AnnotationProperty abbreviatedIRI="owl:versionInfo"/>
+        <Literal>1.0</Literal>
+    </Annotation>
+    <Annotation>
+        <AnnotationProperty IRI="http://www.w3.org/2004/02/skos/core#altLabel"/>
+        <Literal xml:lang="en">TRRRACED-O</Literal>
+    </Annotation>
+    <Declaration>
+        <Class IRI="http://www.w3.org/ns/sosa/Deployment"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.w3.org/ns/sosa/ObservationCollection"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://xmlns.com/foaf/0.1/Person"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://burbachs.github.io/WISDOM/wisdom.owl#Activity"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://burbachs.github.io/WISDOM/wisdom.owl#HumanObserver"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://burbachs.github.io/WISDOM/wisdom.owl#Subject"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#AnnotationRecording"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#AnnotationType"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#CommentAnnotation"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Device"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#EthicalReview"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ExperimentalSession"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Intervention"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#InterventionKind"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Participant"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#PostureAnnotation"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#PostureValue"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#QuestionnaireItem"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SelfReport"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SelfReportInstrument"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SelfReportResponse"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SensorDeployment"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SessionStatus"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SignalRecording"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Stimulus"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#StimulusCycle"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#StimulusReportLink"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Study"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#StudyProtocol"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Supervisor"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Target"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#TimelineEvent"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.w3.org/ns/sosa/hasMember"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#activeIntervention"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#actualSamplingFrequency"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#administersInstrument"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#annotationType"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#assessesIntervention"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#baselineSelfReportInstrument"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#bodyHeight"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#bodyMass"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#definesStimulus"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#followsInTimeline"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasAnnotation"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasAnnotationRecording"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasEthicalReview"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasExperimentalSession"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasIntervention"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasInterventionKind"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasParticipant"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasQuestionnaireItem"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasResponse"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasSelfReport"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasSessionDeployment"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasSessionStatus"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasSignalRecording"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasStimulusCycle"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasStimulusReportLink"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasStudyProtocol"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasSupervisor"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasTimeInterval"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#inStimulusCycle"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#isAppliedTo"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#linkInstrument"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#linkStimulus"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#nextInTimeline"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#occursInSession"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#offersSelfReportInstrument"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#postureValue"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#precedesInTimeline"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#previousInTimeline"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#recordsSelfReport"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#reportedBy"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#respondsTo"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#samplingFrequency"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#supervises"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#targetsConstruct"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#usesDevice"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#usesInstrument"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#usesStimulus"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#afterCompletion"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#ageYears"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#buzzerEnabled"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#commentText"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#cycleNumber"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#gender"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hairDensity"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasLocation"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasMaterial"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasPlannedDuration"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasSelfReportDescription"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasSelfReportName"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasSelfReportReference"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#interventionOrder"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#lastSavedAt"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#occupation"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#sensorPlacement"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#separateBaselineReport"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#skinColorDescription"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="https://orcid.org/0000-0003-3458-4748"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="https://orcid.org/0009-0004-0088-8633"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="https://orcid.org/0009-0009-5585-2183"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#BaselineKind"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Comment"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Complete"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#InProgress"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#IntroductionKind"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Posture"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Ready"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#RecoveryKind"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#RestKind"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#SelfReportKind"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Sitting"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Standing"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#StimulusKind"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Walking"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty IRI="http://purl.org/dc/terms/abstract"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty IRI="http://purl.org/dc/terms/author"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty IRI="http://purl.org/dc/terms/contributor"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty IRI="http://purl.org/dc/terms/created"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty IRI="http://purl.org/dc/terms/creator"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty IRI="http://purl.org/dc/terms/description"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty IRI="http://purl.org/dc/terms/identifier"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty IRI="http://purl.org/dc/terms/license"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty IRI="http://purl.org/dc/terms/modified"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty IRI="http://purl.org/dc/terms/references"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty IRI="http://purl.org/dc/terms/subject"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty IRI="http://purl.org/dc/terms/title"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty IRI="http://schema.org/codeRepository"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty IRI="http://www.w3.org/2004/02/skos/core#altLabel"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty IRI="http://xmlns.com/foaf/0.1/homepage"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty IRI="http://xmlns.com/foaf/0.1/mbox"/>
+    </Declaration>
+    <Declaration>
+        <Datatype abbreviatedIRI="xsd:duration"/>
+    </Declaration>
+    <Declaration>
+        <Datatype abbreviatedIRI="xsd:date"/>
+    </Declaration>
+    <EquivalentClasses>
+        <Class IRI="#AnnotationType"/>
+        <ObjectOneOf>
+            <NamedIndividual IRI="#Comment"/>
+            <NamedIndividual IRI="#Posture"/>
+        </ObjectOneOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#InterventionKind"/>
+        <ObjectOneOf>
+            <NamedIndividual IRI="#BaselineKind"/>
+            <NamedIndividual IRI="#IntroductionKind"/>
+            <NamedIndividual IRI="#RecoveryKind"/>
+            <NamedIndividual IRI="#RestKind"/>
+            <NamedIndividual IRI="#SelfReportKind"/>
+            <NamedIndividual IRI="#StimulusKind"/>
+        </ObjectOneOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#PostureValue"/>
+        <ObjectOneOf>
+            <NamedIndividual IRI="#Sitting"/>
+            <NamedIndividual IRI="#Standing"/>
+            <NamedIndividual IRI="#Walking"/>
+        </ObjectOneOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#SessionStatus"/>
+        <ObjectOneOf>
+            <NamedIndividual IRI="#Complete"/>
+            <NamedIndividual IRI="#InProgress"/>
+            <NamedIndividual IRI="#Ready"/>
+        </ObjectOneOf>
+    </EquivalentClasses>
+    <SubClassOf>
+        <Class IRI="#AnnotationRecording"/>
+        <Class IRI="#TimelineEvent"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#AnnotationRecording"/>
+        <ObjectExactCardinality cardinality="1">
+            <ObjectProperty IRI="#annotationType"/>
+            <Class IRI="#AnnotationType"/>
+        </ObjectExactCardinality>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#CommentAnnotation"/>
+        <Class IRI="#AnnotationRecording"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#CommentAnnotation"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://www.w3.org/2006/time#hasTime"/>
+            <Class IRI="http://www.w3.org/2006/time#Instant"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#CommentAnnotation"/>
+        <ObjectHasValue>
+            <ObjectProperty IRI="#annotationType"/>
+            <NamedIndividual IRI="#Comment"/>
+        </ObjectHasValue>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Device"/>
+        <Class IRI="http://www.w3.org/ns/sosa/Platform"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Intervention"/>
+        <Class IRI="https://burbachs.github.io/WISDOM/wisdom.owl#Activity"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Intervention"/>
+        <Class IRI="#TimelineEvent"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Intervention"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#hasTimeInterval"/>
+            <Class IRI="http://www.w3.org/2006/time#Interval"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Intervention"/>
+        <ObjectExactCardinality cardinality="1">
+            <ObjectProperty IRI="#hasInterventionKind"/>
+            <Class IRI="#InterventionKind"/>
+        </ObjectExactCardinality>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Participant"/>
+        <Class IRI="http://www.w3.org/ns/sosa/FeatureOfInterest"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Participant"/>
+        <Class IRI="http://xmlns.com/foaf/0.1/Person"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Participant"/>
+        <Class IRI="https://burbachs.github.io/WISDOM/wisdom.owl#Subject"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#PostureAnnotation"/>
+        <Class IRI="#AnnotationRecording"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#PostureAnnotation"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#hasTimeInterval"/>
+            <Class IRI="http://www.w3.org/2006/time#Interval"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#PostureAnnotation"/>
+        <ObjectHasValue>
+            <ObjectProperty IRI="#annotationType"/>
+            <NamedIndividual IRI="#Posture"/>
+        </ObjectHasValue>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SelfReport"/>
+        <Class IRI="#TimelineEvent"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SensorDeployment"/>
+        <Class IRI="http://www.w3.org/ns/sosa/Deployment"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SignalRecording"/>
+        <Class IRI="http://www.w3.org/ns/sosa/ObservationCollection"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SignalRecording"/>
+        <Class IRI="#TimelineEvent"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SignalRecording"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="http://www.w3.org/ns/sosa/hasMember"/>
+            <Class IRI="http://www.w3.org/ns/sosa/Observation"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Stimulus"/>
+        <Class IRI="https://burbachs.github.io/WISDOM/wisdom.owl#Activity"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Supervisor"/>
+        <Class IRI="https://burbachs.github.io/WISDOM/wisdom.owl#HumanObserver"/>
+    </SubClassOf>
+    <DisjointClasses>
+        <Class IRI="#CommentAnnotation"/>
+        <Class IRI="#PostureAnnotation"/>
+    </DisjointClasses>
+    <ClassAssertion>
+        <Class IRI="http://xmlns.com/foaf/0.1/Person"/>
+        <NamedIndividual IRI="https://orcid.org/0000-0003-3458-4748"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://xmlns.com/foaf/0.1/Person"/>
+        <NamedIndividual IRI="https://orcid.org/0009-0004-0088-8633"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://xmlns.com/foaf/0.1/Person"/>
+        <NamedIndividual IRI="https://orcid.org/0009-0009-5585-2183"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#InterventionKind"/>
+        <NamedIndividual IRI="#BaselineKind"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#AnnotationType"/>
+        <NamedIndividual IRI="#Comment"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#SessionStatus"/>
+        <NamedIndividual IRI="#Complete"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#SessionStatus"/>
+        <NamedIndividual IRI="#InProgress"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#InterventionKind"/>
+        <NamedIndividual IRI="#IntroductionKind"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#AnnotationType"/>
+        <NamedIndividual IRI="#Posture"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#SessionStatus"/>
+        <NamedIndividual IRI="#Ready"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#InterventionKind"/>
+        <NamedIndividual IRI="#RecoveryKind"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#InterventionKind"/>
+        <NamedIndividual IRI="#RestKind"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#InterventionKind"/>
+        <NamedIndividual IRI="#SelfReportKind"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#PostureValue"/>
+        <NamedIndividual IRI="#Sitting"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#PostureValue"/>
+        <NamedIndividual IRI="#Standing"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#InterventionKind"/>
+        <NamedIndividual IRI="#StimulusKind"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#PostureValue"/>
+        <NamedIndividual IRI="#Walking"/>
+    </ClassAssertion>
+    <DifferentIndividuals>
+        <NamedIndividual IRI="#BaselineKind"/>
+        <NamedIndividual IRI="#IntroductionKind"/>
+        <NamedIndividual IRI="#RecoveryKind"/>
+        <NamedIndividual IRI="#RestKind"/>
+        <NamedIndividual IRI="#SelfReportKind"/>
+        <NamedIndividual IRI="#StimulusKind"/>
+    </DifferentIndividuals>
+    <DifferentIndividuals>
+        <NamedIndividual IRI="#Comment"/>
+        <NamedIndividual IRI="#Posture"/>
+    </DifferentIndividuals>
+    <DifferentIndividuals>
+        <NamedIndividual IRI="#Complete"/>
+        <NamedIndividual IRI="#InProgress"/>
+        <NamedIndividual IRI="#Ready"/>
+    </DifferentIndividuals>
+    <DifferentIndividuals>
+        <NamedIndividual IRI="#Sitting"/>
+        <NamedIndividual IRI="#Standing"/>
+        <NamedIndividual IRI="#Walking"/>
+    </DifferentIndividuals>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#hasTimeInterval"/>
+        <ObjectProperty IRI="http://www.w3.org/2006/time#hasTime"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#nextInTimeline"/>
+        <ObjectProperty IRI="#precedesInTimeline"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#previousInTimeline"/>
+        <ObjectProperty IRI="#followsInTimeline"/>
+    </SubObjectPropertyOf>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#followsInTimeline"/>
+        <ObjectProperty IRI="#precedesInTimeline"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#hasIntervention"/>
+        <ObjectProperty IRI="#occursInSession"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#nextInTimeline"/>
+        <ObjectProperty IRI="#previousInTimeline"/>
+    </InverseObjectProperties>
+    <AsymmetricObjectProperty>
+        <ObjectProperty IRI="#nextInTimeline"/>
+    </AsymmetricObjectProperty>
+    <AsymmetricObjectProperty>
+        <ObjectProperty IRI="#previousInTimeline"/>
+    </AsymmetricObjectProperty>
+    <TransitiveObjectProperty>
+        <ObjectProperty IRI="#followsInTimeline"/>
+    </TransitiveObjectProperty>
+    <TransitiveObjectProperty>
+        <ObjectProperty IRI="#precedesInTimeline"/>
+    </TransitiveObjectProperty>
+    <IrreflexiveObjectProperty>
+        <ObjectProperty IRI="#nextInTimeline"/>
+    </IrreflexiveObjectProperty>
+    <IrreflexiveObjectProperty>
+        <ObjectProperty IRI="#previousInTimeline"/>
+    </IrreflexiveObjectProperty>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#activeIntervention"/>
+        <Class IRI="#ExperimentalSession"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#actualSamplingFrequency"/>
+        <Class IRI="#SignalRecording"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#administersInstrument"/>
+        <Class IRI="#Intervention"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#annotationType"/>
+        <Class IRI="#AnnotationRecording"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#assessesIntervention"/>
+        <Class IRI="#SelfReport"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#baselineSelfReportInstrument"/>
+        <Class IRI="#StudyProtocol"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#bodyHeight"/>
+        <Class IRI="#Participant"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#bodyMass"/>
+        <Class IRI="#Participant"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#definesStimulus"/>
+        <Class IRI="#StudyProtocol"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#followsInTimeline"/>
+        <Class IRI="#TimelineEvent"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasAnnotation"/>
+        <Class IRI="#Intervention"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasAnnotationRecording"/>
+        <Class IRI="#ExperimentalSession"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasEthicalReview"/>
+        <Class IRI="#ExperimentalSession"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasExperimentalSession"/>
+        <Class IRI="#StudyProtocol"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasIntervention"/>
+        <Class IRI="#ExperimentalSession"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasInterventionKind"/>
+        <Class IRI="#Intervention"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasParticipant"/>
+        <Class IRI="#ExperimentalSession"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasQuestionnaireItem"/>
+        <Class IRI="#SelfReportInstrument"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasResponse"/>
+        <Class IRI="#SelfReport"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasSelfReport"/>
+        <Class IRI="#ExperimentalSession"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasSessionDeployment"/>
+        <Class IRI="#ExperimentalSession"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasSessionStatus"/>
+        <Class IRI="#ExperimentalSession"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasSignalRecording"/>
+        <Class IRI="#ExperimentalSession"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasStimulusCycle"/>
+        <Class IRI="#ExperimentalSession"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasStimulusReportLink"/>
+        <Class IRI="#StudyProtocol"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasStudyProtocol"/>
+        <Class IRI="#Study"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasSupervisor"/>
+        <Class IRI="#ExperimentalSession"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#inStimulusCycle"/>
+        <Class IRI="#Intervention"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#isAppliedTo"/>
+        <Class IRI="#Intervention"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#linkInstrument"/>
+        <Class IRI="#StimulusReportLink"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#linkStimulus"/>
+        <Class IRI="#StimulusReportLink"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#nextInTimeline"/>
+        <Class IRI="#TimelineEvent"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#occursInSession"/>
+        <Class IRI="#Intervention"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#offersSelfReportInstrument"/>
+        <Class IRI="#StudyProtocol"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#postureValue"/>
+        <Class IRI="#PostureAnnotation"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#precedesInTimeline"/>
+        <Class IRI="#TimelineEvent"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#previousInTimeline"/>
+        <Class IRI="#TimelineEvent"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#recordsSelfReport"/>
+        <Class IRI="#Intervention"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#reportedBy"/>
+        <Class IRI="#SelfReport"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#respondsTo"/>
+        <Class IRI="#SelfReportResponse"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#samplingFrequency"/>
+        <Class IRI="http://www.w3.org/ns/sosa/Sensor"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#supervises"/>
+        <Class IRI="#Supervisor"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#targetsConstruct"/>
+        <Class IRI="#Stimulus"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#usesDevice"/>
+        <Class IRI="#StudyProtocol"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#usesInstrument"/>
+        <Class IRI="#SelfReport"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#usesStimulus"/>
+        <Class IRI="#Intervention"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#activeIntervention"/>
+        <Class IRI="#Intervention"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#actualSamplingFrequency"/>
+        <Class IRI="http://qudt.org/schema/qudt/QuantityValue"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#administersInstrument"/>
+        <Class IRI="#SelfReportInstrument"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#annotationType"/>
+        <Class IRI="#AnnotationType"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#assessesIntervention"/>
+        <Class IRI="#Intervention"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#baselineSelfReportInstrument"/>
+        <Class IRI="#SelfReportInstrument"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#bodyHeight"/>
+        <Class IRI="http://qudt.org/schema/qudt/QuantityValue"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#bodyMass"/>
+        <Class IRI="http://qudt.org/schema/qudt/QuantityValue"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#definesStimulus"/>
+        <Class IRI="#Stimulus"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#followsInTimeline"/>
+        <Class IRI="#TimelineEvent"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasAnnotation"/>
+        <Class IRI="#AnnotationRecording"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasAnnotationRecording"/>
+        <Class IRI="#AnnotationRecording"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasEthicalReview"/>
+        <Class IRI="#EthicalReview"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasExperimentalSession"/>
+        <Class IRI="#ExperimentalSession"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasIntervention"/>
+        <Class IRI="#Intervention"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasInterventionKind"/>
+        <Class IRI="#InterventionKind"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasParticipant"/>
+        <Class IRI="#Participant"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasQuestionnaireItem"/>
+        <Class IRI="#QuestionnaireItem"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasResponse"/>
+        <Class IRI="#SelfReportResponse"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasSelfReport"/>
+        <Class IRI="#SelfReport"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasSessionDeployment"/>
+        <Class IRI="#SensorDeployment"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasSessionStatus"/>
+        <Class IRI="#SessionStatus"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasSignalRecording"/>
+        <Class IRI="#SignalRecording"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasStimulusCycle"/>
+        <Class IRI="#StimulusCycle"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasStimulusReportLink"/>
+        <Class IRI="#StimulusReportLink"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasStudyProtocol"/>
+        <Class IRI="#StudyProtocol"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasSupervisor"/>
+        <Class IRI="#Supervisor"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasTimeInterval"/>
+        <Class IRI="http://www.w3.org/2006/time#Interval"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#inStimulusCycle"/>
+        <Class IRI="#StimulusCycle"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#isAppliedTo"/>
+        <Class IRI="#Participant"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#linkInstrument"/>
+        <Class IRI="#SelfReportInstrument"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#linkStimulus"/>
+        <Class IRI="#Stimulus"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#nextInTimeline"/>
+        <Class IRI="#TimelineEvent"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#occursInSession"/>
+        <Class IRI="#ExperimentalSession"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#offersSelfReportInstrument"/>
+        <Class IRI="#SelfReportInstrument"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#postureValue"/>
+        <Class IRI="#PostureValue"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#precedesInTimeline"/>
+        <Class IRI="#TimelineEvent"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#previousInTimeline"/>
+        <Class IRI="#TimelineEvent"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#recordsSelfReport"/>
+        <Class IRI="#SelfReport"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#reportedBy"/>
+        <Class IRI="#Participant"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#respondsTo"/>
+        <Class IRI="#QuestionnaireItem"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#samplingFrequency"/>
+        <Class IRI="http://qudt.org/schema/qudt/QuantityValue"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#supervises"/>
+        <Class IRI="#Participant"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#targetsConstruct"/>
+        <Class IRI="#Target"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#usesDevice"/>
+        <Class IRI="#Device"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#usesInstrument"/>
+        <Class IRI="#SelfReportInstrument"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#usesStimulus"/>
+        <Class IRI="#Stimulus"/>
+    </ObjectPropertyRange>
+    <DataPropertyDomain>
+        <DataProperty IRI="#afterCompletion"/>
+        <Class IRI="#CommentAnnotation"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#ageYears"/>
+        <Class IRI="#Participant"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#buzzerEnabled"/>
+        <Class IRI="#Stimulus"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#commentText"/>
+        <Class IRI="#CommentAnnotation"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#cycleNumber"/>
+        <Class IRI="#StimulusCycle"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#gender"/>
+        <Class IRI="#Participant"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hairDensity"/>
+        <Class IRI="#Participant"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasLocation"/>
+        <Class IRI="#Stimulus"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasMaterial"/>
+        <Class IRI="#Stimulus"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasPlannedDuration"/>
+        <Class IRI="#Stimulus"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasSelfReportDescription"/>
+        <Class IRI="#SelfReportInstrument"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasSelfReportName"/>
+        <Class IRI="#SelfReportInstrument"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasSelfReportReference"/>
+        <Class IRI="#SelfReportInstrument"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#interventionOrder"/>
+        <Class IRI="#Intervention"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#lastSavedAt"/>
+        <Class IRI="#ExperimentalSession"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#occupation"/>
+        <Class IRI="#Participant"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#sensorPlacement"/>
+        <Class IRI="http://www.w3.org/ns/sosa/Sensor"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#separateBaselineReport"/>
+        <Class IRI="#ExperimentalSession"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#skinColorDescription"/>
+        <Class IRI="#Participant"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#afterCompletion"/>
+        <Datatype abbreviatedIRI="xsd:boolean"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#ageYears"/>
+        <Datatype abbreviatedIRI="xsd:positiveInteger"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#buzzerEnabled"/>
+        <Datatype abbreviatedIRI="xsd:boolean"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#commentText"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#cycleNumber"/>
+        <Datatype abbreviatedIRI="xsd:positiveInteger"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#gender"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hairDensity"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasLocation"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasMaterial"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasPlannedDuration"/>
+        <Datatype abbreviatedIRI="xsd:duration"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasSelfReportDescription"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasSelfReportName"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasSelfReportReference"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#interventionOrder"/>
+        <Datatype abbreviatedIRI="xsd:positiveInteger"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#lastSavedAt"/>
+        <Datatype abbreviatedIRI="xsd:dateTimeStamp"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#occupation"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#sensorPlacement"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#separateBaselineReport"/>
+        <Datatype abbreviatedIRI="xsd:boolean"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#skinColorDescription"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://xmlns.com/foaf/0.1/homepage"/>
+        <IRI>https://orcid.org/0000-0003-3458-4748</IRI>
+        <IRI>https://orcid.org/0000-0003-3458-4748</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://xmlns.com/foaf/0.1/mbox"/>
+        <IRI>https://orcid.org/0000-0003-3458-4748</IRI>
+        <IRI>mailto:maleshkm@hsu-hh.de</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://xmlns.com/foaf/0.1/name"/>
+        <IRI>https://orcid.org/0000-0003-3458-4748</IRI>
+        <Literal>Maria Maleshkova</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://xmlns.com/foaf/0.1/homepage"/>
+        <IRI>https://orcid.org/0009-0004-0088-8633</IRI>
+        <IRI>https://orcid.org/0009-0004-0088-8633</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://xmlns.com/foaf/0.1/mbox"/>
+        <IRI>https://orcid.org/0009-0004-0088-8633</IRI>
+        <IRI>mailto:doernern@hsu-hh.de</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://xmlns.com/foaf/0.1/name"/>
+        <IRI>https://orcid.org/0009-0004-0088-8633</IRI>
+        <Literal>Niklas Doerner</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://xmlns.com/foaf/0.1/homepage"/>
+        <IRI>https://orcid.org/0009-0009-5585-2183</IRI>
+        <IRI>https://orcid.org/0009-0009-5585-2183</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://xmlns.com/foaf/0.1/mbox"/>
+        <IRI>https://orcid.org/0009-0009-5585-2183</IRI>
+        <IRI>mailto:schreibp@hsu-hh.de</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://xmlns.com/foaf/0.1/name"/>
+        <IRI>https://orcid.org/0009-0009-5585-2183</IRI>
+        <Literal>Paul Vincenz Schreiber</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#AnnotationRecording</IRI>
+        <Literal xml:lang="en">A comment at an instant or a posture annotation over an interval in a participant session.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#AnnotationRecording</IRI>
+        <Literal xml:lang="en">Annotation recording</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#AnnotationType</IRI>
+        <Literal xml:lang="en">Closed set of annotation categories: Comment and Posture.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#AnnotationType</IRI>
+        <Literal xml:lang="en">Annotation type</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#BaselineKind</IRI>
+        <Literal xml:lang="en">Initial baseline intervention, occurring once per session.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#BaselineKind</IRI>
+        <Literal xml:lang="en">Baseline</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Comment</IRI>
+        <Literal xml:lang="en">Free-text annotation at a single timestamp.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Comment</IRI>
+        <Literal xml:lang="en">Comment</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#CommentAnnotation</IRI>
+        <Literal xml:lang="en">A free-text comment associated with one time instant, including comments made after session completion.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#CommentAnnotation</IRI>
+        <Literal xml:lang="en">Comment annotation</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Complete</IRI>
+        <Literal xml:lang="en">The final recovery intervention of the session has finished.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Complete</IRI>
+        <Literal xml:lang="en">Complete</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Device</IRI>
+        <Literal xml:lang="en">Reusable physical device acting as a SOSA platform that hosts one or more sensors.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Device</IRI>
+        <Literal xml:lang="en">Device</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#EthicalReview</IRI>
+        <Literal xml:lang="en">Ethics committee review or decision applicable to a research procedure.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#EthicalReview</IRI>
+        <Literal xml:lang="en">Ethical review</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#ExperimentalSession</IRI>
+        <Literal xml:lang="en">A participant experiment run with interventions, repeated cycles, annotations and sensor recordings.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#ExperimentalSession</IRI>
+        <Literal xml:lang="en">Experimental session</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#InProgress</IRI>
+        <Literal xml:lang="en">Session has started and recovery has not yet finished.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#InProgress</IRI>
+        <Literal xml:lang="en">In progress</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Intervention</IRI>
+        <Literal xml:lang="en">One temporally delimited intervention in a participant session, covering baseline, introduction, stimulus, self-report, rest or recovery.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Intervention</IRI>
+        <Literal xml:lang="en">Intervention</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#InterventionKind</IRI>
+        <Literal xml:lang="en">Controlled type of an intervention: baseline, introduction, stimulus, self-report, rest or recovery.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#InterventionKind</IRI>
+        <Literal xml:lang="en">Intervention kind</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#IntroductionKind</IRI>
+        <Literal xml:lang="en">Task introduction before each stimulus intervention.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#IntroductionKind</IRI>
+        <Literal xml:lang="en">Introduction</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Participant</IRI>
+        <Literal xml:lang="en">Human subject taking part in one or more experimental sessions.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Participant</IRI>
+        <Literal xml:lang="en">Participant</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Posture</IRI>
+        <Literal xml:lang="en">Interval annotation recording a participant posture.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Posture</IRI>
+        <Literal xml:lang="en">Posture</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#PostureAnnotation</IRI>
+        <Literal xml:lang="en">A timed posture interval that ends when posture changes or the session finishes.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#PostureAnnotation</IRI>
+        <Literal xml:lang="en">Posture annotation</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#PostureValue</IRI>
+        <Literal xml:lang="en">Closed set of body postures selectable in the current prototype.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#PostureValue</IRI>
+        <Literal xml:lang="en">Posture value</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#QuestionnaireItem</IRI>
+        <Literal xml:lang="en">An individual item or question belonging to a self-report instrument.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#QuestionnaireItem</IRI>
+        <Literal xml:lang="en">Questionnaire item</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Ready</IRI>
+        <Literal xml:lang="en">Session is configured but has not started.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Ready</IRI>
+        <Literal xml:lang="en">Ready</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#RecoveryKind</IRI>
+        <Literal xml:lang="en">Final recovery intervention ending a participant session.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#RecoveryKind</IRI>
+        <Literal xml:lang="en">Recovery</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#RestKind</IRI>
+        <Literal xml:lang="en">Rest intervention within a repeatable stimulus cycle.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#RestKind</IRI>
+        <Literal xml:lang="en">Rest</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#SelfReport</IRI>
+        <Literal xml:lang="en">A concrete self-report record from a participant, distinct from its reusable instrument definition.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#SelfReport</IRI>
+        <Literal xml:lang="en">Self-report</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#SelfReportInstrument</IRI>
+        <Literal xml:lang="en">Reusable rating scale or questionnaire selectable in experiment setup.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#SelfReportInstrument</IRI>
+        <Literal xml:lang="en">Self-report instrument</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#SelfReportKind</IRI>
+        <Literal xml:lang="en">Intervention in which a self-report instrument is administered.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#SelfReportKind</IRI>
+        <Literal xml:lang="en">Self-Report</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#SelfReportResponse</IRI>
+        <Literal xml:lang="en">An answer to an item in a participant&apos;s concrete self-report.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#SelfReportResponse</IRI>
+        <Literal xml:lang="en">Self-report response</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#SensorDeployment</IRI>
+        <Literal xml:lang="en">Use of a sensor and its hosting device for a particular participant session; modeled with SOSA deployment properties.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#SensorDeployment</IRI>
+        <Literal xml:lang="en">Sensor deployment</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#SessionStatus</IRI>
+        <Literal xml:lang="en">Closed set of session lifecycle states.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#SessionStatus</IRI>
+        <Literal xml:lang="en">Session status</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#SignalRecording</IRI>
+        <Literal xml:lang="en">Sensor signal record represented as a collection whose direct members are SOSA observations.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#SignalRecording</IRI>
+        <Literal xml:lang="en">Signal recording</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Sitting</IRI>
+        <Literal xml:lang="en">The participant is sitting.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Sitting</IRI>
+        <Literal xml:lang="en">Sitting</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Standing</IRI>
+        <Literal xml:lang="en">The participant is standing.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Standing</IRI>
+        <Literal xml:lang="en">Standing</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Stimulus</IRI>
+        <Literal xml:lang="en">Reusable stimulus or task definition selected in experiment setup, with metadata such as dcterms:description and dcterms:references.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Stimulus</IRI>
+        <Literal xml:lang="en">Stimulus</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://www.w3.org/2004/02/skos/core#altLabel"/>
+        <IRI>#Stimulus</IRI>
+        <Literal xml:lang="en">Stimulus definition</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#StimulusCycle</IRI>
+        <Literal xml:lang="en">One numbered repetition of introduction, stimulus, self-report and rest interventions.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#StimulusCycle</IRI>
+        <Literal xml:lang="en">Stimulus cycle</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#StimulusKind</IRI>
+        <Literal xml:lang="en">Intervention in which a selected stimulus or task is performed.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#StimulusKind</IRI>
+        <Literal xml:lang="en">Stimulus</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#StimulusReportLink</IRI>
+        <Literal xml:lang="en">A study-specific association between a reusable stimulus and a self-report instrument.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#StimulusReportLink</IRI>
+        <Literal xml:lang="en">Stimulus-to-report link</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Study</IRI>
+        <Literal xml:lang="en">An experiment or study containing configured protocols and participant sessions.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Study</IRI>
+        <Literal xml:lang="en">Study</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://www.w3.org/2004/02/skos/core#altLabel"/>
+        <IRI>#Study</IRI>
+        <Literal xml:lang="en">Experiment</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#StudyProtocol</IRI>
+        <Literal xml:lang="en">Configured study protocol selecting reusable stimuli, self-report instruments, device definitions and their associations.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#StudyProtocol</IRI>
+        <Literal xml:lang="en">Study protocol</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Supervisor</IRI>
+        <Literal xml:lang="en">Human researcher supervising or observing a session.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Supervisor</IRI>
+        <Literal xml:lang="en">Supervisor</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Target</IRI>
+        <Literal xml:lang="en">Construct or outcome targeted by an intervention, such as physical or social stress.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Target</IRI>
+        <Literal xml:lang="en">Target</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#TimelineEvent</IRI>
+        <Literal xml:lang="en">A session-owned, timestamped record that may appear in the chronological start-time sequence. The session itself is not an event in its own sequence.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#TimelineEvent</IRI>
+        <Literal xml:lang="en">Timeline event</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Walking</IRI>
+        <Literal xml:lang="en">The participant is walking.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Walking</IRI>
+        <Literal xml:lang="en">Walking</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#activeIntervention</IRI>
+        <Literal xml:lang="en">Currently running intervention in a session, if any.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#activeIntervention</IRI>
+        <Literal xml:lang="en">active intervention</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#actualSamplingFrequency</IRI>
+        <Literal xml:lang="en">Effective sampling frequency of an individual signal recording, if different from a sensor&apos;s configured sampling frequency.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#actualSamplingFrequency</IRI>
+        <Literal xml:lang="en">actual sampling frequency</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#administersInstrument</IRI>
+        <Literal xml:lang="en">Identifies the self-report instrument used in a self-report-kind intervention.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#administersInstrument</IRI>
+        <Literal xml:lang="en">administers instrument</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#afterCompletion</IRI>
+        <Literal xml:lang="en">Whether a comment was entered after the session finished, as displayed by the prototype.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#afterCompletion</IRI>
+        <Literal xml:lang="en">after completion</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#ageYears</IRI>
+        <Literal xml:lang="en">Age in completed years entered for a participant.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#ageYears</IRI>
+        <Literal xml:lang="en">age in years</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#annotationType</IRI>
+        <Literal xml:lang="en">Classifies an annotation as exactly one of the controlled values Comment or Posture.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#annotationType</IRI>
+        <Literal xml:lang="en">annotation type</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#assessesIntervention</IRI>
+        <Literal xml:lang="en">Relates a completed self-report to the intervention it assesses.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#assessesIntervention</IRI>
+        <Literal xml:lang="en">assesses intervention</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#baselineSelfReportInstrument</IRI>
+        <Literal xml:lang="en">baseline self-report instrument</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#bodyHeight</IRI>
+        <Literal xml:lang="en">Participant body height as a numeric QUDT value with a unit (for example unit:CentiM).</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#bodyHeight</IRI>
+        <Literal xml:lang="en">body height</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#bodyMass</IRI>
+        <Literal xml:lang="en">Participant body mass as a numeric QUDT value with a unit (for example unit:KiloGM).</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#bodyMass</IRI>
+        <Literal xml:lang="en">body mass</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#buzzerEnabled</IRI>
+        <Literal xml:lang="en">Whether this stimulus allows a mistake buzzer. Runtime audio availability is checked separately.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#buzzerEnabled</IRI>
+        <Literal xml:lang="en">buzzer enabled</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#commentText</IRI>
+        <Literal xml:lang="en">Text of a timestamped comment annotation.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#commentText</IRI>
+        <Literal xml:lang="en">comment text</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#cycleNumber</IRI>
+        <Literal xml:lang="en">One-based sequence number of a repeated stimulus cycle within a session.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#cycleNumber</IRI>
+        <Literal xml:lang="en">cycle number</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#definesStimulus</IRI>
+        <Literal xml:lang="en">Associates a study protocol with a reusable stimulus definition.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#definesStimulus</IRI>
+        <Literal xml:lang="en">defines stimulus</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#followsInTimeline</IRI>
+        <Literal xml:lang="en">Later in the total timeline order of one session, irrespective of interval overlap.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#followsInTimeline</IRI>
+        <Literal xml:lang="en">follows in timeline</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#gender</IRI>
+        <Literal xml:lang="en">Participant&apos;s optional selected or self-described gender category.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#gender</IRI>
+        <Literal xml:lang="en">gender</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#hairDensity</IRI>
+        <Literal xml:lang="en">Optional hair-density category: Low, Medium or High in the current interface.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#hairDensity</IRI>
+        <Literal xml:lang="en">hair density</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#hasAnnotation</IRI>
+        <Literal xml:lang="en">Associates an intervention with an annotation made during it.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#hasAnnotation</IRI>
+        <Literal xml:lang="en">has annotation</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#hasAnnotationRecording</IRI>
+        <Literal xml:lang="en">Links a session to all its annotations, including comments entered after completion.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#hasAnnotationRecording</IRI>
+        <Literal xml:lang="en">has annotation recording</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#hasEthicalReview</IRI>
+        <Literal xml:lang="en">Associates an experimental session with its applicable ethical review.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#hasEthicalReview</IRI>
+        <Literal xml:lang="en">has ethical review</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#hasExperimentalSession</IRI>
+        <Literal xml:lang="en">Links a study protocol to the sessions conducted under it.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#hasExperimentalSession</IRI>
+        <Literal xml:lang="en">has experimental session</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#hasIntervention</IRI>
+        <Literal xml:lang="en">Connects an experimental session with an individually timed intervention.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#hasIntervention</IRI>
+        <Literal xml:lang="en">has intervention</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#hasInterventionKind</IRI>
+        <Literal xml:lang="en">Indicates the baseline, introduction, stimulus, self-report, rest or recovery kind of an intervention.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#hasInterventionKind</IRI>
+        <Literal xml:lang="en">has intervention kind</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#hasLocation</IRI>
+        <Literal xml:lang="en">Location associated with a reusable stimulus or task definition.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#hasLocation</IRI>
+        <Literal xml:lang="en">has location</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#hasMaterial</IRI>
+        <Literal xml:lang="en">Material associated with a reusable stimulus or task definition.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#hasMaterial</IRI>
+        <Literal xml:lang="en">has material</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#hasParticipant</IRI>
+        <Literal xml:lang="en">Identifies the participant enrolled in an experimental session.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#hasParticipant</IRI>
+        <Literal xml:lang="en">has participant</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#hasPlannedDuration</IRI>
+        <Literal xml:lang="en">Expected duration of a reusable stimulus or task, expressed as xsd:duration.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#hasPlannedDuration</IRI>
+        <Literal xml:lang="en">has planned duration</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#hasQuestionnaireItem</IRI>
+        <Literal xml:lang="en">Links a reusable self-report instrument to its individual questionnaire items, when these are modeled.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#hasQuestionnaireItem</IRI>
+        <Literal xml:lang="en">has questionnaire item</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#hasResponse</IRI>
+        <Literal xml:lang="en">Links a completed self-report to its individual questionnaire responses.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#hasResponse</IRI>
+        <Literal xml:lang="en">has response</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#hasSelfReport</IRI>
+        <Literal xml:lang="en">Associates an experimental session with actual self-report records, not catalog definitions.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#hasSelfReport</IRI>
+        <Literal xml:lang="en">has self-report</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#hasSelfReportDescription</IRI>
+        <Literal xml:lang="en">Free-text description of a reusable self-report instrument.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#hasSelfReportDescription</IRI>
+        <Literal xml:lang="en">has self-report description</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#hasSelfReportName</IRI>
+        <Literal xml:lang="en">Display name of a reusable self-report instrument.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#hasSelfReportName</IRI>
+        <Literal xml:lang="en">has self-report name</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#hasSelfReportReference</IRI>
+        <Literal xml:lang="en">Free-text citation or reference describing a self-report instrument.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#hasSelfReportReference</IRI>
+        <Literal xml:lang="en">has self-report reference</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#hasSessionDeployment</IRI>
+        <Literal xml:lang="en">Relates a participant session to actual deployed SOSA sensors and devices when deployment details are recorded.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#hasSessionDeployment</IRI>
+        <Literal xml:lang="en">has session deployment</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#hasSessionStatus</IRI>
+        <Literal xml:lang="en">Stores the session lifecycle state: ready, in progress or complete.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#hasSessionStatus</IRI>
+        <Literal xml:lang="en">has session status</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#hasSignalRecording</IRI>
+        <Literal xml:lang="en">Links a participant session to an imported or recorded sensor observation collection.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#hasSignalRecording</IRI>
+        <Literal xml:lang="en">has signal recording</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#hasStimulusCycle</IRI>
+        <Literal xml:lang="en">Connects an experimental session with a repeatable stimulus cycle.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#hasStimulusCycle</IRI>
+        <Literal xml:lang="en">has stimulus cycle</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#hasStimulusReportLink</IRI>
+        <Literal xml:lang="en">Stores the experiment-specific stimulus/self-report many-to-many associations.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#hasStimulusReportLink</IRI>
+        <Literal xml:lang="en">has stimulus-to-report link</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#hasStudyProtocol</IRI>
+        <Literal xml:lang="en">Associates a study with its configured protocol.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#hasStudyProtocol</IRI>
+        <Literal xml:lang="en">has study protocol</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#hasSupervisor</IRI>
+        <Literal xml:lang="en">Identifies the person supervising a participant session.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#hasSupervisor</IRI>
+        <Literal xml:lang="en">has supervisor</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#hasTimeInterval</IRI>
+        <Literal xml:lang="en">Links a session, intervention, posture annotation or signal recording to an OWL-Time interval.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#hasTimeInterval</IRI>
+        <Literal xml:lang="en">has time interval</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#inStimulusCycle</IRI>
+        <Literal xml:lang="en">Groups an introduction, stimulus, self-report or rest intervention into a repeatable cycle.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#inStimulusCycle</IRI>
+        <Literal xml:lang="en">in stimulus cycle</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#interventionOrder</IRI>
+        <Literal xml:lang="en">Optional one-based ordering of an intervention within its session.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#interventionOrder</IRI>
+        <Literal xml:lang="en">intervention order</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#isAppliedTo</IRI>
+        <Literal xml:lang="en">Relates an intervention to the participant to whom it was applied.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#isAppliedTo</IRI>
+        <Literal xml:lang="en">is applied to</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#lastSavedAt</IRI>
+        <Literal xml:lang="en">Timestamp of the latest saved state of a participant session.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#lastSavedAt</IRI>
+        <Literal xml:lang="en">last saved at</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#linkInstrument</IRI>
+        <Literal xml:lang="en">Specifies the self-report instrument on one experiment-specific link.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#linkInstrument</IRI>
+        <Literal xml:lang="en">link instrument</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#linkStimulus</IRI>
+        <Literal xml:lang="en">Identifies the stimulus definition associated with a self-report instrument in a study protocol.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#linkStimulus</IRI>
+        <Literal xml:lang="en">link stimulus</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#nextInTimeline</IRI>
+        <Literal xml:lang="en">Immediately following timestamped record in the same session ordered by start time, breaking equal-time ties lexically by record IRI. Does not imply time:before or non-overlap.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#nextInTimeline</IRI>
+        <Literal xml:lang="en">next in timeline</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#occupation</IRI>
+        <Literal xml:lang="en">Participant&apos;s optional occupation or role.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#occupation</IRI>
+        <Literal xml:lang="en">occupation</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#occursInSession</IRI>
+        <Literal xml:lang="en">Relates an intervention to the session in which it occurs.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#occursInSession</IRI>
+        <Literal xml:lang="en">occurs in session</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#offersSelfReportInstrument</IRI>
+        <Literal xml:lang="en">Assigns a reusable self-report instrument to a specific experiment protocol.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#offersSelfReportInstrument</IRI>
+        <Literal xml:lang="en">offers self-report instrument</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#postureValue</IRI>
+        <Literal xml:lang="en">Records sitting, walking or standing for a posture-annotation interval.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#postureValue</IRI>
+        <Literal xml:lang="en">posture value</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#precedesInTimeline</IRI>
+        <Literal xml:lang="en">Earlier in the total timeline order of one session (timestamp with IRI tie-break), including when intervals overlap. This is not time:before.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#precedesInTimeline</IRI>
+        <Literal xml:lang="en">precedes in timeline</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#previousInTimeline</IRI>
+        <Literal xml:lang="en">Immediately preceding timestamped record in the same session.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#previousInTimeline</IRI>
+        <Literal xml:lang="en">previous in timeline</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#recordsSelfReport</IRI>
+        <Literal xml:lang="en">Links a self-report-kind intervention to its completed self-report record.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#recordsSelfReport</IRI>
+        <Literal xml:lang="en">records self-report</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#reportedBy</IRI>
+        <Literal xml:lang="en">Identifies the participant who provided a self-report.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#reportedBy</IRI>
+        <Literal xml:lang="en">reported by</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#respondsTo</IRI>
+        <Literal xml:lang="en">Identifies the questionnaire item answered by a self-report response.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#respondsTo</IRI>
+        <Literal xml:lang="en">responds to</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#samplingFrequency</IRI>
+        <Literal xml:lang="en">Configured sensor sampling frequency as a QUDT quantity value, normally expressed in hertz (unit:HZ).</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#samplingFrequency</IRI>
+        <Literal xml:lang="en">sampling frequency</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#sensorPlacement</IRI>
+        <Literal xml:lang="en">Position or placement description for a sensor in a device definition.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#sensorPlacement</IRI>
+        <Literal xml:lang="en">sensor placement</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#separateBaselineReport</IRI>
+        <Literal xml:lang="en">separate baseline self-report step</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#skinColorDescription</IRI>
+        <Literal xml:lang="en">Optional self-described skin-color text, subject to applicable data-protection safeguards.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#skinColorDescription</IRI>
+        <Literal xml:lang="en">skin color description</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#supervises</IRI>
+        <Literal xml:lang="en">Relates a session supervisor to a participant under supervision.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#supervises</IRI>
+        <Literal xml:lang="en">supervises</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#targetsConstruct</IRI>
+        <Literal xml:lang="en">Indicates the target construct that an intervention is intended to elicit or affect.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#targetsConstruct</IRI>
+        <Literal xml:lang="en">targets construct</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#usesDevice</IRI>
+        <Literal xml:lang="en">Assigns a catalog device to an experiment in setup; the session displays it without selecting it again.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#usesDevice</IRI>
+        <Literal xml:lang="en">uses device</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#usesInstrument</IRI>
+        <Literal xml:lang="en">Identifies the reusable questionnaire or scale used in an actual self-report.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#usesInstrument</IRI>
+        <Literal xml:lang="en">uses instrument</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#usesStimulus</IRI>
+        <Literal xml:lang="en">Identifies the reusable stimulus definition used by a particular stimulus-kind intervention.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#usesStimulus</IRI>
+        <Literal xml:lang="en">uses stimulus</Literal>
+    </AnnotationAssertion>
+</Ontology>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+

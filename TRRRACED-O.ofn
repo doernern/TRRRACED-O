@@ -1,0 +1,932 @@
+Prefix(:=<https://www.w3id.org/TRRRACED-O#>)
+Prefix(owl:=<http://www.w3.org/2002/07/owl#>)
+Prefix(rdf:=<http://www.w3.org/1999/02/22-rdf-syntax-ns#>)
+Prefix(xml:=<http://www.w3.org/XML/1998/namespace>)
+Prefix(xsd:=<http://www.w3.org/2001/XMLSchema#>)
+Prefix(rdfs:=<http://www.w3.org/2000/01/rdf-schema#>)
+
+
+Ontology(<https://www.w3id.org/TRRRACED-O>
+<https://www.w3id.org/TRRRACED-O/1.0>
+Import(<https://burbachs.github.io/WISDOM/documentation/ontology.ttl>)
+Annotation(<http://purl.org/dc/terms/abstract> "Ontology for stress experiments, sessions, interventions, annotations and sensor data."@en)
+Annotation(<http://purl.org/dc/terms/author> <https://orcid.org/0000-0003-3458-4748>)
+Annotation(<http://purl.org/dc/terms/author> <https://orcid.org/0009-0004-0088-8633>)
+Annotation(<http://purl.org/dc/terms/author> <https://orcid.org/0009-0009-5585-2183>)
+Annotation(<http://purl.org/dc/terms/contributor> <https://orcid.org/0000-0003-3458-4748>)
+Annotation(<http://purl.org/dc/terms/contributor> <https://orcid.org/0009-0004-0088-8633>)
+Annotation(<http://purl.org/dc/terms/contributor> <https://orcid.org/0009-0009-5585-2183>)
+Annotation(<http://purl.org/dc/terms/created> "2026-10-06"^^xsd:date)
+Annotation(<http://purl.org/dc/terms/creator> <https://orcid.org/0000-0003-3458-4748>)
+Annotation(<http://purl.org/dc/terms/creator> <https://orcid.org/0009-0004-0088-8633>)
+Annotation(<http://purl.org/dc/terms/creator> <https://orcid.org/0009-0009-5585-2183>)
+Annotation(<http://purl.org/dc/terms/description> "Vocabulary for configuring experiments and capturing temporally structured stress annotations and observations."@en)
+Annotation(<http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by-nc-sa/4.0/>)
+Annotation(<http://purl.org/dc/terms/modified> "2026-11-13"^^xsd:date)
+Annotation(<http://purl.org/dc/terms/subject> "Experiment, Stress"@en)
+Annotation(<http://purl.org/dc/terms/title> "TRRRACED-O"@en)
+Annotation(<http://purl.org/vocab/vann/preferredNamespacePrefix> "stress")
+Annotation(<http://purl.org/vocab/vann/preferredNamespaceUri> "https://www.w3id.org/TRRRACED-O#")
+Annotation(<http://schema.org/codeRepository> <https://github.com/doernern/TRRRACED-O/>)
+Annotation(rdfs:comment "Ontology for studies, protocols, timed interventions, human annotations, self-reports and sensor recordings."@en)
+Annotation(rdfs:label "TRRRACED-O"@en)
+Annotation(owl:versionInfo "1.0")
+Annotation(<http://www.w3.org/2004/02/skos/core#altLabel> "TRRRACED-O"@en)
+
+Declaration(Class(<http://www.w3.org/ns/sosa/Deployment>))
+Declaration(Class(<http://www.w3.org/ns/sosa/ObservationCollection>))
+Declaration(Class(<http://xmlns.com/foaf/0.1/Person>))
+Declaration(Class(<https://burbachs.github.io/WISDOM/wisdom.owl#Activity>))
+Declaration(Class(<https://burbachs.github.io/WISDOM/wisdom.owl#HumanObserver>))
+Declaration(Class(<https://burbachs.github.io/WISDOM/wisdom.owl#Subject>))
+Declaration(Class(:AnnotationRecording))
+Declaration(Class(:AnnotationType))
+Declaration(Class(:CommentAnnotation))
+Declaration(Class(:Device))
+Declaration(Class(:EthicalReview))
+Declaration(Class(:ExperimentalSession))
+Declaration(Class(:Intervention))
+Declaration(Class(:InterventionKind))
+Declaration(Class(:Participant))
+Declaration(Class(:PostureAnnotation))
+Declaration(Class(:PostureValue))
+Declaration(Class(:QuestionnaireItem))
+Declaration(Class(:SelfReport))
+Declaration(Class(:SelfReportInstrument))
+Declaration(Class(:SelfReportResponse))
+Declaration(Class(:SensorDeployment))
+Declaration(Class(:SessionStatus))
+Declaration(Class(:SignalRecording))
+Declaration(Class(:Stimulus))
+Declaration(Class(:StimulusCycle))
+Declaration(Class(:StimulusReportLink))
+Declaration(Class(:Study))
+Declaration(Class(:StudyProtocol))
+Declaration(Class(:Supervisor))
+Declaration(Class(:Target))
+Declaration(Class(:TimelineEvent))
+Declaration(ObjectProperty(<http://www.w3.org/ns/sosa/hasMember>))
+Declaration(ObjectProperty(:activeIntervention))
+Declaration(ObjectProperty(:actualSamplingFrequency))
+Declaration(ObjectProperty(:administersInstrument))
+Declaration(ObjectProperty(:annotationType))
+Declaration(ObjectProperty(:assessesIntervention))
+Declaration(ObjectProperty(:baselineSelfReportInstrument))
+Declaration(ObjectProperty(:bodyHeight))
+Declaration(ObjectProperty(:bodyMass))
+Declaration(ObjectProperty(:definesStimulus))
+Declaration(ObjectProperty(:followsInTimeline))
+Declaration(ObjectProperty(:hasAnnotation))
+Declaration(ObjectProperty(:hasAnnotationRecording))
+Declaration(ObjectProperty(:hasEthicalReview))
+Declaration(ObjectProperty(:hasExperimentalSession))
+Declaration(ObjectProperty(:hasIntervention))
+Declaration(ObjectProperty(:hasInterventionKind))
+Declaration(ObjectProperty(:hasParticipant))
+Declaration(ObjectProperty(:hasQuestionnaireItem))
+Declaration(ObjectProperty(:hasResponse))
+Declaration(ObjectProperty(:hasSelfReport))
+Declaration(ObjectProperty(:hasSessionDeployment))
+Declaration(ObjectProperty(:hasSessionStatus))
+Declaration(ObjectProperty(:hasSignalRecording))
+Declaration(ObjectProperty(:hasStimulusCycle))
+Declaration(ObjectProperty(:hasStimulusReportLink))
+Declaration(ObjectProperty(:hasStudyProtocol))
+Declaration(ObjectProperty(:hasSupervisor))
+Declaration(ObjectProperty(:hasTimeInterval))
+Declaration(ObjectProperty(:inStimulusCycle))
+Declaration(ObjectProperty(:isAppliedTo))
+Declaration(ObjectProperty(:linkInstrument))
+Declaration(ObjectProperty(:linkStimulus))
+Declaration(ObjectProperty(:nextInTimeline))
+Declaration(ObjectProperty(:occursInSession))
+Declaration(ObjectProperty(:offersSelfReportInstrument))
+Declaration(ObjectProperty(:postureValue))
+Declaration(ObjectProperty(:precedesInTimeline))
+Declaration(ObjectProperty(:previousInTimeline))
+Declaration(ObjectProperty(:recordsSelfReport))
+Declaration(ObjectProperty(:reportedBy))
+Declaration(ObjectProperty(:respondsTo))
+Declaration(ObjectProperty(:samplingFrequency))
+Declaration(ObjectProperty(:supervises))
+Declaration(ObjectProperty(:targetsConstruct))
+Declaration(ObjectProperty(:usesDevice))
+Declaration(ObjectProperty(:usesInstrument))
+Declaration(ObjectProperty(:usesStimulus))
+Declaration(DataProperty(:afterCompletion))
+Declaration(DataProperty(:ageYears))
+Declaration(DataProperty(:buzzerEnabled))
+Declaration(DataProperty(:commentText))
+Declaration(DataProperty(:cycleNumber))
+Declaration(DataProperty(:gender))
+Declaration(DataProperty(:hairDensity))
+Declaration(DataProperty(:hasLocation))
+Declaration(DataProperty(:hasMaterial))
+Declaration(DataProperty(:hasPlannedDuration))
+Declaration(DataProperty(:hasSelfReportDescription))
+Declaration(DataProperty(:hasSelfReportName))
+Declaration(DataProperty(:hasSelfReportReference))
+Declaration(DataProperty(:interventionOrder))
+Declaration(DataProperty(:lastSavedAt))
+Declaration(DataProperty(:occupation))
+Declaration(DataProperty(:sensorPlacement))
+Declaration(DataProperty(:separateBaselineReport))
+Declaration(DataProperty(:skinColorDescription))
+Declaration(NamedIndividual(<https://orcid.org/0000-0003-3458-4748>))
+Declaration(NamedIndividual(<https://orcid.org/0009-0004-0088-8633>))
+Declaration(NamedIndividual(<https://orcid.org/0009-0009-5585-2183>))
+Declaration(NamedIndividual(:BaselineKind))
+Declaration(NamedIndividual(:Comment))
+Declaration(NamedIndividual(:Complete))
+Declaration(NamedIndividual(:InProgress))
+Declaration(NamedIndividual(:IntroductionKind))
+Declaration(NamedIndividual(:Posture))
+Declaration(NamedIndividual(:Ready))
+Declaration(NamedIndividual(:RecoveryKind))
+Declaration(NamedIndividual(:RestKind))
+Declaration(NamedIndividual(:SelfReportKind))
+Declaration(NamedIndividual(:Sitting))
+Declaration(NamedIndividual(:Standing))
+Declaration(NamedIndividual(:StimulusKind))
+Declaration(NamedIndividual(:Walking))
+Declaration(AnnotationProperty(<http://purl.org/dc/terms/abstract>))
+Declaration(AnnotationProperty(<http://purl.org/dc/terms/author>))
+Declaration(AnnotationProperty(<http://purl.org/dc/terms/contributor>))
+Declaration(AnnotationProperty(<http://purl.org/dc/terms/created>))
+Declaration(AnnotationProperty(<http://purl.org/dc/terms/creator>))
+Declaration(AnnotationProperty(<http://purl.org/dc/terms/description>))
+Declaration(AnnotationProperty(<http://purl.org/dc/terms/identifier>))
+Declaration(AnnotationProperty(<http://purl.org/dc/terms/license>))
+Declaration(AnnotationProperty(<http://purl.org/dc/terms/modified>))
+Declaration(AnnotationProperty(<http://purl.org/dc/terms/references>))
+Declaration(AnnotationProperty(<http://purl.org/dc/terms/subject>))
+Declaration(AnnotationProperty(<http://purl.org/dc/terms/title>))
+Declaration(AnnotationProperty(<http://schema.org/codeRepository>))
+Declaration(AnnotationProperty(<http://www.w3.org/2004/02/skos/core#altLabel>))
+Declaration(AnnotationProperty(<http://xmlns.com/foaf/0.1/homepage>))
+Declaration(AnnotationProperty(<http://xmlns.com/foaf/0.1/mbox>))
+Declaration(Datatype(xsd:date))
+Declaration(Datatype(xsd:duration))
+
+############################
+#   Object Properties
+############################
+
+# Object Property: :activeIntervention (active intervention)
+
+AnnotationAssertion(rdfs:comment :activeIntervention "Currently running intervention in a session, if any."@en)
+AnnotationAssertion(rdfs:label :activeIntervention "active intervention"@en)
+ObjectPropertyDomain(:activeIntervention :ExperimentalSession)
+ObjectPropertyRange(:activeIntervention :Intervention)
+
+# Object Property: :actualSamplingFrequency (actual sampling frequency)
+
+AnnotationAssertion(rdfs:comment :actualSamplingFrequency "Effective sampling frequency of an individual signal recording, if different from a sensor's configured sampling frequency."@en)
+AnnotationAssertion(rdfs:label :actualSamplingFrequency "actual sampling frequency"@en)
+ObjectPropertyDomain(:actualSamplingFrequency :SignalRecording)
+ObjectPropertyRange(:actualSamplingFrequency <http://qudt.org/schema/qudt/QuantityValue>)
+
+# Object Property: :administersInstrument (administers instrument)
+
+AnnotationAssertion(rdfs:comment :administersInstrument "Identifies the self-report instrument used in a self-report-kind intervention."@en)
+AnnotationAssertion(rdfs:label :administersInstrument "administers instrument"@en)
+ObjectPropertyDomain(:administersInstrument :Intervention)
+ObjectPropertyRange(:administersInstrument :SelfReportInstrument)
+
+# Object Property: :annotationType (annotation type)
+
+AnnotationAssertion(rdfs:comment :annotationType "Classifies an annotation as exactly one of the controlled values Comment or Posture."@en)
+AnnotationAssertion(rdfs:label :annotationType "annotation type"@en)
+ObjectPropertyDomain(:annotationType :AnnotationRecording)
+ObjectPropertyRange(:annotationType :AnnotationType)
+
+# Object Property: :assessesIntervention (assesses intervention)
+
+AnnotationAssertion(rdfs:comment :assessesIntervention "Relates a completed self-report to the intervention it assesses."@en)
+AnnotationAssertion(rdfs:label :assessesIntervention "assesses intervention"@en)
+ObjectPropertyDomain(:assessesIntervention :SelfReport)
+ObjectPropertyRange(:assessesIntervention :Intervention)
+
+# Object Property: :baselineSelfReportInstrument (baseline self-report instrument)
+
+AnnotationAssertion(rdfs:label :baselineSelfReportInstrument "baseline self-report instrument"@en)
+ObjectPropertyDomain(:baselineSelfReportInstrument :StudyProtocol)
+ObjectPropertyRange(:baselineSelfReportInstrument :SelfReportInstrument)
+
+# Object Property: :bodyHeight (body height)
+
+AnnotationAssertion(rdfs:comment :bodyHeight "Participant body height as a numeric QUDT value with a unit (for example unit:CentiM)."@en)
+AnnotationAssertion(rdfs:label :bodyHeight "body height"@en)
+ObjectPropertyDomain(:bodyHeight :Participant)
+ObjectPropertyRange(:bodyHeight <http://qudt.org/schema/qudt/QuantityValue>)
+
+# Object Property: :bodyMass (body mass)
+
+AnnotationAssertion(rdfs:comment :bodyMass "Participant body mass as a numeric QUDT value with a unit (for example unit:KiloGM)."@en)
+AnnotationAssertion(rdfs:label :bodyMass "body mass"@en)
+ObjectPropertyDomain(:bodyMass :Participant)
+ObjectPropertyRange(:bodyMass <http://qudt.org/schema/qudt/QuantityValue>)
+
+# Object Property: :definesStimulus (defines stimulus)
+
+AnnotationAssertion(rdfs:comment :definesStimulus "Associates a study protocol with a reusable stimulus definition."@en)
+AnnotationAssertion(rdfs:label :definesStimulus "defines stimulus"@en)
+ObjectPropertyDomain(:definesStimulus :StudyProtocol)
+ObjectPropertyRange(:definesStimulus :Stimulus)
+
+# Object Property: :followsInTimeline (follows in timeline)
+
+AnnotationAssertion(rdfs:comment :followsInTimeline "Later in the total timeline order of one session, irrespective of interval overlap."@en)
+AnnotationAssertion(rdfs:label :followsInTimeline "follows in timeline"@en)
+InverseObjectProperties(:followsInTimeline :precedesInTimeline)
+TransitiveObjectProperty(:followsInTimeline)
+ObjectPropertyDomain(:followsInTimeline :TimelineEvent)
+ObjectPropertyRange(:followsInTimeline :TimelineEvent)
+
+# Object Property: :hasAnnotation (has annotation)
+
+AnnotationAssertion(rdfs:comment :hasAnnotation "Associates an intervention with an annotation made during it."@en)
+AnnotationAssertion(rdfs:label :hasAnnotation "has annotation"@en)
+ObjectPropertyDomain(:hasAnnotation :Intervention)
+ObjectPropertyRange(:hasAnnotation :AnnotationRecording)
+
+# Object Property: :hasAnnotationRecording (has annotation recording)
+
+AnnotationAssertion(rdfs:comment :hasAnnotationRecording "Links a session to all its annotations, including comments entered after completion."@en)
+AnnotationAssertion(rdfs:label :hasAnnotationRecording "has annotation recording"@en)
+ObjectPropertyDomain(:hasAnnotationRecording :ExperimentalSession)
+ObjectPropertyRange(:hasAnnotationRecording :AnnotationRecording)
+
+# Object Property: :hasEthicalReview (has ethical review)
+
+AnnotationAssertion(rdfs:comment :hasEthicalReview "Associates an experimental session with its applicable ethical review."@en)
+AnnotationAssertion(rdfs:label :hasEthicalReview "has ethical review"@en)
+ObjectPropertyDomain(:hasEthicalReview :ExperimentalSession)
+ObjectPropertyRange(:hasEthicalReview :EthicalReview)
+
+# Object Property: :hasExperimentalSession (has experimental session)
+
+AnnotationAssertion(rdfs:comment :hasExperimentalSession "Links a study protocol to the sessions conducted under it."@en)
+AnnotationAssertion(rdfs:label :hasExperimentalSession "has experimental session"@en)
+ObjectPropertyDomain(:hasExperimentalSession :StudyProtocol)
+ObjectPropertyRange(:hasExperimentalSession :ExperimentalSession)
+
+# Object Property: :hasIntervention (has intervention)
+
+AnnotationAssertion(rdfs:comment :hasIntervention "Connects an experimental session with an individually timed intervention."@en)
+AnnotationAssertion(rdfs:label :hasIntervention "has intervention"@en)
+InverseObjectProperties(:hasIntervention :occursInSession)
+ObjectPropertyDomain(:hasIntervention :ExperimentalSession)
+ObjectPropertyRange(:hasIntervention :Intervention)
+
+# Object Property: :hasInterventionKind (has intervention kind)
+
+AnnotationAssertion(rdfs:comment :hasInterventionKind "Indicates the baseline, introduction, stimulus, self-report, rest or recovery kind of an intervention."@en)
+AnnotationAssertion(rdfs:label :hasInterventionKind "has intervention kind"@en)
+ObjectPropertyDomain(:hasInterventionKind :Intervention)
+ObjectPropertyRange(:hasInterventionKind :InterventionKind)
+
+# Object Property: :hasParticipant (has participant)
+
+AnnotationAssertion(rdfs:comment :hasParticipant "Identifies the participant enrolled in an experimental session."@en)
+AnnotationAssertion(rdfs:label :hasParticipant "has participant"@en)
+ObjectPropertyDomain(:hasParticipant :ExperimentalSession)
+ObjectPropertyRange(:hasParticipant :Participant)
+
+# Object Property: :hasQuestionnaireItem (has questionnaire item)
+
+AnnotationAssertion(rdfs:comment :hasQuestionnaireItem "Links a reusable self-report instrument to its individual questionnaire items, when these are modeled."@en)
+AnnotationAssertion(rdfs:label :hasQuestionnaireItem "has questionnaire item"@en)
+ObjectPropertyDomain(:hasQuestionnaireItem :SelfReportInstrument)
+ObjectPropertyRange(:hasQuestionnaireItem :QuestionnaireItem)
+
+# Object Property: :hasResponse (has response)
+
+AnnotationAssertion(rdfs:comment :hasResponse "Links a completed self-report to its individual questionnaire responses."@en)
+AnnotationAssertion(rdfs:label :hasResponse "has response"@en)
+ObjectPropertyDomain(:hasResponse :SelfReport)
+ObjectPropertyRange(:hasResponse :SelfReportResponse)
+
+# Object Property: :hasSelfReport (has self-report)
+
+AnnotationAssertion(rdfs:comment :hasSelfReport "Associates an experimental session with actual self-report records, not catalog definitions."@en)
+AnnotationAssertion(rdfs:label :hasSelfReport "has self-report"@en)
+ObjectPropertyDomain(:hasSelfReport :ExperimentalSession)
+ObjectPropertyRange(:hasSelfReport :SelfReport)
+
+# Object Property: :hasSessionDeployment (has session deployment)
+
+AnnotationAssertion(rdfs:comment :hasSessionDeployment "Relates a participant session to actual deployed SOSA sensors and devices when deployment details are recorded."@en)
+AnnotationAssertion(rdfs:label :hasSessionDeployment "has session deployment"@en)
+ObjectPropertyDomain(:hasSessionDeployment :ExperimentalSession)
+ObjectPropertyRange(:hasSessionDeployment :SensorDeployment)
+
+# Object Property: :hasSessionStatus (has session status)
+
+AnnotationAssertion(rdfs:comment :hasSessionStatus "Stores the session lifecycle state: ready, in progress or complete."@en)
+AnnotationAssertion(rdfs:label :hasSessionStatus "has session status"@en)
+ObjectPropertyDomain(:hasSessionStatus :ExperimentalSession)
+ObjectPropertyRange(:hasSessionStatus :SessionStatus)
+
+# Object Property: :hasSignalRecording (has signal recording)
+
+AnnotationAssertion(rdfs:comment :hasSignalRecording "Links a participant session to an imported or recorded sensor observation collection."@en)
+AnnotationAssertion(rdfs:label :hasSignalRecording "has signal recording"@en)
+ObjectPropertyDomain(:hasSignalRecording :ExperimentalSession)
+ObjectPropertyRange(:hasSignalRecording :SignalRecording)
+
+# Object Property: :hasStimulusCycle (has stimulus cycle)
+
+AnnotationAssertion(rdfs:comment :hasStimulusCycle "Connects an experimental session with a repeatable stimulus cycle."@en)
+AnnotationAssertion(rdfs:label :hasStimulusCycle "has stimulus cycle"@en)
+ObjectPropertyDomain(:hasStimulusCycle :ExperimentalSession)
+ObjectPropertyRange(:hasStimulusCycle :StimulusCycle)
+
+# Object Property: :hasStimulusReportLink (has stimulus-to-report link)
+
+AnnotationAssertion(rdfs:comment :hasStimulusReportLink "Stores the experiment-specific stimulus/self-report many-to-many associations."@en)
+AnnotationAssertion(rdfs:label :hasStimulusReportLink "has stimulus-to-report link"@en)
+ObjectPropertyDomain(:hasStimulusReportLink :StudyProtocol)
+ObjectPropertyRange(:hasStimulusReportLink :StimulusReportLink)
+
+# Object Property: :hasStudyProtocol (has study protocol)
+
+AnnotationAssertion(rdfs:comment :hasStudyProtocol "Associates a study with its configured protocol."@en)
+AnnotationAssertion(rdfs:label :hasStudyProtocol "has study protocol"@en)
+ObjectPropertyDomain(:hasStudyProtocol :Study)
+ObjectPropertyRange(:hasStudyProtocol :StudyProtocol)
+
+# Object Property: :hasSupervisor (has supervisor)
+
+AnnotationAssertion(rdfs:comment :hasSupervisor "Identifies the person supervising a participant session."@en)
+AnnotationAssertion(rdfs:label :hasSupervisor "has supervisor"@en)
+ObjectPropertyDomain(:hasSupervisor :ExperimentalSession)
+ObjectPropertyRange(:hasSupervisor :Supervisor)
+
+# Object Property: :hasTimeInterval (has time interval)
+
+AnnotationAssertion(rdfs:comment :hasTimeInterval "Links a session, intervention, posture annotation or signal recording to an OWL-Time interval."@en)
+AnnotationAssertion(rdfs:label :hasTimeInterval "has time interval"@en)
+SubObjectPropertyOf(:hasTimeInterval <http://www.w3.org/2006/time#hasTime>)
+ObjectPropertyRange(:hasTimeInterval <http://www.w3.org/2006/time#Interval>)
+
+# Object Property: :inStimulusCycle (in stimulus cycle)
+
+AnnotationAssertion(rdfs:comment :inStimulusCycle "Groups an introduction, stimulus, self-report or rest intervention into a repeatable cycle."@en)
+AnnotationAssertion(rdfs:label :inStimulusCycle "in stimulus cycle"@en)
+ObjectPropertyDomain(:inStimulusCycle :Intervention)
+ObjectPropertyRange(:inStimulusCycle :StimulusCycle)
+
+# Object Property: :isAppliedTo (is applied to)
+
+AnnotationAssertion(rdfs:comment :isAppliedTo "Relates an intervention to the participant to whom it was applied."@en)
+AnnotationAssertion(rdfs:label :isAppliedTo "is applied to"@en)
+ObjectPropertyDomain(:isAppliedTo :Intervention)
+ObjectPropertyRange(:isAppliedTo :Participant)
+
+# Object Property: :linkInstrument (link instrument)
+
+AnnotationAssertion(rdfs:comment :linkInstrument "Specifies the self-report instrument on one experiment-specific link."@en)
+AnnotationAssertion(rdfs:label :linkInstrument "link instrument"@en)
+ObjectPropertyDomain(:linkInstrument :StimulusReportLink)
+ObjectPropertyRange(:linkInstrument :SelfReportInstrument)
+
+# Object Property: :linkStimulus (link stimulus)
+
+AnnotationAssertion(rdfs:comment :linkStimulus "Identifies the stimulus definition associated with a self-report instrument in a study protocol."@en)
+AnnotationAssertion(rdfs:label :linkStimulus "link stimulus"@en)
+ObjectPropertyDomain(:linkStimulus :StimulusReportLink)
+ObjectPropertyRange(:linkStimulus :Stimulus)
+
+# Object Property: :nextInTimeline (next in timeline)
+
+AnnotationAssertion(rdfs:comment :nextInTimeline "Immediately following timestamped record in the same session ordered by start time, breaking equal-time ties lexically by record IRI. Does not imply time:before or non-overlap."@en)
+AnnotationAssertion(rdfs:label :nextInTimeline "next in timeline"@en)
+SubObjectPropertyOf(:nextInTimeline :precedesInTimeline)
+InverseObjectProperties(:nextInTimeline :previousInTimeline)
+AsymmetricObjectProperty(:nextInTimeline)
+IrreflexiveObjectProperty(:nextInTimeline)
+ObjectPropertyDomain(:nextInTimeline :TimelineEvent)
+ObjectPropertyRange(:nextInTimeline :TimelineEvent)
+
+# Object Property: :occursInSession (occurs in session)
+
+AnnotationAssertion(rdfs:comment :occursInSession "Relates an intervention to the session in which it occurs."@en)
+AnnotationAssertion(rdfs:label :occursInSession "occurs in session"@en)
+ObjectPropertyDomain(:occursInSession :Intervention)
+ObjectPropertyRange(:occursInSession :ExperimentalSession)
+
+# Object Property: :offersSelfReportInstrument (offers self-report instrument)
+
+AnnotationAssertion(rdfs:comment :offersSelfReportInstrument "Assigns a reusable self-report instrument to a specific experiment protocol."@en)
+AnnotationAssertion(rdfs:label :offersSelfReportInstrument "offers self-report instrument"@en)
+ObjectPropertyDomain(:offersSelfReportInstrument :StudyProtocol)
+ObjectPropertyRange(:offersSelfReportInstrument :SelfReportInstrument)
+
+# Object Property: :postureValue (posture value)
+
+AnnotationAssertion(rdfs:comment :postureValue "Records sitting, walking or standing for a posture-annotation interval."@en)
+AnnotationAssertion(rdfs:label :postureValue "posture value"@en)
+ObjectPropertyDomain(:postureValue :PostureAnnotation)
+ObjectPropertyRange(:postureValue :PostureValue)
+
+# Object Property: :precedesInTimeline (precedes in timeline)
+
+AnnotationAssertion(rdfs:comment :precedesInTimeline "Earlier in the total timeline order of one session (timestamp with IRI tie-break), including when intervals overlap. This is not time:before."@en)
+AnnotationAssertion(rdfs:label :precedesInTimeline "precedes in timeline"@en)
+TransitiveObjectProperty(:precedesInTimeline)
+ObjectPropertyDomain(:precedesInTimeline :TimelineEvent)
+ObjectPropertyRange(:precedesInTimeline :TimelineEvent)
+
+# Object Property: :previousInTimeline (previous in timeline)
+
+AnnotationAssertion(rdfs:comment :previousInTimeline "Immediately preceding timestamped record in the same session."@en)
+AnnotationAssertion(rdfs:label :previousInTimeline "previous in timeline"@en)
+SubObjectPropertyOf(:previousInTimeline :followsInTimeline)
+AsymmetricObjectProperty(:previousInTimeline)
+IrreflexiveObjectProperty(:previousInTimeline)
+ObjectPropertyDomain(:previousInTimeline :TimelineEvent)
+ObjectPropertyRange(:previousInTimeline :TimelineEvent)
+
+# Object Property: :recordsSelfReport (records self-report)
+
+AnnotationAssertion(rdfs:comment :recordsSelfReport "Links a self-report-kind intervention to its completed self-report record."@en)
+AnnotationAssertion(rdfs:label :recordsSelfReport "records self-report"@en)
+ObjectPropertyDomain(:recordsSelfReport :Intervention)
+ObjectPropertyRange(:recordsSelfReport :SelfReport)
+
+# Object Property: :reportedBy (reported by)
+
+AnnotationAssertion(rdfs:comment :reportedBy "Identifies the participant who provided a self-report."@en)
+AnnotationAssertion(rdfs:label :reportedBy "reported by"@en)
+ObjectPropertyDomain(:reportedBy :SelfReport)
+ObjectPropertyRange(:reportedBy :Participant)
+
+# Object Property: :respondsTo (responds to)
+
+AnnotationAssertion(rdfs:comment :respondsTo "Identifies the questionnaire item answered by a self-report response."@en)
+AnnotationAssertion(rdfs:label :respondsTo "responds to"@en)
+ObjectPropertyDomain(:respondsTo :SelfReportResponse)
+ObjectPropertyRange(:respondsTo :QuestionnaireItem)
+
+# Object Property: :samplingFrequency (sampling frequency)
+
+AnnotationAssertion(rdfs:comment :samplingFrequency "Configured sensor sampling frequency as a QUDT quantity value, normally expressed in hertz (unit:HZ)."@en)
+AnnotationAssertion(rdfs:label :samplingFrequency "sampling frequency"@en)
+ObjectPropertyDomain(:samplingFrequency <http://www.w3.org/ns/sosa/Sensor>)
+ObjectPropertyRange(:samplingFrequency <http://qudt.org/schema/qudt/QuantityValue>)
+
+# Object Property: :supervises (supervises)
+
+AnnotationAssertion(rdfs:comment :supervises "Relates a session supervisor to a participant under supervision."@en)
+AnnotationAssertion(rdfs:label :supervises "supervises"@en)
+ObjectPropertyDomain(:supervises :Supervisor)
+ObjectPropertyRange(:supervises :Participant)
+
+# Object Property: :targetsConstruct (targets construct)
+
+AnnotationAssertion(rdfs:comment :targetsConstruct "Indicates the target construct that an intervention is intended to elicit or affect."@en)
+AnnotationAssertion(rdfs:label :targetsConstruct "targets construct"@en)
+ObjectPropertyDomain(:targetsConstruct :Stimulus)
+ObjectPropertyRange(:targetsConstruct :Target)
+
+# Object Property: :usesDevice (uses device)
+
+AnnotationAssertion(rdfs:comment :usesDevice "Assigns a catalog device to an experiment in setup; the session displays it without selecting it again."@en)
+AnnotationAssertion(rdfs:label :usesDevice "uses device"@en)
+ObjectPropertyDomain(:usesDevice :StudyProtocol)
+ObjectPropertyRange(:usesDevice :Device)
+
+# Object Property: :usesInstrument (uses instrument)
+
+AnnotationAssertion(rdfs:comment :usesInstrument "Identifies the reusable questionnaire or scale used in an actual self-report."@en)
+AnnotationAssertion(rdfs:label :usesInstrument "uses instrument"@en)
+ObjectPropertyDomain(:usesInstrument :SelfReport)
+ObjectPropertyRange(:usesInstrument :SelfReportInstrument)
+
+# Object Property: :usesStimulus (uses stimulus)
+
+AnnotationAssertion(rdfs:comment :usesStimulus "Identifies the reusable stimulus definition used by a particular stimulus-kind intervention."@en)
+AnnotationAssertion(rdfs:label :usesStimulus "uses stimulus"@en)
+ObjectPropertyDomain(:usesStimulus :Intervention)
+ObjectPropertyRange(:usesStimulus :Stimulus)
+
+
+############################
+#   Data Properties
+############################
+
+# Data Property: :afterCompletion (after completion)
+
+AnnotationAssertion(rdfs:comment :afterCompletion "Whether a comment was entered after the session finished, as displayed by the prototype."@en)
+AnnotationAssertion(rdfs:label :afterCompletion "after completion"@en)
+DataPropertyDomain(:afterCompletion :CommentAnnotation)
+DataPropertyRange(:afterCompletion xsd:boolean)
+
+# Data Property: :ageYears (age in years)
+
+AnnotationAssertion(rdfs:comment :ageYears "Age in completed years entered for a participant."@en)
+AnnotationAssertion(rdfs:label :ageYears "age in years"@en)
+DataPropertyDomain(:ageYears :Participant)
+DataPropertyRange(:ageYears xsd:positiveInteger)
+
+# Data Property: :buzzerEnabled (buzzer enabled)
+
+AnnotationAssertion(rdfs:comment :buzzerEnabled "Whether this stimulus allows a mistake buzzer. Runtime audio availability is checked separately."@en)
+AnnotationAssertion(rdfs:label :buzzerEnabled "buzzer enabled"@en)
+DataPropertyDomain(:buzzerEnabled :Stimulus)
+DataPropertyRange(:buzzerEnabled xsd:boolean)
+
+# Data Property: :commentText (comment text)
+
+AnnotationAssertion(rdfs:comment :commentText "Text of a timestamped comment annotation."@en)
+AnnotationAssertion(rdfs:label :commentText "comment text"@en)
+DataPropertyDomain(:commentText :CommentAnnotation)
+DataPropertyRange(:commentText xsd:string)
+
+# Data Property: :cycleNumber (cycle number)
+
+AnnotationAssertion(rdfs:comment :cycleNumber "One-based sequence number of a repeated stimulus cycle within a session."@en)
+AnnotationAssertion(rdfs:label :cycleNumber "cycle number"@en)
+DataPropertyDomain(:cycleNumber :StimulusCycle)
+DataPropertyRange(:cycleNumber xsd:positiveInteger)
+
+# Data Property: :gender (gender)
+
+AnnotationAssertion(rdfs:comment :gender "Participant's optional selected or self-described gender category."@en)
+AnnotationAssertion(rdfs:label :gender "gender"@en)
+DataPropertyDomain(:gender :Participant)
+DataPropertyRange(:gender xsd:string)
+
+# Data Property: :hairDensity (hair density)
+
+AnnotationAssertion(rdfs:comment :hairDensity "Optional hair-density category: Low, Medium or High in the current interface."@en)
+AnnotationAssertion(rdfs:label :hairDensity "hair density"@en)
+DataPropertyDomain(:hairDensity :Participant)
+DataPropertyRange(:hairDensity xsd:string)
+
+# Data Property: :hasLocation (has location)
+
+AnnotationAssertion(rdfs:comment :hasLocation "Location associated with a reusable stimulus or task definition."@en)
+AnnotationAssertion(rdfs:label :hasLocation "has location"@en)
+DataPropertyDomain(:hasLocation :Stimulus)
+DataPropertyRange(:hasLocation xsd:string)
+
+# Data Property: :hasMaterial (has material)
+
+AnnotationAssertion(rdfs:comment :hasMaterial "Material associated with a reusable stimulus or task definition."@en)
+AnnotationAssertion(rdfs:label :hasMaterial "has material"@en)
+DataPropertyDomain(:hasMaterial :Stimulus)
+DataPropertyRange(:hasMaterial xsd:string)
+
+# Data Property: :hasPlannedDuration (has planned duration)
+
+AnnotationAssertion(rdfs:comment :hasPlannedDuration "Expected duration of a reusable stimulus or task, expressed as xsd:duration."@en)
+AnnotationAssertion(rdfs:label :hasPlannedDuration "has planned duration"@en)
+DataPropertyDomain(:hasPlannedDuration :Stimulus)
+DataPropertyRange(:hasPlannedDuration xsd:duration)
+
+# Data Property: :hasSelfReportDescription (has self-report description)
+
+AnnotationAssertion(rdfs:comment :hasSelfReportDescription "Free-text description of a reusable self-report instrument."@en)
+AnnotationAssertion(rdfs:label :hasSelfReportDescription "has self-report description"@en)
+DataPropertyDomain(:hasSelfReportDescription :SelfReportInstrument)
+DataPropertyRange(:hasSelfReportDescription xsd:string)
+
+# Data Property: :hasSelfReportName (has self-report name)
+
+AnnotationAssertion(rdfs:comment :hasSelfReportName "Display name of a reusable self-report instrument."@en)
+AnnotationAssertion(rdfs:label :hasSelfReportName "has self-report name"@en)
+DataPropertyDomain(:hasSelfReportName :SelfReportInstrument)
+DataPropertyRange(:hasSelfReportName xsd:string)
+
+# Data Property: :hasSelfReportReference (has self-report reference)
+
+AnnotationAssertion(rdfs:comment :hasSelfReportReference "Free-text citation or reference describing a self-report instrument."@en)
+AnnotationAssertion(rdfs:label :hasSelfReportReference "has self-report reference"@en)
+DataPropertyDomain(:hasSelfReportReference :SelfReportInstrument)
+DataPropertyRange(:hasSelfReportReference xsd:string)
+
+# Data Property: :interventionOrder (intervention order)
+
+AnnotationAssertion(rdfs:comment :interventionOrder "Optional one-based ordering of an intervention within its session."@en)
+AnnotationAssertion(rdfs:label :interventionOrder "intervention order"@en)
+DataPropertyDomain(:interventionOrder :Intervention)
+DataPropertyRange(:interventionOrder xsd:positiveInteger)
+
+# Data Property: :lastSavedAt (last saved at)
+
+AnnotationAssertion(rdfs:comment :lastSavedAt "Timestamp of the latest saved state of a participant session."@en)
+AnnotationAssertion(rdfs:label :lastSavedAt "last saved at"@en)
+DataPropertyDomain(:lastSavedAt :ExperimentalSession)
+DataPropertyRange(:lastSavedAt xsd:dateTimeStamp)
+
+# Data Property: :occupation (occupation)
+
+AnnotationAssertion(rdfs:comment :occupation "Participant's optional occupation or role."@en)
+AnnotationAssertion(rdfs:label :occupation "occupation"@en)
+DataPropertyDomain(:occupation :Participant)
+DataPropertyRange(:occupation xsd:string)
+
+# Data Property: :sensorPlacement (sensor placement)
+
+AnnotationAssertion(rdfs:comment :sensorPlacement "Position or placement description for a sensor in a device definition."@en)
+AnnotationAssertion(rdfs:label :sensorPlacement "sensor placement"@en)
+DataPropertyDomain(:sensorPlacement <http://www.w3.org/ns/sosa/Sensor>)
+DataPropertyRange(:sensorPlacement xsd:string)
+
+# Data Property: :separateBaselineReport (separate baseline self-report step)
+
+AnnotationAssertion(rdfs:label :separateBaselineReport "separate baseline self-report step"@en)
+DataPropertyDomain(:separateBaselineReport :ExperimentalSession)
+DataPropertyRange(:separateBaselineReport xsd:boolean)
+
+# Data Property: :skinColorDescription (skin color description)
+
+AnnotationAssertion(rdfs:comment :skinColorDescription "Optional self-described skin-color text, subject to applicable data-protection safeguards."@en)
+AnnotationAssertion(rdfs:label :skinColorDescription "skin color description"@en)
+DataPropertyDomain(:skinColorDescription :Participant)
+DataPropertyRange(:skinColorDescription xsd:string)
+
+
+
+############################
+#   Classes
+############################
+
+# Class: :AnnotationRecording (Annotation recording)
+
+AnnotationAssertion(rdfs:comment :AnnotationRecording "A comment at an instant or a posture annotation over an interval in a participant session."@en)
+AnnotationAssertion(rdfs:label :AnnotationRecording "Annotation recording"@en)
+SubClassOf(:AnnotationRecording :TimelineEvent)
+SubClassOf(:AnnotationRecording ObjectExactCardinality(1 :annotationType :AnnotationType))
+
+# Class: :AnnotationType (Annotation type)
+
+AnnotationAssertion(rdfs:comment :AnnotationType "Closed set of annotation categories: Comment and Posture."@en)
+AnnotationAssertion(rdfs:label :AnnotationType "Annotation type"@en)
+EquivalentClasses(:AnnotationType ObjectOneOf(:Comment :Posture))
+
+# Class: :CommentAnnotation (Comment annotation)
+
+AnnotationAssertion(rdfs:comment :CommentAnnotation "A free-text comment associated with one time instant, including comments made after session completion."@en)
+AnnotationAssertion(rdfs:label :CommentAnnotation "Comment annotation"@en)
+SubClassOf(:CommentAnnotation :AnnotationRecording)
+SubClassOf(:CommentAnnotation ObjectSomeValuesFrom(<http://www.w3.org/2006/time#hasTime> <http://www.w3.org/2006/time#Instant>))
+SubClassOf(:CommentAnnotation ObjectHasValue(:annotationType :Comment))
+DisjointClasses(:CommentAnnotation :PostureAnnotation)
+
+# Class: :Device (Device)
+
+AnnotationAssertion(rdfs:comment :Device "Reusable physical device acting as a SOSA platform that hosts one or more sensors."@en)
+AnnotationAssertion(rdfs:label :Device "Device"@en)
+SubClassOf(:Device <http://www.w3.org/ns/sosa/Platform>)
+
+# Class: :EthicalReview (Ethical review)
+
+AnnotationAssertion(rdfs:comment :EthicalReview "Ethics committee review or decision applicable to a research procedure."@en)
+AnnotationAssertion(rdfs:label :EthicalReview "Ethical review"@en)
+
+# Class: :ExperimentalSession (Experimental session)
+
+AnnotationAssertion(rdfs:comment :ExperimentalSession "A participant experiment run with interventions, repeated cycles, annotations and sensor recordings."@en)
+AnnotationAssertion(rdfs:label :ExperimentalSession "Experimental session"@en)
+
+# Class: :Intervention (Intervention)
+
+AnnotationAssertion(rdfs:comment :Intervention "One temporally delimited intervention in a participant session, covering baseline, introduction, stimulus, self-report, rest or recovery."@en)
+AnnotationAssertion(rdfs:label :Intervention "Intervention"@en)
+SubClassOf(:Intervention <https://burbachs.github.io/WISDOM/wisdom.owl#Activity>)
+SubClassOf(:Intervention :TimelineEvent)
+SubClassOf(:Intervention ObjectSomeValuesFrom(:hasTimeInterval <http://www.w3.org/2006/time#Interval>))
+SubClassOf(:Intervention ObjectExactCardinality(1 :hasInterventionKind :InterventionKind))
+
+# Class: :InterventionKind (Intervention kind)
+
+AnnotationAssertion(rdfs:comment :InterventionKind "Controlled type of an intervention: baseline, introduction, stimulus, self-report, rest or recovery."@en)
+AnnotationAssertion(rdfs:label :InterventionKind "Intervention kind"@en)
+EquivalentClasses(:InterventionKind ObjectOneOf(:BaselineKind :IntroductionKind :RecoveryKind :RestKind :SelfReportKind :StimulusKind))
+
+# Class: :Participant (Participant)
+
+AnnotationAssertion(rdfs:comment :Participant "Human subject taking part in one or more experimental sessions."@en)
+AnnotationAssertion(rdfs:label :Participant "Participant"@en)
+SubClassOf(:Participant <http://www.w3.org/ns/sosa/FeatureOfInterest>)
+SubClassOf(:Participant <http://xmlns.com/foaf/0.1/Person>)
+SubClassOf(:Participant <https://burbachs.github.io/WISDOM/wisdom.owl#Subject>)
+
+# Class: :PostureAnnotation (Posture annotation)
+
+AnnotationAssertion(rdfs:comment :PostureAnnotation "A timed posture interval that ends when posture changes or the session finishes."@en)
+AnnotationAssertion(rdfs:label :PostureAnnotation "Posture annotation"@en)
+SubClassOf(:PostureAnnotation :AnnotationRecording)
+SubClassOf(:PostureAnnotation ObjectSomeValuesFrom(:hasTimeInterval <http://www.w3.org/2006/time#Interval>))
+SubClassOf(:PostureAnnotation ObjectHasValue(:annotationType :Posture))
+
+# Class: :PostureValue (Posture value)
+
+AnnotationAssertion(rdfs:comment :PostureValue "Closed set of body postures selectable in the current prototype."@en)
+AnnotationAssertion(rdfs:label :PostureValue "Posture value"@en)
+EquivalentClasses(:PostureValue ObjectOneOf(:Sitting :Standing :Walking))
+
+# Class: :QuestionnaireItem (Questionnaire item)
+
+AnnotationAssertion(rdfs:comment :QuestionnaireItem "An individual item or question belonging to a self-report instrument."@en)
+AnnotationAssertion(rdfs:label :QuestionnaireItem "Questionnaire item"@en)
+
+# Class: :SelfReport (Self-report)
+
+AnnotationAssertion(rdfs:comment :SelfReport "A concrete self-report record from a participant, distinct from its reusable instrument definition."@en)
+AnnotationAssertion(rdfs:label :SelfReport "Self-report"@en)
+SubClassOf(:SelfReport :TimelineEvent)
+
+# Class: :SelfReportInstrument (Self-report instrument)
+
+AnnotationAssertion(rdfs:comment :SelfReportInstrument "Reusable rating scale or questionnaire selectable in experiment setup."@en)
+AnnotationAssertion(rdfs:label :SelfReportInstrument "Self-report instrument"@en)
+
+# Class: :SelfReportResponse (Self-report response)
+
+AnnotationAssertion(rdfs:comment :SelfReportResponse "An answer to an item in a participant's concrete self-report."@en)
+AnnotationAssertion(rdfs:label :SelfReportResponse "Self-report response"@en)
+
+# Class: :SensorDeployment (Sensor deployment)
+
+AnnotationAssertion(rdfs:comment :SensorDeployment "Use of a sensor and its hosting device for a particular participant session; modeled with SOSA deployment properties."@en)
+AnnotationAssertion(rdfs:label :SensorDeployment "Sensor deployment"@en)
+SubClassOf(:SensorDeployment <http://www.w3.org/ns/sosa/Deployment>)
+
+# Class: :SessionStatus (Session status)
+
+AnnotationAssertion(rdfs:comment :SessionStatus "Closed set of session lifecycle states."@en)
+AnnotationAssertion(rdfs:label :SessionStatus "Session status"@en)
+EquivalentClasses(:SessionStatus ObjectOneOf(:Complete :InProgress :Ready))
+
+# Class: :SignalRecording (Signal recording)
+
+AnnotationAssertion(rdfs:comment :SignalRecording "Sensor signal record represented as a collection whose direct members are SOSA observations."@en)
+AnnotationAssertion(rdfs:label :SignalRecording "Signal recording"@en)
+SubClassOf(:SignalRecording <http://www.w3.org/ns/sosa/ObservationCollection>)
+SubClassOf(:SignalRecording :TimelineEvent)
+SubClassOf(:SignalRecording ObjectAllValuesFrom(<http://www.w3.org/ns/sosa/hasMember> <http://www.w3.org/ns/sosa/Observation>))
+
+# Class: :Stimulus (Stimulus)
+
+AnnotationAssertion(rdfs:comment :Stimulus "Reusable stimulus or task definition selected in experiment setup, with metadata such as dcterms:description and dcterms:references."@en)
+AnnotationAssertion(rdfs:label :Stimulus "Stimulus"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> :Stimulus "Stimulus definition"@en)
+SubClassOf(:Stimulus <https://burbachs.github.io/WISDOM/wisdom.owl#Activity>)
+
+# Class: :StimulusCycle (Stimulus cycle)
+
+AnnotationAssertion(rdfs:comment :StimulusCycle "One numbered repetition of introduction, stimulus, self-report and rest interventions."@en)
+AnnotationAssertion(rdfs:label :StimulusCycle "Stimulus cycle"@en)
+
+# Class: :StimulusReportLink (Stimulus-to-report link)
+
+AnnotationAssertion(rdfs:comment :StimulusReportLink "A study-specific association between a reusable stimulus and a self-report instrument."@en)
+AnnotationAssertion(rdfs:label :StimulusReportLink "Stimulus-to-report link"@en)
+
+# Class: :Study (Study)
+
+AnnotationAssertion(rdfs:comment :Study "An experiment or study containing configured protocols and participant sessions."@en)
+AnnotationAssertion(rdfs:label :Study "Study"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> :Study "Experiment"@en)
+
+# Class: :StudyProtocol (Study protocol)
+
+AnnotationAssertion(rdfs:comment :StudyProtocol "Configured study protocol selecting reusable stimuli, self-report instruments, device definitions and their associations."@en)
+AnnotationAssertion(rdfs:label :StudyProtocol "Study protocol"@en)
+
+# Class: :Supervisor (Supervisor)
+
+AnnotationAssertion(rdfs:comment :Supervisor "Human researcher supervising or observing a session."@en)
+AnnotationAssertion(rdfs:label :Supervisor "Supervisor"@en)
+SubClassOf(:Supervisor <https://burbachs.github.io/WISDOM/wisdom.owl#HumanObserver>)
+
+# Class: :Target (Target)
+
+AnnotationAssertion(rdfs:comment :Target "Construct or outcome targeted by an intervention, such as physical or social stress."@en)
+AnnotationAssertion(rdfs:label :Target "Target"@en)
+
+# Class: :TimelineEvent (Timeline event)
+
+AnnotationAssertion(rdfs:comment :TimelineEvent "A session-owned, timestamped record that may appear in the chronological start-time sequence. The session itself is not an event in its own sequence."@en)
+AnnotationAssertion(rdfs:label :TimelineEvent "Timeline event"@en)
+
+
+############################
+#   Named Individuals
+############################
+
+# Individual: <https://orcid.org/0000-0003-3458-4748> (<https://orcid.org/0000-0003-3458-4748>)
+
+AnnotationAssertion(<http://xmlns.com/foaf/0.1/homepage> <https://orcid.org/0000-0003-3458-4748> <https://orcid.org/0000-0003-3458-4748>)
+AnnotationAssertion(<http://xmlns.com/foaf/0.1/mbox> <https://orcid.org/0000-0003-3458-4748> <mailto:maleshkm@hsu-hh.de>)
+AnnotationAssertion(<http://xmlns.com/foaf/0.1/name> <https://orcid.org/0000-0003-3458-4748> "Maria Maleshkova")
+ClassAssertion(<http://xmlns.com/foaf/0.1/Person> <https://orcid.org/0000-0003-3458-4748>)
+
+# Individual: <https://orcid.org/0009-0004-0088-8633> (<https://orcid.org/0009-0004-0088-8633>)
+
+AnnotationAssertion(<http://xmlns.com/foaf/0.1/homepage> <https://orcid.org/0009-0004-0088-8633> <https://orcid.org/0009-0004-0088-8633>)
+AnnotationAssertion(<http://xmlns.com/foaf/0.1/mbox> <https://orcid.org/0009-0004-0088-8633> <mailto:doernern@hsu-hh.de>)
+AnnotationAssertion(<http://xmlns.com/foaf/0.1/name> <https://orcid.org/0009-0004-0088-8633> "Niklas Doerner")
+ClassAssertion(<http://xmlns.com/foaf/0.1/Person> <https://orcid.org/0009-0004-0088-8633>)
+
+# Individual: <https://orcid.org/0009-0009-5585-2183> (<https://orcid.org/0009-0009-5585-2183>)
+
+AnnotationAssertion(<http://xmlns.com/foaf/0.1/homepage> <https://orcid.org/0009-0009-5585-2183> <https://orcid.org/0009-0009-5585-2183>)
+AnnotationAssertion(<http://xmlns.com/foaf/0.1/mbox> <https://orcid.org/0009-0009-5585-2183> <mailto:schreibp@hsu-hh.de>)
+AnnotationAssertion(<http://xmlns.com/foaf/0.1/name> <https://orcid.org/0009-0009-5585-2183> "Paul Vincenz Schreiber")
+ClassAssertion(<http://xmlns.com/foaf/0.1/Person> <https://orcid.org/0009-0009-5585-2183>)
+
+# Individual: :BaselineKind (Baseline)
+
+AnnotationAssertion(rdfs:comment :BaselineKind "Initial baseline intervention, occurring once per session."@en)
+AnnotationAssertion(rdfs:label :BaselineKind "Baseline"@en)
+ClassAssertion(:InterventionKind :BaselineKind)
+
+# Individual: :Comment (Comment)
+
+AnnotationAssertion(rdfs:comment :Comment "Free-text annotation at a single timestamp."@en)
+AnnotationAssertion(rdfs:label :Comment "Comment"@en)
+ClassAssertion(:AnnotationType :Comment)
+
+# Individual: :Complete (Complete)
+
+AnnotationAssertion(rdfs:comment :Complete "The final recovery intervention of the session has finished."@en)
+AnnotationAssertion(rdfs:label :Complete "Complete"@en)
+ClassAssertion(:SessionStatus :Complete)
+
+# Individual: :InProgress (In progress)
+
+AnnotationAssertion(rdfs:comment :InProgress "Session has started and recovery has not yet finished."@en)
+AnnotationAssertion(rdfs:label :InProgress "In progress"@en)
+ClassAssertion(:SessionStatus :InProgress)
+
+# Individual: :IntroductionKind (Introduction)
+
+AnnotationAssertion(rdfs:comment :IntroductionKind "Task introduction before each stimulus intervention."@en)
+AnnotationAssertion(rdfs:label :IntroductionKind "Introduction"@en)
+ClassAssertion(:InterventionKind :IntroductionKind)
+
+# Individual: :Posture (Posture)
+
+AnnotationAssertion(rdfs:comment :Posture "Interval annotation recording a participant posture."@en)
+AnnotationAssertion(rdfs:label :Posture "Posture"@en)
+ClassAssertion(:AnnotationType :Posture)
+
+# Individual: :Ready (Ready)
+
+AnnotationAssertion(rdfs:comment :Ready "Session is configured but has not started."@en)
+AnnotationAssertion(rdfs:label :Ready "Ready"@en)
+ClassAssertion(:SessionStatus :Ready)
+
+# Individual: :RecoveryKind (Recovery)
+
+AnnotationAssertion(rdfs:comment :RecoveryKind "Final recovery intervention ending a participant session."@en)
+AnnotationAssertion(rdfs:label :RecoveryKind "Recovery"@en)
+ClassAssertion(:InterventionKind :RecoveryKind)
+
+# Individual: :RestKind (Rest)
+
+AnnotationAssertion(rdfs:comment :RestKind "Rest intervention within a repeatable stimulus cycle."@en)
+AnnotationAssertion(rdfs:label :RestKind "Rest"@en)
+ClassAssertion(:InterventionKind :RestKind)
+
+# Individual: :SelfReportKind (Self-Report)
+
+AnnotationAssertion(rdfs:comment :SelfReportKind "Intervention in which a self-report instrument is administered."@en)
+AnnotationAssertion(rdfs:label :SelfReportKind "Self-Report"@en)
+ClassAssertion(:InterventionKind :SelfReportKind)
+
+# Individual: :Sitting (Sitting)
+
+AnnotationAssertion(rdfs:comment :Sitting "The participant is sitting."@en)
+AnnotationAssertion(rdfs:label :Sitting "Sitting"@en)
+ClassAssertion(:PostureValue :Sitting)
+
+# Individual: :Standing (Standing)
+
+AnnotationAssertion(rdfs:comment :Standing "The participant is standing."@en)
+AnnotationAssertion(rdfs:label :Standing "Standing"@en)
+ClassAssertion(:PostureValue :Standing)
+
+# Individual: :StimulusKind (Stimulus)
+
+AnnotationAssertion(rdfs:comment :StimulusKind "Intervention in which a selected stimulus or task is performed."@en)
+AnnotationAssertion(rdfs:label :StimulusKind "Stimulus"@en)
+ClassAssertion(:InterventionKind :StimulusKind)
+
+# Individual: :Walking (Walking)
+
+AnnotationAssertion(rdfs:comment :Walking "The participant is walking."@en)
+AnnotationAssertion(rdfs:label :Walking "Walking"@en)
+ClassAssertion(:PostureValue :Walking)
+
+
+DifferentIndividuals(:BaselineKind :IntroductionKind :RecoveryKind :RestKind :SelfReportKind :StimulusKind)
+DifferentIndividuals(:Comment :Posture)
+DifferentIndividuals(:Complete :InProgress :Ready)
+DifferentIndividuals(:Sitting :Standing :Walking)
+)
