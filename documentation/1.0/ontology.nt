@@ -1,0 +1,1019 @@
+<https://www.w3id.org/TRRRACED-O> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
+<https://www.w3id.org/TRRRACED-O> <http://www.w3.org/2002/07/owl#versionIRI> <https://www.w3id.org/TRRRACED-O/1.0> .
+<https://www.w3id.org/TRRRACED-O> <http://www.w3.org/2002/07/owl#imports> <https://burbachs.github.io/WISDOM/documentation/ontology.ttl> .
+<https://www.w3id.org/TRRRACED-O> <http://purl.org/dc/terms/abstract> "Ontology for stress experiments, sessions, interventions, annotations and sensor data."@en .
+<https://www.w3id.org/TRRRACED-O> <http://purl.org/dc/terms/author> <https://orcid.org/0000-0003-3458-4748> .
+<https://www.w3id.org/TRRRACED-O> <http://purl.org/dc/terms/author> <https://orcid.org/0009-0004-0088-8633> .
+<https://www.w3id.org/TRRRACED-O> <http://purl.org/dc/terms/author> <https://orcid.org/0009-0009-5585-2183> .
+<https://www.w3id.org/TRRRACED-O> <http://purl.org/dc/terms/contributor> <https://orcid.org/0000-0003-3458-4748> .
+<https://www.w3id.org/TRRRACED-O> <http://purl.org/dc/terms/contributor> <https://orcid.org/0009-0004-0088-8633> .
+<https://www.w3id.org/TRRRACED-O> <http://purl.org/dc/terms/contributor> <https://orcid.org/0009-0009-5585-2183> .
+<https://www.w3id.org/TRRRACED-O> <http://purl.org/dc/terms/created> "2026-10-06"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://www.w3id.org/TRRRACED-O> <http://purl.org/dc/terms/creator> <https://orcid.org/0000-0003-3458-4748> .
+<https://www.w3id.org/TRRRACED-O> <http://purl.org/dc/terms/creator> <https://orcid.org/0009-0004-0088-8633> .
+<https://www.w3id.org/TRRRACED-O> <http://purl.org/dc/terms/creator> <https://orcid.org/0009-0009-5585-2183> .
+<https://www.w3id.org/TRRRACED-O> <http://purl.org/dc/terms/description> "Vocabulary for configuring experiments and capturing temporally structured stress annotations and observations."@en .
+<https://www.w3id.org/TRRRACED-O> <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by-nc-sa/4.0/> .
+<https://www.w3id.org/TRRRACED-O> <http://purl.org/dc/terms/modified> "2026-11-13"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://www.w3id.org/TRRRACED-O> <http://purl.org/dc/terms/subject> "Experiment, Stress"@en .
+<https://www.w3id.org/TRRRACED-O> <http://purl.org/dc/terms/title> "TRRRACED-O"@en .
+<https://www.w3id.org/TRRRACED-O> <http://purl.org/vocab/vann/preferredNamespacePrefix> "stress" .
+<https://www.w3id.org/TRRRACED-O> <http://purl.org/vocab/vann/preferredNamespaceUri> "https://www.w3id.org/TRRRACED-O#" .
+<https://www.w3id.org/TRRRACED-O> <http://schema.org/codeRepository> <https://github.com/doernern/TRRRACED-O/> .
+<https://www.w3id.org/TRRRACED-O> <http://www.w3.org/2000/01/rdf-schema#comment> "Ontology for studies, protocols, timed interventions, human annotations, self-reports and sensor recordings."@en .
+<https://www.w3id.org/TRRRACED-O> <http://www.w3.org/2000/01/rdf-schema#label> "TRRRACED-O"@en .
+<https://www.w3id.org/TRRRACED-O> <http://www.w3.org/2002/07/owl#versionInfo> "1.0" .
+<https://www.w3id.org/TRRRACED-O> <http://www.w3.org/2004/02/skos/core#altLabel> "TRRRACED-O"@en .
+# 
+# 
+# #################################################################
+# #
+# #    Annotation properties
+# #
+# #################################################################
+# 
+# 
+# http://purl.org/dc/terms/abstract
+<http://purl.org/dc/terms/abstract> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/author
+<http://purl.org/dc/terms/author> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/contributor
+<http://purl.org/dc/terms/contributor> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/created
+<http://purl.org/dc/terms/created> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/creator
+<http://purl.org/dc/terms/creator> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/description
+<http://purl.org/dc/terms/description> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/identifier
+<http://purl.org/dc/terms/identifier> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/license
+<http://purl.org/dc/terms/license> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/modified
+<http://purl.org/dc/terms/modified> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/references
+<http://purl.org/dc/terms/references> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/subject
+<http://purl.org/dc/terms/subject> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/title
+<http://purl.org/dc/terms/title> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://schema.org/codeRepository
+<http://schema.org/codeRepository> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://www.w3.org/2004/02/skos/core#altLabel
+<http://www.w3.org/2004/02/skos/core#altLabel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://xmlns.com/foaf/0.1/homepage
+<http://xmlns.com/foaf/0.1/homepage> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://xmlns.com/foaf/0.1/mbox
+<http://xmlns.com/foaf/0.1/mbox> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Object Properties
+# #
+# #################################################################
+# 
+# 
+# http://www.w3.org/ns/sosa/hasMember
+<http://www.w3.org/ns/sosa/hasMember> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+# 
+# https://www.w3id.org/TRRRACED-O#activeIntervention
+<https://www.w3id.org/TRRRACED-O#activeIntervention> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://www.w3id.org/TRRRACED-O#activeIntervention> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#ExperimentalSession> .
+<https://www.w3id.org/TRRRACED-O#activeIntervention> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/TRRRACED-O#Intervention> .
+<https://www.w3id.org/TRRRACED-O#activeIntervention> <http://www.w3.org/2000/01/rdf-schema#comment> "Currently running intervention in a session, if any."@en .
+<https://www.w3id.org/TRRRACED-O#activeIntervention> <http://www.w3.org/2000/01/rdf-schema#label> "active intervention"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#actualSamplingFrequency
+<https://www.w3id.org/TRRRACED-O#actualSamplingFrequency> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://www.w3id.org/TRRRACED-O#actualSamplingFrequency> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#SignalRecording> .
+<https://www.w3id.org/TRRRACED-O#actualSamplingFrequency> <http://www.w3.org/2000/01/rdf-schema#range> <http://qudt.org/schema/qudt/QuantityValue> .
+<http://qudt.org/schema/qudt/QuantityValue> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://www.w3id.org/TRRRACED-O#actualSamplingFrequency> <http://www.w3.org/2000/01/rdf-schema#comment> "Effective sampling frequency of an individual signal recording, if different from a sensor's configured sampling frequency."@en .
+<https://www.w3id.org/TRRRACED-O#actualSamplingFrequency> <http://www.w3.org/2000/01/rdf-schema#label> "actual sampling frequency"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#administersInstrument
+<https://www.w3id.org/TRRRACED-O#administersInstrument> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://www.w3id.org/TRRRACED-O#administersInstrument> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#Intervention> .
+<https://www.w3id.org/TRRRACED-O#administersInstrument> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/TRRRACED-O#SelfReportInstrument> .
+<https://www.w3id.org/TRRRACED-O#administersInstrument> <http://www.w3.org/2000/01/rdf-schema#comment> "Identifies the self-report instrument used in a self-report-kind intervention."@en .
+<https://www.w3id.org/TRRRACED-O#administersInstrument> <http://www.w3.org/2000/01/rdf-schema#label> "administers instrument"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#annotationType
+<https://www.w3id.org/TRRRACED-O#annotationType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://www.w3id.org/TRRRACED-O#annotationType> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#AnnotationRecording> .
+<https://www.w3id.org/TRRRACED-O#annotationType> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/TRRRACED-O#AnnotationType> .
+<https://www.w3id.org/TRRRACED-O#annotationType> <http://www.w3.org/2000/01/rdf-schema#comment> "Classifies an annotation as exactly one of the controlled values Comment or Posture."@en .
+<https://www.w3id.org/TRRRACED-O#annotationType> <http://www.w3.org/2000/01/rdf-schema#label> "annotation type"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#assessesIntervention
+<https://www.w3id.org/TRRRACED-O#assessesIntervention> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://www.w3id.org/TRRRACED-O#assessesIntervention> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#SelfReport> .
+<https://www.w3id.org/TRRRACED-O#assessesIntervention> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/TRRRACED-O#Intervention> .
+<https://www.w3id.org/TRRRACED-O#assessesIntervention> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a completed self-report to the intervention it assesses."@en .
+<https://www.w3id.org/TRRRACED-O#assessesIntervention> <http://www.w3.org/2000/01/rdf-schema#label> "assesses intervention"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#baselineSelfReportInstrument
+<https://www.w3id.org/TRRRACED-O#baselineSelfReportInstrument> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://www.w3id.org/TRRRACED-O#baselineSelfReportInstrument> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#StudyProtocol> .
+<https://www.w3id.org/TRRRACED-O#baselineSelfReportInstrument> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/TRRRACED-O#SelfReportInstrument> .
+<https://www.w3id.org/TRRRACED-O#baselineSelfReportInstrument> <http://www.w3.org/2000/01/rdf-schema#label> "baseline self-report instrument"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#bodyHeight
+<https://www.w3id.org/TRRRACED-O#bodyHeight> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://www.w3id.org/TRRRACED-O#bodyHeight> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#Participant> .
+<https://www.w3id.org/TRRRACED-O#bodyHeight> <http://www.w3.org/2000/01/rdf-schema#range> <http://qudt.org/schema/qudt/QuantityValue> .
+<https://www.w3id.org/TRRRACED-O#bodyHeight> <http://www.w3.org/2000/01/rdf-schema#comment> "Participant body height as a numeric QUDT value with a unit (for example unit:CentiM)."@en .
+<https://www.w3id.org/TRRRACED-O#bodyHeight> <http://www.w3.org/2000/01/rdf-schema#label> "body height"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#bodyMass
+<https://www.w3id.org/TRRRACED-O#bodyMass> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://www.w3id.org/TRRRACED-O#bodyMass> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#Participant> .
+<https://www.w3id.org/TRRRACED-O#bodyMass> <http://www.w3.org/2000/01/rdf-schema#range> <http://qudt.org/schema/qudt/QuantityValue> .
+<https://www.w3id.org/TRRRACED-O#bodyMass> <http://www.w3.org/2000/01/rdf-schema#comment> "Participant body mass as a numeric QUDT value with a unit (for example unit:KiloGM)."@en .
+<https://www.w3id.org/TRRRACED-O#bodyMass> <http://www.w3.org/2000/01/rdf-schema#label> "body mass"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#definesStimulus
+<https://www.w3id.org/TRRRACED-O#definesStimulus> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://www.w3id.org/TRRRACED-O#definesStimulus> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#StudyProtocol> .
+<https://www.w3id.org/TRRRACED-O#definesStimulus> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/TRRRACED-O#Stimulus> .
+<https://www.w3id.org/TRRRACED-O#definesStimulus> <http://www.w3.org/2000/01/rdf-schema#comment> "Associates a study protocol with a reusable stimulus definition."@en .
+<https://www.w3id.org/TRRRACED-O#definesStimulus> <http://www.w3.org/2000/01/rdf-schema#label> "defines stimulus"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#followsInTimeline
+<https://www.w3id.org/TRRRACED-O#followsInTimeline> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://www.w3id.org/TRRRACED-O#followsInTimeline> <http://www.w3.org/2002/07/owl#inverseOf> <https://www.w3id.org/TRRRACED-O#precedesInTimeline> .
+<https://www.w3id.org/TRRRACED-O#followsInTimeline> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#TransitiveProperty> .
+<https://www.w3id.org/TRRRACED-O#followsInTimeline> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#TimelineEvent> .
+<https://www.w3id.org/TRRRACED-O#followsInTimeline> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/TRRRACED-O#TimelineEvent> .
+<https://www.w3id.org/TRRRACED-O#followsInTimeline> <http://www.w3.org/2000/01/rdf-schema#comment> "Later in the total timeline order of one session, irrespective of interval overlap."@en .
+<https://www.w3id.org/TRRRACED-O#followsInTimeline> <http://www.w3.org/2000/01/rdf-schema#label> "follows in timeline"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#hasAnnotation
+<https://www.w3id.org/TRRRACED-O#hasAnnotation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://www.w3id.org/TRRRACED-O#hasAnnotation> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#Intervention> .
+<https://www.w3id.org/TRRRACED-O#hasAnnotation> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/TRRRACED-O#AnnotationRecording> .
+<https://www.w3id.org/TRRRACED-O#hasAnnotation> <http://www.w3.org/2000/01/rdf-schema#comment> "Associates an intervention with an annotation made during it."@en .
+<https://www.w3id.org/TRRRACED-O#hasAnnotation> <http://www.w3.org/2000/01/rdf-schema#label> "has annotation"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#hasAnnotationRecording
+<https://www.w3id.org/TRRRACED-O#hasAnnotationRecording> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://www.w3id.org/TRRRACED-O#hasAnnotationRecording> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#ExperimentalSession> .
+<https://www.w3id.org/TRRRACED-O#hasAnnotationRecording> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/TRRRACED-O#AnnotationRecording> .
+<https://www.w3id.org/TRRRACED-O#hasAnnotationRecording> <http://www.w3.org/2000/01/rdf-schema#comment> "Links a session to all its annotations, including comments entered after completion."@en .
+<https://www.w3id.org/TRRRACED-O#hasAnnotationRecording> <http://www.w3.org/2000/01/rdf-schema#label> "has annotation recording"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#hasEthicalReview
+<https://www.w3id.org/TRRRACED-O#hasEthicalReview> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://www.w3id.org/TRRRACED-O#hasEthicalReview> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#ExperimentalSession> .
+<https://www.w3id.org/TRRRACED-O#hasEthicalReview> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/TRRRACED-O#EthicalReview> .
+<https://www.w3id.org/TRRRACED-O#hasEthicalReview> <http://www.w3.org/2000/01/rdf-schema#comment> "Associates an experimental session with its applicable ethical review."@en .
+<https://www.w3id.org/TRRRACED-O#hasEthicalReview> <http://www.w3.org/2000/01/rdf-schema#label> "has ethical review"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#hasExperimentalSession
+<https://www.w3id.org/TRRRACED-O#hasExperimentalSession> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://www.w3id.org/TRRRACED-O#hasExperimentalSession> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#StudyProtocol> .
+<https://www.w3id.org/TRRRACED-O#hasExperimentalSession> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/TRRRACED-O#ExperimentalSession> .
+<https://www.w3id.org/TRRRACED-O#hasExperimentalSession> <http://www.w3.org/2000/01/rdf-schema#comment> "Links a study protocol to the sessions conducted under it."@en .
+<https://www.w3id.org/TRRRACED-O#hasExperimentalSession> <http://www.w3.org/2000/01/rdf-schema#label> "has experimental session"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#hasIntervention
+<https://www.w3id.org/TRRRACED-O#hasIntervention> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://www.w3id.org/TRRRACED-O#hasIntervention> <http://www.w3.org/2002/07/owl#inverseOf> <https://www.w3id.org/TRRRACED-O#occursInSession> .
+<https://www.w3id.org/TRRRACED-O#hasIntervention> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#ExperimentalSession> .
+<https://www.w3id.org/TRRRACED-O#hasIntervention> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/TRRRACED-O#Intervention> .
+<https://www.w3id.org/TRRRACED-O#hasIntervention> <http://www.w3.org/2000/01/rdf-schema#comment> "Connects an experimental session with an individually timed intervention."@en .
+<https://www.w3id.org/TRRRACED-O#hasIntervention> <http://www.w3.org/2000/01/rdf-schema#label> "has intervention"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#hasInterventionKind
+<https://www.w3id.org/TRRRACED-O#hasInterventionKind> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://www.w3id.org/TRRRACED-O#hasInterventionKind> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#Intervention> .
+<https://www.w3id.org/TRRRACED-O#hasInterventionKind> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/TRRRACED-O#InterventionKind> .
+<https://www.w3id.org/TRRRACED-O#hasInterventionKind> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates the baseline, introduction, stimulus, self-report, rest or recovery kind of an intervention."@en .
+<https://www.w3id.org/TRRRACED-O#hasInterventionKind> <http://www.w3.org/2000/01/rdf-schema#label> "has intervention kind"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#hasParticipant
+<https://www.w3id.org/TRRRACED-O#hasParticipant> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://www.w3id.org/TRRRACED-O#hasParticipant> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#ExperimentalSession> .
+<https://www.w3id.org/TRRRACED-O#hasParticipant> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/TRRRACED-O#Participant> .
+<https://www.w3id.org/TRRRACED-O#hasParticipant> <http://www.w3.org/2000/01/rdf-schema#comment> "Identifies the participant enrolled in an experimental session."@en .
+<https://www.w3id.org/TRRRACED-O#hasParticipant> <http://www.w3.org/2000/01/rdf-schema#label> "has participant"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#hasQuestionnaireItem
+<https://www.w3id.org/TRRRACED-O#hasQuestionnaireItem> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://www.w3id.org/TRRRACED-O#hasQuestionnaireItem> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#SelfReportInstrument> .
+<https://www.w3id.org/TRRRACED-O#hasQuestionnaireItem> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/TRRRACED-O#QuestionnaireItem> .
+<https://www.w3id.org/TRRRACED-O#hasQuestionnaireItem> <http://www.w3.org/2000/01/rdf-schema#comment> "Links a reusable self-report instrument to its individual questionnaire items, when these are modeled."@en .
+<https://www.w3id.org/TRRRACED-O#hasQuestionnaireItem> <http://www.w3.org/2000/01/rdf-schema#label> "has questionnaire item"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#hasResponse
+<https://www.w3id.org/TRRRACED-O#hasResponse> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://www.w3id.org/TRRRACED-O#hasResponse> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#SelfReport> .
+<https://www.w3id.org/TRRRACED-O#hasResponse> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/TRRRACED-O#SelfReportResponse> .
+<https://www.w3id.org/TRRRACED-O#hasResponse> <http://www.w3.org/2000/01/rdf-schema#comment> "Links a completed self-report to its individual questionnaire responses."@en .
+<https://www.w3id.org/TRRRACED-O#hasResponse> <http://www.w3.org/2000/01/rdf-schema#label> "has response"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#hasSelfReport
+<https://www.w3id.org/TRRRACED-O#hasSelfReport> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://www.w3id.org/TRRRACED-O#hasSelfReport> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#ExperimentalSession> .
+<https://www.w3id.org/TRRRACED-O#hasSelfReport> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/TRRRACED-O#SelfReport> .
+<https://www.w3id.org/TRRRACED-O#hasSelfReport> <http://www.w3.org/2000/01/rdf-schema#comment> "Associates an experimental session with actual self-report records, not catalog definitions."@en .
+<https://www.w3id.org/TRRRACED-O#hasSelfReport> <http://www.w3.org/2000/01/rdf-schema#label> "has self-report"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#hasSessionDeployment
+<https://www.w3id.org/TRRRACED-O#hasSessionDeployment> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://www.w3id.org/TRRRACED-O#hasSessionDeployment> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#ExperimentalSession> .
+<https://www.w3id.org/TRRRACED-O#hasSessionDeployment> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/TRRRACED-O#SensorDeployment> .
+<https://www.w3id.org/TRRRACED-O#hasSessionDeployment> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a participant session to actual deployed SOSA sensors and devices when deployment details are recorded."@en .
+<https://www.w3id.org/TRRRACED-O#hasSessionDeployment> <http://www.w3.org/2000/01/rdf-schema#label> "has session deployment"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#hasSessionStatus
+<https://www.w3id.org/TRRRACED-O#hasSessionStatus> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://www.w3id.org/TRRRACED-O#hasSessionStatus> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#ExperimentalSession> .
+<https://www.w3id.org/TRRRACED-O#hasSessionStatus> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/TRRRACED-O#SessionStatus> .
+<https://www.w3id.org/TRRRACED-O#hasSessionStatus> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores the session lifecycle state: ready, in progress or complete."@en .
+<https://www.w3id.org/TRRRACED-O#hasSessionStatus> <http://www.w3.org/2000/01/rdf-schema#label> "has session status"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#hasSignalRecording
+<https://www.w3id.org/TRRRACED-O#hasSignalRecording> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://www.w3id.org/TRRRACED-O#hasSignalRecording> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#ExperimentalSession> .
+<https://www.w3id.org/TRRRACED-O#hasSignalRecording> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/TRRRACED-O#SignalRecording> .
+<https://www.w3id.org/TRRRACED-O#hasSignalRecording> <http://www.w3.org/2000/01/rdf-schema#comment> "Links a participant session to an imported or recorded sensor observation collection."@en .
+<https://www.w3id.org/TRRRACED-O#hasSignalRecording> <http://www.w3.org/2000/01/rdf-schema#label> "has signal recording"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#hasStimulusCycle
+<https://www.w3id.org/TRRRACED-O#hasStimulusCycle> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://www.w3id.org/TRRRACED-O#hasStimulusCycle> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#ExperimentalSession> .
+<https://www.w3id.org/TRRRACED-O#hasStimulusCycle> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/TRRRACED-O#StimulusCycle> .
+<https://www.w3id.org/TRRRACED-O#hasStimulusCycle> <http://www.w3.org/2000/01/rdf-schema#comment> "Connects an experimental session with a repeatable stimulus cycle."@en .
+<https://www.w3id.org/TRRRACED-O#hasStimulusCycle> <http://www.w3.org/2000/01/rdf-schema#label> "has stimulus cycle"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#hasStimulusReportLink
+<https://www.w3id.org/TRRRACED-O#hasStimulusReportLink> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://www.w3id.org/TRRRACED-O#hasStimulusReportLink> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#StudyProtocol> .
+<https://www.w3id.org/TRRRACED-O#hasStimulusReportLink> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/TRRRACED-O#StimulusReportLink> .
+<https://www.w3id.org/TRRRACED-O#hasStimulusReportLink> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores the experiment-specific stimulus/self-report many-to-many associations."@en .
+<https://www.w3id.org/TRRRACED-O#hasStimulusReportLink> <http://www.w3.org/2000/01/rdf-schema#label> "has stimulus-to-report link"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#hasStudyProtocol
+<https://www.w3id.org/TRRRACED-O#hasStudyProtocol> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://www.w3id.org/TRRRACED-O#hasStudyProtocol> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#Study> .
+<https://www.w3id.org/TRRRACED-O#hasStudyProtocol> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/TRRRACED-O#StudyProtocol> .
+<https://www.w3id.org/TRRRACED-O#hasStudyProtocol> <http://www.w3.org/2000/01/rdf-schema#comment> "Associates a study with its configured protocol."@en .
+<https://www.w3id.org/TRRRACED-O#hasStudyProtocol> <http://www.w3.org/2000/01/rdf-schema#label> "has study protocol"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#hasSupervisor
+<https://www.w3id.org/TRRRACED-O#hasSupervisor> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://www.w3id.org/TRRRACED-O#hasSupervisor> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#ExperimentalSession> .
+<https://www.w3id.org/TRRRACED-O#hasSupervisor> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/TRRRACED-O#Supervisor> .
+<https://www.w3id.org/TRRRACED-O#hasSupervisor> <http://www.w3.org/2000/01/rdf-schema#comment> "Identifies the person supervising a participant session."@en .
+<https://www.w3id.org/TRRRACED-O#hasSupervisor> <http://www.w3.org/2000/01/rdf-schema#label> "has supervisor"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#hasTimeInterval
+<https://www.w3id.org/TRRRACED-O#hasTimeInterval> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://www.w3id.org/TRRRACED-O#hasTimeInterval> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2006/time#hasTime> .
+<https://www.w3id.org/TRRRACED-O#hasTimeInterval> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2006/time#Interval> .
+<https://www.w3id.org/TRRRACED-O#hasTimeInterval> <http://www.w3.org/2000/01/rdf-schema#comment> "Links a session, intervention, posture annotation or signal recording to an OWL-Time interval."@en .
+<https://www.w3id.org/TRRRACED-O#hasTimeInterval> <http://www.w3.org/2000/01/rdf-schema#label> "has time interval"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#inStimulusCycle
+<https://www.w3id.org/TRRRACED-O#inStimulusCycle> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://www.w3id.org/TRRRACED-O#inStimulusCycle> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#Intervention> .
+<https://www.w3id.org/TRRRACED-O#inStimulusCycle> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/TRRRACED-O#StimulusCycle> .
+<https://www.w3id.org/TRRRACED-O#inStimulusCycle> <http://www.w3.org/2000/01/rdf-schema#comment> "Groups an introduction, stimulus, self-report or rest intervention into a repeatable cycle."@en .
+<https://www.w3id.org/TRRRACED-O#inStimulusCycle> <http://www.w3.org/2000/01/rdf-schema#label> "in stimulus cycle"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#isAppliedTo
+<https://www.w3id.org/TRRRACED-O#isAppliedTo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://www.w3id.org/TRRRACED-O#isAppliedTo> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#Intervention> .
+<https://www.w3id.org/TRRRACED-O#isAppliedTo> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/TRRRACED-O#Participant> .
+<https://www.w3id.org/TRRRACED-O#isAppliedTo> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates an intervention to the participant to whom it was applied."@en .
+<https://www.w3id.org/TRRRACED-O#isAppliedTo> <http://www.w3.org/2000/01/rdf-schema#label> "is applied to"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#linkInstrument
+<https://www.w3id.org/TRRRACED-O#linkInstrument> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://www.w3id.org/TRRRACED-O#linkInstrument> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#StimulusReportLink> .
+<https://www.w3id.org/TRRRACED-O#linkInstrument> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/TRRRACED-O#SelfReportInstrument> .
+<https://www.w3id.org/TRRRACED-O#linkInstrument> <http://www.w3.org/2000/01/rdf-schema#comment> "Specifies the self-report instrument on one experiment-specific link."@en .
+<https://www.w3id.org/TRRRACED-O#linkInstrument> <http://www.w3.org/2000/01/rdf-schema#label> "link instrument"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#linkStimulus
+<https://www.w3id.org/TRRRACED-O#linkStimulus> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://www.w3id.org/TRRRACED-O#linkStimulus> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#StimulusReportLink> .
+<https://www.w3id.org/TRRRACED-O#linkStimulus> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/TRRRACED-O#Stimulus> .
+<https://www.w3id.org/TRRRACED-O#linkStimulus> <http://www.w3.org/2000/01/rdf-schema#comment> "Identifies the stimulus definition associated with a self-report instrument in a study protocol."@en .
+<https://www.w3id.org/TRRRACED-O#linkStimulus> <http://www.w3.org/2000/01/rdf-schema#label> "link stimulus"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#nextInTimeline
+<https://www.w3id.org/TRRRACED-O#nextInTimeline> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://www.w3id.org/TRRRACED-O#nextInTimeline> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <https://www.w3id.org/TRRRACED-O#precedesInTimeline> .
+<https://www.w3id.org/TRRRACED-O#nextInTimeline> <http://www.w3.org/2002/07/owl#inverseOf> <https://www.w3id.org/TRRRACED-O#previousInTimeline> .
+<https://www.w3id.org/TRRRACED-O#nextInTimeline> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AsymmetricProperty> .
+<https://www.w3id.org/TRRRACED-O#nextInTimeline> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#IrreflexiveProperty> .
+<https://www.w3id.org/TRRRACED-O#nextInTimeline> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#TimelineEvent> .
+<https://www.w3id.org/TRRRACED-O#nextInTimeline> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/TRRRACED-O#TimelineEvent> .
+<https://www.w3id.org/TRRRACED-O#nextInTimeline> <http://www.w3.org/2000/01/rdf-schema#comment> "Immediately following timestamped record in the same session ordered by start time, breaking equal-time ties lexically by record IRI. Does not imply time:before or non-overlap."@en .
+<https://www.w3id.org/TRRRACED-O#nextInTimeline> <http://www.w3.org/2000/01/rdf-schema#label> "next in timeline"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#occursInSession
+<https://www.w3id.org/TRRRACED-O#occursInSession> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://www.w3id.org/TRRRACED-O#occursInSession> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#Intervention> .
+<https://www.w3id.org/TRRRACED-O#occursInSession> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/TRRRACED-O#ExperimentalSession> .
+<https://www.w3id.org/TRRRACED-O#occursInSession> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates an intervention to the session in which it occurs."@en .
+<https://www.w3id.org/TRRRACED-O#occursInSession> <http://www.w3.org/2000/01/rdf-schema#label> "occurs in session"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#offersSelfReportInstrument
+<https://www.w3id.org/TRRRACED-O#offersSelfReportInstrument> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://www.w3id.org/TRRRACED-O#offersSelfReportInstrument> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#StudyProtocol> .
+<https://www.w3id.org/TRRRACED-O#offersSelfReportInstrument> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/TRRRACED-O#SelfReportInstrument> .
+<https://www.w3id.org/TRRRACED-O#offersSelfReportInstrument> <http://www.w3.org/2000/01/rdf-schema#comment> "Assigns a reusable self-report instrument to a specific experiment protocol."@en .
+<https://www.w3id.org/TRRRACED-O#offersSelfReportInstrument> <http://www.w3.org/2000/01/rdf-schema#label> "offers self-report instrument"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#postureValue
+<https://www.w3id.org/TRRRACED-O#postureValue> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://www.w3id.org/TRRRACED-O#postureValue> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#PostureAnnotation> .
+<https://www.w3id.org/TRRRACED-O#postureValue> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/TRRRACED-O#PostureValue> .
+<https://www.w3id.org/TRRRACED-O#postureValue> <http://www.w3.org/2000/01/rdf-schema#comment> "Records sitting, walking or standing for a posture-annotation interval."@en .
+<https://www.w3id.org/TRRRACED-O#postureValue> <http://www.w3.org/2000/01/rdf-schema#label> "posture value"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#precedesInTimeline
+<https://www.w3id.org/TRRRACED-O#precedesInTimeline> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://www.w3id.org/TRRRACED-O#precedesInTimeline> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#TransitiveProperty> .
+<https://www.w3id.org/TRRRACED-O#precedesInTimeline> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#TimelineEvent> .
+<https://www.w3id.org/TRRRACED-O#precedesInTimeline> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/TRRRACED-O#TimelineEvent> .
+<https://www.w3id.org/TRRRACED-O#precedesInTimeline> <http://www.w3.org/2000/01/rdf-schema#comment> "Earlier in the total timeline order of one session (timestamp with IRI tie-break), including when intervals overlap. This is not time:before."@en .
+<https://www.w3id.org/TRRRACED-O#precedesInTimeline> <http://www.w3.org/2000/01/rdf-schema#label> "precedes in timeline"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#previousInTimeline
+<https://www.w3id.org/TRRRACED-O#previousInTimeline> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://www.w3id.org/TRRRACED-O#previousInTimeline> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <https://www.w3id.org/TRRRACED-O#followsInTimeline> .
+<https://www.w3id.org/TRRRACED-O#previousInTimeline> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AsymmetricProperty> .
+<https://www.w3id.org/TRRRACED-O#previousInTimeline> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#IrreflexiveProperty> .
+<https://www.w3id.org/TRRRACED-O#previousInTimeline> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#TimelineEvent> .
+<https://www.w3id.org/TRRRACED-O#previousInTimeline> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/TRRRACED-O#TimelineEvent> .
+<https://www.w3id.org/TRRRACED-O#previousInTimeline> <http://www.w3.org/2000/01/rdf-schema#comment> "Immediately preceding timestamped record in the same session."@en .
+<https://www.w3id.org/TRRRACED-O#previousInTimeline> <http://www.w3.org/2000/01/rdf-schema#label> "previous in timeline"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#recordsSelfReport
+<https://www.w3id.org/TRRRACED-O#recordsSelfReport> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://www.w3id.org/TRRRACED-O#recordsSelfReport> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#Intervention> .
+<https://www.w3id.org/TRRRACED-O#recordsSelfReport> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/TRRRACED-O#SelfReport> .
+<https://www.w3id.org/TRRRACED-O#recordsSelfReport> <http://www.w3.org/2000/01/rdf-schema#comment> "Links a self-report-kind intervention to its completed self-report record."@en .
+<https://www.w3id.org/TRRRACED-O#recordsSelfReport> <http://www.w3.org/2000/01/rdf-schema#label> "records self-report"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#reportedBy
+<https://www.w3id.org/TRRRACED-O#reportedBy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://www.w3id.org/TRRRACED-O#reportedBy> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#SelfReport> .
+<https://www.w3id.org/TRRRACED-O#reportedBy> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/TRRRACED-O#Participant> .
+<https://www.w3id.org/TRRRACED-O#reportedBy> <http://www.w3.org/2000/01/rdf-schema#comment> "Identifies the participant who provided a self-report."@en .
+<https://www.w3id.org/TRRRACED-O#reportedBy> <http://www.w3.org/2000/01/rdf-schema#label> "reported by"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#respondsTo
+<https://www.w3id.org/TRRRACED-O#respondsTo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://www.w3id.org/TRRRACED-O#respondsTo> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#SelfReportResponse> .
+<https://www.w3id.org/TRRRACED-O#respondsTo> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/TRRRACED-O#QuestionnaireItem> .
+<https://www.w3id.org/TRRRACED-O#respondsTo> <http://www.w3.org/2000/01/rdf-schema#comment> "Identifies the questionnaire item answered by a self-report response."@en .
+<https://www.w3id.org/TRRRACED-O#respondsTo> <http://www.w3.org/2000/01/rdf-schema#label> "responds to"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#samplingFrequency
+<https://www.w3id.org/TRRRACED-O#samplingFrequency> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://www.w3id.org/TRRRACED-O#samplingFrequency> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.w3.org/ns/sosa/Sensor> .
+<https://www.w3id.org/TRRRACED-O#samplingFrequency> <http://www.w3.org/2000/01/rdf-schema#range> <http://qudt.org/schema/qudt/QuantityValue> .
+<https://www.w3id.org/TRRRACED-O#samplingFrequency> <http://www.w3.org/2000/01/rdf-schema#comment> "Configured sensor sampling frequency as a QUDT quantity value, normally expressed in hertz (unit:HZ)."@en .
+<https://www.w3id.org/TRRRACED-O#samplingFrequency> <http://www.w3.org/2000/01/rdf-schema#label> "sampling frequency"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#supervises
+<https://www.w3id.org/TRRRACED-O#supervises> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://www.w3id.org/TRRRACED-O#supervises> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#Supervisor> .
+<https://www.w3id.org/TRRRACED-O#supervises> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/TRRRACED-O#Participant> .
+<https://www.w3id.org/TRRRACED-O#supervises> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a session supervisor to a participant under supervision."@en .
+<https://www.w3id.org/TRRRACED-O#supervises> <http://www.w3.org/2000/01/rdf-schema#label> "supervises"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#targetsConstruct
+<https://www.w3id.org/TRRRACED-O#targetsConstruct> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://www.w3id.org/TRRRACED-O#targetsConstruct> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#Stimulus> .
+<https://www.w3id.org/TRRRACED-O#targetsConstruct> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/TRRRACED-O#Target> .
+<https://www.w3id.org/TRRRACED-O#targetsConstruct> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates the target construct that an intervention is intended to elicit or affect."@en .
+<https://www.w3id.org/TRRRACED-O#targetsConstruct> <http://www.w3.org/2000/01/rdf-schema#label> "targets construct"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#usesDevice
+<https://www.w3id.org/TRRRACED-O#usesDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://www.w3id.org/TRRRACED-O#usesDevice> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#StudyProtocol> .
+<https://www.w3id.org/TRRRACED-O#usesDevice> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/TRRRACED-O#Device> .
+<https://www.w3id.org/TRRRACED-O#usesDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "Assigns a catalog device to an experiment in setup; the session displays it without selecting it again."@en .
+<https://www.w3id.org/TRRRACED-O#usesDevice> <http://www.w3.org/2000/01/rdf-schema#label> "uses device"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#usesInstrument
+<https://www.w3id.org/TRRRACED-O#usesInstrument> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://www.w3id.org/TRRRACED-O#usesInstrument> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#SelfReport> .
+<https://www.w3id.org/TRRRACED-O#usesInstrument> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/TRRRACED-O#SelfReportInstrument> .
+<https://www.w3id.org/TRRRACED-O#usesInstrument> <http://www.w3.org/2000/01/rdf-schema#comment> "Identifies the reusable questionnaire or scale used in an actual self-report."@en .
+<https://www.w3id.org/TRRRACED-O#usesInstrument> <http://www.w3.org/2000/01/rdf-schema#label> "uses instrument"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#usesStimulus
+<https://www.w3id.org/TRRRACED-O#usesStimulus> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://www.w3id.org/TRRRACED-O#usesStimulus> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#Intervention> .
+<https://www.w3id.org/TRRRACED-O#usesStimulus> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/TRRRACED-O#Stimulus> .
+<https://www.w3id.org/TRRRACED-O#usesStimulus> <http://www.w3.org/2000/01/rdf-schema#comment> "Identifies the reusable stimulus definition used by a particular stimulus-kind intervention."@en .
+<https://www.w3id.org/TRRRACED-O#usesStimulus> <http://www.w3.org/2000/01/rdf-schema#label> "uses stimulus"@en .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Data properties
+# #
+# #################################################################
+# 
+# 
+# https://www.w3id.org/TRRRACED-O#afterCompletion
+<https://www.w3id.org/TRRRACED-O#afterCompletion> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://www.w3id.org/TRRRACED-O#afterCompletion> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#CommentAnnotation> .
+<https://www.w3id.org/TRRRACED-O#afterCompletion> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+<https://www.w3id.org/TRRRACED-O#afterCompletion> <http://www.w3.org/2000/01/rdf-schema#comment> "Whether a comment was entered after the session finished, as displayed by the prototype."@en .
+<https://www.w3id.org/TRRRACED-O#afterCompletion> <http://www.w3.org/2000/01/rdf-schema#label> "after completion"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#ageYears
+<https://www.w3id.org/TRRRACED-O#ageYears> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://www.w3id.org/TRRRACED-O#ageYears> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#Participant> .
+<https://www.w3id.org/TRRRACED-O#ageYears> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#positiveInteger> .
+<https://www.w3id.org/TRRRACED-O#ageYears> <http://www.w3.org/2000/01/rdf-schema#comment> "Age in completed years entered for a participant."@en .
+<https://www.w3id.org/TRRRACED-O#ageYears> <http://www.w3.org/2000/01/rdf-schema#label> "age in years"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#buzzerEnabled
+<https://www.w3id.org/TRRRACED-O#buzzerEnabled> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://www.w3id.org/TRRRACED-O#buzzerEnabled> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#Stimulus> .
+<https://www.w3id.org/TRRRACED-O#buzzerEnabled> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+<https://www.w3id.org/TRRRACED-O#buzzerEnabled> <http://www.w3.org/2000/01/rdf-schema#comment> "Whether this stimulus allows a mistake buzzer. Runtime audio availability is checked separately."@en .
+<https://www.w3id.org/TRRRACED-O#buzzerEnabled> <http://www.w3.org/2000/01/rdf-schema#label> "buzzer enabled"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#commentText
+<https://www.w3id.org/TRRRACED-O#commentText> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://www.w3id.org/TRRRACED-O#commentText> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#CommentAnnotation> .
+<https://www.w3id.org/TRRRACED-O#commentText> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://www.w3id.org/TRRRACED-O#commentText> <http://www.w3.org/2000/01/rdf-schema#comment> "Text of a timestamped comment annotation."@en .
+<https://www.w3id.org/TRRRACED-O#commentText> <http://www.w3.org/2000/01/rdf-schema#label> "comment text"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#cycleNumber
+<https://www.w3id.org/TRRRACED-O#cycleNumber> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://www.w3id.org/TRRRACED-O#cycleNumber> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#StimulusCycle> .
+<https://www.w3id.org/TRRRACED-O#cycleNumber> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#positiveInteger> .
+<https://www.w3id.org/TRRRACED-O#cycleNumber> <http://www.w3.org/2000/01/rdf-schema#comment> "One-based sequence number of a repeated stimulus cycle within a session."@en .
+<https://www.w3id.org/TRRRACED-O#cycleNumber> <http://www.w3.org/2000/01/rdf-schema#label> "cycle number"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#gender
+<https://www.w3id.org/TRRRACED-O#gender> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://www.w3id.org/TRRRACED-O#gender> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#Participant> .
+<https://www.w3id.org/TRRRACED-O#gender> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://www.w3id.org/TRRRACED-O#gender> <http://www.w3.org/2000/01/rdf-schema#comment> "Participant's optional selected or self-described gender category."@en .
+<https://www.w3id.org/TRRRACED-O#gender> <http://www.w3.org/2000/01/rdf-schema#label> "gender"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#hairDensity
+<https://www.w3id.org/TRRRACED-O#hairDensity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://www.w3id.org/TRRRACED-O#hairDensity> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#Participant> .
+<https://www.w3id.org/TRRRACED-O#hairDensity> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://www.w3id.org/TRRRACED-O#hairDensity> <http://www.w3.org/2000/01/rdf-schema#comment> "Optional hair-density category: Low, Medium or High in the current interface."@en .
+<https://www.w3id.org/TRRRACED-O#hairDensity> <http://www.w3.org/2000/01/rdf-schema#label> "hair density"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#hasLocation
+<https://www.w3id.org/TRRRACED-O#hasLocation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://www.w3id.org/TRRRACED-O#hasLocation> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#Stimulus> .
+<https://www.w3id.org/TRRRACED-O#hasLocation> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://www.w3id.org/TRRRACED-O#hasLocation> <http://www.w3.org/2000/01/rdf-schema#comment> "Location associated with a reusable stimulus or task definition."@en .
+<https://www.w3id.org/TRRRACED-O#hasLocation> <http://www.w3.org/2000/01/rdf-schema#label> "has location"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#hasMaterial
+<https://www.w3id.org/TRRRACED-O#hasMaterial> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://www.w3id.org/TRRRACED-O#hasMaterial> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#Stimulus> .
+<https://www.w3id.org/TRRRACED-O#hasMaterial> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://www.w3id.org/TRRRACED-O#hasMaterial> <http://www.w3.org/2000/01/rdf-schema#comment> "Material associated with a reusable stimulus or task definition."@en .
+<https://www.w3id.org/TRRRACED-O#hasMaterial> <http://www.w3.org/2000/01/rdf-schema#label> "has material"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#hasPlannedDuration
+<https://www.w3id.org/TRRRACED-O#hasPlannedDuration> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://www.w3id.org/TRRRACED-O#hasPlannedDuration> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#Stimulus> .
+<https://www.w3id.org/TRRRACED-O#hasPlannedDuration> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#duration> .
+<https://www.w3id.org/TRRRACED-O#hasPlannedDuration> <http://www.w3.org/2000/01/rdf-schema#comment> "Expected duration of a reusable stimulus or task, expressed as xsd:duration."@en .
+<https://www.w3id.org/TRRRACED-O#hasPlannedDuration> <http://www.w3.org/2000/01/rdf-schema#label> "has planned duration"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#hasSelfReportDescription
+<https://www.w3id.org/TRRRACED-O#hasSelfReportDescription> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://www.w3id.org/TRRRACED-O#hasSelfReportDescription> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#SelfReportInstrument> .
+<https://www.w3id.org/TRRRACED-O#hasSelfReportDescription> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://www.w3id.org/TRRRACED-O#hasSelfReportDescription> <http://www.w3.org/2000/01/rdf-schema#comment> "Free-text description of a reusable self-report instrument."@en .
+<https://www.w3id.org/TRRRACED-O#hasSelfReportDescription> <http://www.w3.org/2000/01/rdf-schema#label> "has self-report description"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#hasSelfReportName
+<https://www.w3id.org/TRRRACED-O#hasSelfReportName> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://www.w3id.org/TRRRACED-O#hasSelfReportName> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#SelfReportInstrument> .
+<https://www.w3id.org/TRRRACED-O#hasSelfReportName> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://www.w3id.org/TRRRACED-O#hasSelfReportName> <http://www.w3.org/2000/01/rdf-schema#comment> "Display name of a reusable self-report instrument."@en .
+<https://www.w3id.org/TRRRACED-O#hasSelfReportName> <http://www.w3.org/2000/01/rdf-schema#label> "has self-report name"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#hasSelfReportReference
+<https://www.w3id.org/TRRRACED-O#hasSelfReportReference> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://www.w3id.org/TRRRACED-O#hasSelfReportReference> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#SelfReportInstrument> .
+<https://www.w3id.org/TRRRACED-O#hasSelfReportReference> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://www.w3id.org/TRRRACED-O#hasSelfReportReference> <http://www.w3.org/2000/01/rdf-schema#comment> "Free-text citation or reference describing a self-report instrument."@en .
+<https://www.w3id.org/TRRRACED-O#hasSelfReportReference> <http://www.w3.org/2000/01/rdf-schema#label> "has self-report reference"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#interventionOrder
+<https://www.w3id.org/TRRRACED-O#interventionOrder> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://www.w3id.org/TRRRACED-O#interventionOrder> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#Intervention> .
+<https://www.w3id.org/TRRRACED-O#interventionOrder> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#positiveInteger> .
+<https://www.w3id.org/TRRRACED-O#interventionOrder> <http://www.w3.org/2000/01/rdf-schema#comment> "Optional one-based ordering of an intervention within its session."@en .
+<https://www.w3id.org/TRRRACED-O#interventionOrder> <http://www.w3.org/2000/01/rdf-schema#label> "intervention order"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#lastSavedAt
+<https://www.w3id.org/TRRRACED-O#lastSavedAt> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://www.w3id.org/TRRRACED-O#lastSavedAt> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#ExperimentalSession> .
+<https://www.w3id.org/TRRRACED-O#lastSavedAt> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#dateTimeStamp> .
+<https://www.w3id.org/TRRRACED-O#lastSavedAt> <http://www.w3.org/2000/01/rdf-schema#comment> "Timestamp of the latest saved state of a participant session."@en .
+<https://www.w3id.org/TRRRACED-O#lastSavedAt> <http://www.w3.org/2000/01/rdf-schema#label> "last saved at"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#occupation
+<https://www.w3id.org/TRRRACED-O#occupation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://www.w3id.org/TRRRACED-O#occupation> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#Participant> .
+<https://www.w3id.org/TRRRACED-O#occupation> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://www.w3id.org/TRRRACED-O#occupation> <http://www.w3.org/2000/01/rdf-schema#comment> "Participant's optional occupation or role."@en .
+<https://www.w3id.org/TRRRACED-O#occupation> <http://www.w3.org/2000/01/rdf-schema#label> "occupation"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#sensorPlacement
+<https://www.w3id.org/TRRRACED-O#sensorPlacement> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://www.w3id.org/TRRRACED-O#sensorPlacement> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.w3.org/ns/sosa/Sensor> .
+<https://www.w3id.org/TRRRACED-O#sensorPlacement> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://www.w3id.org/TRRRACED-O#sensorPlacement> <http://www.w3.org/2000/01/rdf-schema#comment> "Position or placement description for a sensor in a device definition."@en .
+<https://www.w3id.org/TRRRACED-O#sensorPlacement> <http://www.w3.org/2000/01/rdf-schema#label> "sensor placement"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#separateBaselineReport
+<https://www.w3id.org/TRRRACED-O#separateBaselineReport> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://www.w3id.org/TRRRACED-O#separateBaselineReport> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#ExperimentalSession> .
+<https://www.w3id.org/TRRRACED-O#separateBaselineReport> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+<https://www.w3id.org/TRRRACED-O#separateBaselineReport> <http://www.w3.org/2000/01/rdf-schema#label> "separate baseline self-report step"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#skinColorDescription
+<https://www.w3id.org/TRRRACED-O#skinColorDescription> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://www.w3id.org/TRRRACED-O#skinColorDescription> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#Participant> .
+<https://www.w3id.org/TRRRACED-O#skinColorDescription> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://www.w3id.org/TRRRACED-O#skinColorDescription> <http://www.w3.org/2000/01/rdf-schema#comment> "Optional self-described skin-color text, subject to applicable data-protection safeguards."@en .
+<https://www.w3id.org/TRRRACED-O#skinColorDescription> <http://www.w3.org/2000/01/rdf-schema#label> "skin color description"@en .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Classes
+# #
+# #################################################################
+# 
+# 
+# http://qudt.org/schema/qudt/QuantityValue
+# 
+# http://www.w3.org/ns/sosa/Deployment
+<http://www.w3.org/ns/sosa/Deployment> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+# 
+# http://www.w3.org/ns/sosa/ObservationCollection
+<http://www.w3.org/ns/sosa/ObservationCollection> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+# 
+# http://xmlns.com/foaf/0.1/Person
+<http://xmlns.com/foaf/0.1/Person> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+# 
+# https://burbachs.github.io/WISDOM/wisdom.owl#Activity
+<https://burbachs.github.io/WISDOM/wisdom.owl#Activity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+# 
+# https://burbachs.github.io/WISDOM/wisdom.owl#HumanObserver
+<https://burbachs.github.io/WISDOM/wisdom.owl#HumanObserver> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+# 
+# https://burbachs.github.io/WISDOM/wisdom.owl#Subject
+<https://burbachs.github.io/WISDOM/wisdom.owl#Subject> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+# 
+# https://www.w3id.org/TRRRACED-O#AnnotationRecording
+<https://www.w3id.org/TRRRACED-O#AnnotationRecording> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://www.w3id.org/TRRRACED-O#AnnotationRecording> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://www.w3id.org/TRRRACED-O#TimelineEvent> .
+<https://www.w3id.org/TRRRACED-O#AnnotationRecording> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid1 .
+_:genid1 <http://www.w3.org/2002/07/owl#onClass> <https://www.w3id.org/TRRRACED-O#AnnotationType> .
+_:genid1 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid1 <http://www.w3.org/2002/07/owl#onProperty> <https://www.w3id.org/TRRRACED-O#annotationType> .
+_:genid1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://www.w3id.org/TRRRACED-O#AnnotationRecording> <http://www.w3.org/2000/01/rdf-schema#comment> "A comment at an instant or a posture annotation over an interval in a participant session."@en .
+<https://www.w3id.org/TRRRACED-O#AnnotationRecording> <http://www.w3.org/2000/01/rdf-schema#label> "Annotation recording"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#AnnotationType
+<https://www.w3id.org/TRRRACED-O#AnnotationType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://www.w3id.org/TRRRACED-O#AnnotationType> <http://www.w3.org/2002/07/owl#equivalentClass> _:genid2 .
+_:genid2 <http://www.w3.org/2002/07/owl#oneOf> _:genid4 .
+_:genid4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid3 .
+_:genid3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://www.w3id.org/TRRRACED-O#Posture> .
+_:genid3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://www.w3id.org/TRRRACED-O#Comment> .
+_:genid4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://www.w3id.org/TRRRACED-O#AnnotationType> <http://www.w3.org/2000/01/rdf-schema#comment> "Closed set of annotation categories: Comment and Posture."@en .
+<https://www.w3id.org/TRRRACED-O#AnnotationType> <http://www.w3.org/2000/01/rdf-schema#label> "Annotation type"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#CommentAnnotation
+<https://www.w3id.org/TRRRACED-O#CommentAnnotation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://www.w3id.org/TRRRACED-O#CommentAnnotation> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://www.w3id.org/TRRRACED-O#AnnotationRecording> .
+<https://www.w3id.org/TRRRACED-O#CommentAnnotation> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid5 .
+_:genid5 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.w3.org/2006/time#Instant> .
+_:genid5 <http://www.w3.org/2002/07/owl#onProperty> <http://www.w3.org/2006/time#hasTime> .
+_:genid5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://www.w3id.org/TRRRACED-O#CommentAnnotation> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid6 .
+_:genid6 <http://www.w3.org/2002/07/owl#hasValue> <https://www.w3id.org/TRRRACED-O#Comment> .
+_:genid6 <http://www.w3.org/2002/07/owl#onProperty> <https://www.w3id.org/TRRRACED-O#annotationType> .
+_:genid6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://www.w3id.org/TRRRACED-O#CommentAnnotation> <http://www.w3.org/2002/07/owl#disjointWith> <https://www.w3id.org/TRRRACED-O#PostureAnnotation> .
+<https://www.w3id.org/TRRRACED-O#CommentAnnotation> <http://www.w3.org/2000/01/rdf-schema#comment> "A free-text comment associated with one time instant, including comments made after session completion."@en .
+<https://www.w3id.org/TRRRACED-O#CommentAnnotation> <http://www.w3.org/2000/01/rdf-schema#label> "Comment annotation"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#Device
+<https://www.w3id.org/TRRRACED-O#Device> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://www.w3id.org/TRRRACED-O#Device> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/ns/sosa/Platform> .
+<https://www.w3id.org/TRRRACED-O#Device> <http://www.w3.org/2000/01/rdf-schema#comment> "Reusable physical device acting as a SOSA platform that hosts one or more sensors."@en .
+<https://www.w3id.org/TRRRACED-O#Device> <http://www.w3.org/2000/01/rdf-schema#label> "Device"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#EthicalReview
+<https://www.w3id.org/TRRRACED-O#EthicalReview> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://www.w3id.org/TRRRACED-O#EthicalReview> <http://www.w3.org/2000/01/rdf-schema#comment> "Ethics committee review or decision applicable to a research procedure."@en .
+<https://www.w3id.org/TRRRACED-O#EthicalReview> <http://www.w3.org/2000/01/rdf-schema#label> "Ethical review"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#ExperimentalSession
+<https://www.w3id.org/TRRRACED-O#ExperimentalSession> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://www.w3id.org/TRRRACED-O#ExperimentalSession> <http://www.w3.org/2000/01/rdf-schema#comment> "A participant experiment run with interventions, repeated cycles, annotations and sensor recordings."@en .
+<https://www.w3id.org/TRRRACED-O#ExperimentalSession> <http://www.w3.org/2000/01/rdf-schema#label> "Experimental session"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#Intervention
+<https://www.w3id.org/TRRRACED-O#Intervention> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://www.w3id.org/TRRRACED-O#Intervention> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://burbachs.github.io/WISDOM/wisdom.owl#Activity> .
+<https://www.w3id.org/TRRRACED-O#Intervention> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://www.w3id.org/TRRRACED-O#TimelineEvent> .
+<https://www.w3id.org/TRRRACED-O#Intervention> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid7 .
+_:genid7 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.w3.org/2006/time#Interval> .
+_:genid7 <http://www.w3.org/2002/07/owl#onProperty> <https://www.w3id.org/TRRRACED-O#hasTimeInterval> .
+_:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://www.w3id.org/TRRRACED-O#Intervention> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid8 .
+_:genid8 <http://www.w3.org/2002/07/owl#onClass> <https://www.w3id.org/TRRRACED-O#InterventionKind> .
+_:genid8 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid8 <http://www.w3.org/2002/07/owl#onProperty> <https://www.w3id.org/TRRRACED-O#hasInterventionKind> .
+_:genid8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://www.w3id.org/TRRRACED-O#Intervention> <http://www.w3.org/2000/01/rdf-schema#comment> "One temporally delimited intervention in a participant session, covering baseline, introduction, stimulus, self-report, rest or recovery."@en .
+<https://www.w3id.org/TRRRACED-O#Intervention> <http://www.w3.org/2000/01/rdf-schema#label> "Intervention"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#InterventionKind
+<https://www.w3id.org/TRRRACED-O#InterventionKind> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://www.w3id.org/TRRRACED-O#InterventionKind> <http://www.w3.org/2002/07/owl#equivalentClass> _:genid9 .
+_:genid9 <http://www.w3.org/2002/07/owl#oneOf> _:genid15 .
+_:genid15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid14 .
+_:genid14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid13 .
+_:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid12 .
+_:genid12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid11 .
+_:genid11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid10 .
+_:genid10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://www.w3id.org/TRRRACED-O#StimulusKind> .
+_:genid10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://www.w3id.org/TRRRACED-O#SelfReportKind> .
+_:genid11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://www.w3id.org/TRRRACED-O#RestKind> .
+_:genid12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://www.w3id.org/TRRRACED-O#RecoveryKind> .
+_:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://www.w3id.org/TRRRACED-O#IntroductionKind> .
+_:genid14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://www.w3id.org/TRRRACED-O#BaselineKind> .
+_:genid15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://www.w3id.org/TRRRACED-O#InterventionKind> <http://www.w3.org/2000/01/rdf-schema#comment> "Controlled type of an intervention: baseline, introduction, stimulus, self-report, rest or recovery."@en .
+<https://www.w3id.org/TRRRACED-O#InterventionKind> <http://www.w3.org/2000/01/rdf-schema#label> "Intervention kind"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#Participant
+<https://www.w3id.org/TRRRACED-O#Participant> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://www.w3id.org/TRRRACED-O#Participant> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/ns/sosa/FeatureOfInterest> .
+<https://www.w3id.org/TRRRACED-O#Participant> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://xmlns.com/foaf/0.1/Person> .
+<https://www.w3id.org/TRRRACED-O#Participant> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://burbachs.github.io/WISDOM/wisdom.owl#Subject> .
+<https://www.w3id.org/TRRRACED-O#Participant> <http://www.w3.org/2000/01/rdf-schema#comment> "Human subject taking part in one or more experimental sessions."@en .
+<https://www.w3id.org/TRRRACED-O#Participant> <http://www.w3.org/2000/01/rdf-schema#label> "Participant"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#PostureAnnotation
+<https://www.w3id.org/TRRRACED-O#PostureAnnotation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://www.w3id.org/TRRRACED-O#PostureAnnotation> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://www.w3id.org/TRRRACED-O#AnnotationRecording> .
+<https://www.w3id.org/TRRRACED-O#PostureAnnotation> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid16 .
+_:genid16 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.w3.org/2006/time#Interval> .
+_:genid16 <http://www.w3.org/2002/07/owl#onProperty> <https://www.w3id.org/TRRRACED-O#hasTimeInterval> .
+_:genid16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://www.w3id.org/TRRRACED-O#PostureAnnotation> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid17 .
+_:genid17 <http://www.w3.org/2002/07/owl#hasValue> <https://www.w3id.org/TRRRACED-O#Posture> .
+_:genid17 <http://www.w3.org/2002/07/owl#onProperty> <https://www.w3id.org/TRRRACED-O#annotationType> .
+_:genid17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://www.w3id.org/TRRRACED-O#PostureAnnotation> <http://www.w3.org/2000/01/rdf-schema#comment> "A timed posture interval that ends when posture changes or the session finishes."@en .
+<https://www.w3id.org/TRRRACED-O#PostureAnnotation> <http://www.w3.org/2000/01/rdf-schema#label> "Posture annotation"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#PostureValue
+<https://www.w3id.org/TRRRACED-O#PostureValue> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://www.w3id.org/TRRRACED-O#PostureValue> <http://www.w3.org/2002/07/owl#equivalentClass> _:genid18 .
+_:genid18 <http://www.w3.org/2002/07/owl#oneOf> _:genid21 .
+_:genid21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid20 .
+_:genid20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid19 .
+_:genid19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://www.w3id.org/TRRRACED-O#Walking> .
+_:genid19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://www.w3id.org/TRRRACED-O#Standing> .
+_:genid20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://www.w3id.org/TRRRACED-O#Sitting> .
+_:genid21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://www.w3id.org/TRRRACED-O#PostureValue> <http://www.w3.org/2000/01/rdf-schema#comment> "Closed set of body postures selectable in the current prototype."@en .
+<https://www.w3id.org/TRRRACED-O#PostureValue> <http://www.w3.org/2000/01/rdf-schema#label> "Posture value"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#QuestionnaireItem
+<https://www.w3id.org/TRRRACED-O#QuestionnaireItem> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://www.w3id.org/TRRRACED-O#QuestionnaireItem> <http://www.w3.org/2000/01/rdf-schema#comment> "An individual item or question belonging to a self-report instrument."@en .
+<https://www.w3id.org/TRRRACED-O#QuestionnaireItem> <http://www.w3.org/2000/01/rdf-schema#label> "Questionnaire item"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#SelfReport
+<https://www.w3id.org/TRRRACED-O#SelfReport> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://www.w3id.org/TRRRACED-O#SelfReport> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://www.w3id.org/TRRRACED-O#TimelineEvent> .
+<https://www.w3id.org/TRRRACED-O#SelfReport> <http://www.w3.org/2000/01/rdf-schema#comment> "A concrete self-report record from a participant, distinct from its reusable instrument definition."@en .
+<https://www.w3id.org/TRRRACED-O#SelfReport> <http://www.w3.org/2000/01/rdf-schema#label> "Self-report"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#SelfReportInstrument
+<https://www.w3id.org/TRRRACED-O#SelfReportInstrument> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://www.w3id.org/TRRRACED-O#SelfReportInstrument> <http://www.w3.org/2000/01/rdf-schema#comment> "Reusable rating scale or questionnaire selectable in experiment setup."@en .
+<https://www.w3id.org/TRRRACED-O#SelfReportInstrument> <http://www.w3.org/2000/01/rdf-schema#label> "Self-report instrument"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#SelfReportResponse
+<https://www.w3id.org/TRRRACED-O#SelfReportResponse> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://www.w3id.org/TRRRACED-O#SelfReportResponse> <http://www.w3.org/2000/01/rdf-schema#comment> "An answer to an item in a participant's concrete self-report."@en .
+<https://www.w3id.org/TRRRACED-O#SelfReportResponse> <http://www.w3.org/2000/01/rdf-schema#label> "Self-report response"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#SensorDeployment
+<https://www.w3id.org/TRRRACED-O#SensorDeployment> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://www.w3id.org/TRRRACED-O#SensorDeployment> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/ns/sosa/Deployment> .
+<https://www.w3id.org/TRRRACED-O#SensorDeployment> <http://www.w3.org/2000/01/rdf-schema#comment> "Use of a sensor and its hosting device for a particular participant session; modeled with SOSA deployment properties."@en .
+<https://www.w3id.org/TRRRACED-O#SensorDeployment> <http://www.w3.org/2000/01/rdf-schema#label> "Sensor deployment"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#SessionStatus
+<https://www.w3id.org/TRRRACED-O#SessionStatus> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://www.w3id.org/TRRRACED-O#SessionStatus> <http://www.w3.org/2002/07/owl#equivalentClass> _:genid22 .
+_:genid22 <http://www.w3.org/2002/07/owl#oneOf> _:genid25 .
+_:genid25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid24 .
+_:genid24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid23 .
+_:genid23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://www.w3id.org/TRRRACED-O#Ready> .
+_:genid23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://www.w3id.org/TRRRACED-O#InProgress> .
+_:genid24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://www.w3id.org/TRRRACED-O#Complete> .
+_:genid25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid22 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://www.w3id.org/TRRRACED-O#SessionStatus> <http://www.w3.org/2000/01/rdf-schema#comment> "Closed set of session lifecycle states."@en .
+<https://www.w3id.org/TRRRACED-O#SessionStatus> <http://www.w3.org/2000/01/rdf-schema#label> "Session status"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#SignalRecording
+<https://www.w3id.org/TRRRACED-O#SignalRecording> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://www.w3id.org/TRRRACED-O#SignalRecording> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/ns/sosa/ObservationCollection> .
+<https://www.w3id.org/TRRRACED-O#SignalRecording> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://www.w3id.org/TRRRACED-O#TimelineEvent> .
+<https://www.w3id.org/TRRRACED-O#SignalRecording> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid26 .
+_:genid26 <http://www.w3.org/2002/07/owl#allValuesFrom> <http://www.w3.org/ns/sosa/Observation> .
+_:genid26 <http://www.w3.org/2002/07/owl#onProperty> <http://www.w3.org/ns/sosa/hasMember> .
+_:genid26 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://www.w3id.org/TRRRACED-O#SignalRecording> <http://www.w3.org/2000/01/rdf-schema#comment> "Sensor signal record represented as a collection whose direct members are SOSA observations."@en .
+<https://www.w3id.org/TRRRACED-O#SignalRecording> <http://www.w3.org/2000/01/rdf-schema#label> "Signal recording"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#Stimulus
+<https://www.w3id.org/TRRRACED-O#Stimulus> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://www.w3id.org/TRRRACED-O#Stimulus> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://burbachs.github.io/WISDOM/wisdom.owl#Activity> .
+<https://www.w3id.org/TRRRACED-O#Stimulus> <http://www.w3.org/2000/01/rdf-schema#comment> "Reusable stimulus or task definition selected in experiment setup, with metadata such as dcterms:description and dcterms:references."@en .
+<https://www.w3id.org/TRRRACED-O#Stimulus> <http://www.w3.org/2000/01/rdf-schema#label> "Stimulus"@en .
+<https://www.w3id.org/TRRRACED-O#Stimulus> <http://www.w3.org/2004/02/skos/core#altLabel> "Stimulus definition"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#StimulusCycle
+<https://www.w3id.org/TRRRACED-O#StimulusCycle> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://www.w3id.org/TRRRACED-O#StimulusCycle> <http://www.w3.org/2000/01/rdf-schema#comment> "One numbered repetition of introduction, stimulus, self-report and rest interventions."@en .
+<https://www.w3id.org/TRRRACED-O#StimulusCycle> <http://www.w3.org/2000/01/rdf-schema#label> "Stimulus cycle"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#StimulusReportLink
+<https://www.w3id.org/TRRRACED-O#StimulusReportLink> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://www.w3id.org/TRRRACED-O#StimulusReportLink> <http://www.w3.org/2000/01/rdf-schema#comment> "A study-specific association between a reusable stimulus and a self-report instrument."@en .
+<https://www.w3id.org/TRRRACED-O#StimulusReportLink> <http://www.w3.org/2000/01/rdf-schema#label> "Stimulus-to-report link"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#Study
+<https://www.w3id.org/TRRRACED-O#Study> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://www.w3id.org/TRRRACED-O#Study> <http://www.w3.org/2000/01/rdf-schema#comment> "An experiment or study containing configured protocols and participant sessions."@en .
+<https://www.w3id.org/TRRRACED-O#Study> <http://www.w3.org/2000/01/rdf-schema#label> "Study"@en .
+<https://www.w3id.org/TRRRACED-O#Study> <http://www.w3.org/2004/02/skos/core#altLabel> "Experiment"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#StudyProtocol
+<https://www.w3id.org/TRRRACED-O#StudyProtocol> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://www.w3id.org/TRRRACED-O#StudyProtocol> <http://www.w3.org/2000/01/rdf-schema#comment> "Configured study protocol selecting reusable stimuli, self-report instruments, device definitions and their associations."@en .
+<https://www.w3id.org/TRRRACED-O#StudyProtocol> <http://www.w3.org/2000/01/rdf-schema#label> "Study protocol"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#Supervisor
+<https://www.w3id.org/TRRRACED-O#Supervisor> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://www.w3id.org/TRRRACED-O#Supervisor> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://burbachs.github.io/WISDOM/wisdom.owl#HumanObserver> .
+<https://www.w3id.org/TRRRACED-O#Supervisor> <http://www.w3.org/2000/01/rdf-schema#comment> "Human researcher supervising or observing a session."@en .
+<https://www.w3id.org/TRRRACED-O#Supervisor> <http://www.w3.org/2000/01/rdf-schema#label> "Supervisor"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#Target
+<https://www.w3id.org/TRRRACED-O#Target> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://www.w3id.org/TRRRACED-O#Target> <http://www.w3.org/2000/01/rdf-schema#comment> "Construct or outcome targeted by an intervention, such as physical or social stress."@en .
+<https://www.w3id.org/TRRRACED-O#Target> <http://www.w3.org/2000/01/rdf-schema#label> "Target"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#TimelineEvent
+<https://www.w3id.org/TRRRACED-O#TimelineEvent> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://www.w3id.org/TRRRACED-O#TimelineEvent> <http://www.w3.org/2000/01/rdf-schema#comment> "A session-owned, timestamped record that may appear in the chronological start-time sequence. The session itself is not an event in its own sequence."@en .
+<https://www.w3id.org/TRRRACED-O#TimelineEvent> <http://www.w3.org/2000/01/rdf-schema#label> "Timeline event"@en .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Individuals
+# #
+# #################################################################
+# 
+# 
+# https://orcid.org/0000-0003-3458-4748
+<https://orcid.org/0000-0003-3458-4748> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://orcid.org/0000-0003-3458-4748> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://xmlns.com/foaf/0.1/Person> .
+<https://orcid.org/0000-0003-3458-4748> <http://xmlns.com/foaf/0.1/homepage> <https://orcid.org/0000-0003-3458-4748> .
+<https://orcid.org/0000-0003-3458-4748> <http://xmlns.com/foaf/0.1/mbox> <mailto:maleshkm@hsu-hh.de> .
+<https://orcid.org/0000-0003-3458-4748> <http://xmlns.com/foaf/0.1/name> "Maria Maleshkova" .
+# 
+# https://orcid.org/0009-0004-0088-8633
+<https://orcid.org/0009-0004-0088-8633> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://orcid.org/0009-0004-0088-8633> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://xmlns.com/foaf/0.1/Person> .
+<https://orcid.org/0009-0004-0088-8633> <http://xmlns.com/foaf/0.1/homepage> <https://orcid.org/0009-0004-0088-8633> .
+<https://orcid.org/0009-0004-0088-8633> <http://xmlns.com/foaf/0.1/mbox> <mailto:doernern@hsu-hh.de> .
+<https://orcid.org/0009-0004-0088-8633> <http://xmlns.com/foaf/0.1/name> "Niklas Doerner" .
+# 
+# https://orcid.org/0009-0009-5585-2183
+<https://orcid.org/0009-0009-5585-2183> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://orcid.org/0009-0009-5585-2183> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://xmlns.com/foaf/0.1/Person> .
+<https://orcid.org/0009-0009-5585-2183> <http://xmlns.com/foaf/0.1/homepage> <https://orcid.org/0009-0009-5585-2183> .
+<https://orcid.org/0009-0009-5585-2183> <http://xmlns.com/foaf/0.1/mbox> <mailto:schreibp@hsu-hh.de> .
+<https://orcid.org/0009-0009-5585-2183> <http://xmlns.com/foaf/0.1/name> "Paul Vincenz Schreiber" .
+# 
+# https://www.w3id.org/TRRRACED-O#BaselineKind
+<https://www.w3id.org/TRRRACED-O#BaselineKind> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://www.w3id.org/TRRRACED-O#BaselineKind> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3id.org/TRRRACED-O#InterventionKind> .
+<https://www.w3id.org/TRRRACED-O#BaselineKind> <http://www.w3.org/2000/01/rdf-schema#comment> "Initial baseline intervention, occurring once per session."@en .
+<https://www.w3id.org/TRRRACED-O#BaselineKind> <http://www.w3.org/2000/01/rdf-schema#label> "Baseline"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#Comment
+<https://www.w3id.org/TRRRACED-O#Comment> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://www.w3id.org/TRRRACED-O#Comment> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3id.org/TRRRACED-O#AnnotationType> .
+<https://www.w3id.org/TRRRACED-O#Comment> <http://www.w3.org/2000/01/rdf-schema#comment> "Free-text annotation at a single timestamp."@en .
+<https://www.w3id.org/TRRRACED-O#Comment> <http://www.w3.org/2000/01/rdf-schema#label> "Comment"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#Complete
+<https://www.w3id.org/TRRRACED-O#Complete> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://www.w3id.org/TRRRACED-O#Complete> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3id.org/TRRRACED-O#SessionStatus> .
+<https://www.w3id.org/TRRRACED-O#Complete> <http://www.w3.org/2000/01/rdf-schema#comment> "The final recovery intervention of the session has finished."@en .
+<https://www.w3id.org/TRRRACED-O#Complete> <http://www.w3.org/2000/01/rdf-schema#label> "Complete"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#InProgress
+<https://www.w3id.org/TRRRACED-O#InProgress> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://www.w3id.org/TRRRACED-O#InProgress> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3id.org/TRRRACED-O#SessionStatus> .
+<https://www.w3id.org/TRRRACED-O#InProgress> <http://www.w3.org/2000/01/rdf-schema#comment> "Session has started and recovery has not yet finished."@en .
+<https://www.w3id.org/TRRRACED-O#InProgress> <http://www.w3.org/2000/01/rdf-schema#label> "In progress"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#IntroductionKind
+<https://www.w3id.org/TRRRACED-O#IntroductionKind> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://www.w3id.org/TRRRACED-O#IntroductionKind> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3id.org/TRRRACED-O#InterventionKind> .
+<https://www.w3id.org/TRRRACED-O#IntroductionKind> <http://www.w3.org/2000/01/rdf-schema#comment> "Task introduction before each stimulus intervention."@en .
+<https://www.w3id.org/TRRRACED-O#IntroductionKind> <http://www.w3.org/2000/01/rdf-schema#label> "Introduction"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#Posture
+<https://www.w3id.org/TRRRACED-O#Posture> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://www.w3id.org/TRRRACED-O#Posture> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3id.org/TRRRACED-O#AnnotationType> .
+<https://www.w3id.org/TRRRACED-O#Posture> <http://www.w3.org/2000/01/rdf-schema#comment> "Interval annotation recording a participant posture."@en .
+<https://www.w3id.org/TRRRACED-O#Posture> <http://www.w3.org/2000/01/rdf-schema#label> "Posture"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#Ready
+<https://www.w3id.org/TRRRACED-O#Ready> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://www.w3id.org/TRRRACED-O#Ready> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3id.org/TRRRACED-O#SessionStatus> .
+<https://www.w3id.org/TRRRACED-O#Ready> <http://www.w3.org/2000/01/rdf-schema#comment> "Session is configured but has not started."@en .
+<https://www.w3id.org/TRRRACED-O#Ready> <http://www.w3.org/2000/01/rdf-schema#label> "Ready"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#RecoveryKind
+<https://www.w3id.org/TRRRACED-O#RecoveryKind> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://www.w3id.org/TRRRACED-O#RecoveryKind> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3id.org/TRRRACED-O#InterventionKind> .
+<https://www.w3id.org/TRRRACED-O#RecoveryKind> <http://www.w3.org/2000/01/rdf-schema#comment> "Final recovery intervention ending a participant session."@en .
+<https://www.w3id.org/TRRRACED-O#RecoveryKind> <http://www.w3.org/2000/01/rdf-schema#label> "Recovery"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#RestKind
+<https://www.w3id.org/TRRRACED-O#RestKind> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://www.w3id.org/TRRRACED-O#RestKind> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3id.org/TRRRACED-O#InterventionKind> .
+<https://www.w3id.org/TRRRACED-O#RestKind> <http://www.w3.org/2000/01/rdf-schema#comment> "Rest intervention within a repeatable stimulus cycle."@en .
+<https://www.w3id.org/TRRRACED-O#RestKind> <http://www.w3.org/2000/01/rdf-schema#label> "Rest"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#SelfReportKind
+<https://www.w3id.org/TRRRACED-O#SelfReportKind> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://www.w3id.org/TRRRACED-O#SelfReportKind> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3id.org/TRRRACED-O#InterventionKind> .
+<https://www.w3id.org/TRRRACED-O#SelfReportKind> <http://www.w3.org/2000/01/rdf-schema#comment> "Intervention in which a self-report instrument is administered."@en .
+<https://www.w3id.org/TRRRACED-O#SelfReportKind> <http://www.w3.org/2000/01/rdf-schema#label> "Self-Report"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#Sitting
+<https://www.w3id.org/TRRRACED-O#Sitting> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://www.w3id.org/TRRRACED-O#Sitting> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3id.org/TRRRACED-O#PostureValue> .
+<https://www.w3id.org/TRRRACED-O#Sitting> <http://www.w3.org/2000/01/rdf-schema#comment> "The participant is sitting."@en .
+<https://www.w3id.org/TRRRACED-O#Sitting> <http://www.w3.org/2000/01/rdf-schema#label> "Sitting"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#Standing
+<https://www.w3id.org/TRRRACED-O#Standing> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://www.w3id.org/TRRRACED-O#Standing> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3id.org/TRRRACED-O#PostureValue> .
+<https://www.w3id.org/TRRRACED-O#Standing> <http://www.w3.org/2000/01/rdf-schema#comment> "The participant is standing."@en .
+<https://www.w3id.org/TRRRACED-O#Standing> <http://www.w3.org/2000/01/rdf-schema#label> "Standing"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#StimulusKind
+<https://www.w3id.org/TRRRACED-O#StimulusKind> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://www.w3id.org/TRRRACED-O#StimulusKind> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3id.org/TRRRACED-O#InterventionKind> .
+<https://www.w3id.org/TRRRACED-O#StimulusKind> <http://www.w3.org/2000/01/rdf-schema#comment> "Intervention in which a selected stimulus or task is performed."@en .
+<https://www.w3id.org/TRRRACED-O#StimulusKind> <http://www.w3.org/2000/01/rdf-schema#label> "Stimulus"@en .
+# 
+# https://www.w3id.org/TRRRACED-O#Walking
+<https://www.w3id.org/TRRRACED-O#Walking> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://www.w3id.org/TRRRACED-O#Walking> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3id.org/TRRRACED-O#PostureValue> .
+<https://www.w3id.org/TRRRACED-O#Walking> <http://www.w3.org/2000/01/rdf-schema#comment> "The participant is walking."@en .
+<https://www.w3id.org/TRRRACED-O#Walking> <http://www.w3.org/2000/01/rdf-schema#label> "Walking"@en .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    General axioms
+# #
+# #################################################################
+# 
+# 
+_:genid27 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AllDifferent> .
+_:genid27 <http://www.w3.org/2002/07/owl#distinctMembers> _:genid33 .
+_:genid33 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid32 .
+_:genid32 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid31 .
+_:genid31 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid30 .
+_:genid30 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid29 .
+_:genid29 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid28 .
+_:genid28 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid28 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://www.w3id.org/TRRRACED-O#StimulusKind> .
+_:genid28 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid29 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://www.w3id.org/TRRRACED-O#SelfReportKind> .
+_:genid29 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid30 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://www.w3id.org/TRRRACED-O#RestKind> .
+_:genid30 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid31 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://www.w3id.org/TRRRACED-O#RecoveryKind> .
+_:genid31 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid32 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://www.w3id.org/TRRRACED-O#IntroductionKind> .
+_:genid32 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid33 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://www.w3id.org/TRRRACED-O#BaselineKind> .
+_:genid33 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+# 
+_:genid34 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AllDifferent> .
+_:genid34 <http://www.w3.org/2002/07/owl#distinctMembers> _:genid36 .
+_:genid36 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid35 .
+_:genid35 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid35 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://www.w3id.org/TRRRACED-O#Posture> .
+_:genid35 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid36 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://www.w3id.org/TRRRACED-O#Comment> .
+_:genid36 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+# 
+_:genid37 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AllDifferent> .
+_:genid37 <http://www.w3.org/2002/07/owl#distinctMembers> _:genid40 .
+_:genid40 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid39 .
+_:genid39 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid38 .
+_:genid38 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid38 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://www.w3id.org/TRRRACED-O#Ready> .
+_:genid38 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid39 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://www.w3id.org/TRRRACED-O#InProgress> .
+_:genid39 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid40 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://www.w3id.org/TRRRACED-O#Complete> .
+_:genid40 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+# 
+_:genid41 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AllDifferent> .
+_:genid41 <http://www.w3.org/2002/07/owl#distinctMembers> _:genid44 .
+_:genid44 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid43 .
+_:genid43 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid42 .
+_:genid42 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid42 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://www.w3id.org/TRRRACED-O#Walking> .
+_:genid42 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid43 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://www.w3id.org/TRRRACED-O#Standing> .
+_:genid43 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid44 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://www.w3id.org/TRRRACED-O#Sitting> .
+_:genid44 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+# 
+# Generated by the OWL API (version 5.1.18) https://github.com/owlcs/owlapi/
