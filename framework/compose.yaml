@@ -9,6 +9,7 @@ services:
       GRAPHDB_URL: ${GRAPHDB_URL:-http://graphdb:7200}
       GRAPHDB_TIMEOUT: ${GRAPHDB_TIMEOUT:-15}
       GRAPHDB_CONNECT_TIMEOUT: ${GRAPHDB_CONNECT_TIMEOUT:-2}
+      ETHICAL_REVIEW_DIR: /workspace/data/ethical-reviews
 
     ports:
       - "127.0.0.1:8080:8080"
@@ -24,6 +25,7 @@ services:
 
     volumes:
       - ./buzzer:/workspace/app/static/audio:ro
+      - ethical-review-files:/workspace/data/ethical-reviews
 
   graphdb:
     image: ontotext/graphdb:10.8.14
@@ -41,3 +43,4 @@ services:
 
 volumes:
   graphdb-home:
+  ethical-review-files:

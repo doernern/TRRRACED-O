@@ -7,7 +7,7 @@ export const PHASE_LABELS = Object.freeze({
   stimulus: 'Stimulus',
   selfReport: 'Self-Report',
   rest: 'Rest',
-  recovery: 'Recovery'
+  recovery: 'Debriefing'
 });
 
 function toIso(value) {

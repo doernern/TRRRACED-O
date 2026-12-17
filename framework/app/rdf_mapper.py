@@ -22,6 +22,8 @@ UNIT = Namespace("http://qudt.org/vocab/unit/")
 DATA = "https://www.w3id.org/TRRRACED-O/data/"
 ACTIVE_GRAPH = URIRef(DATA + "graphs/experiment-annotation")
 CHECKPOINT_GRAPH = URIRef(DATA + "graphs/experiment-annotation-checkpoints")
+ETHICAL_REVIEW_FILES_URL = "/api/ethical-review-files/"
+ETHICAL_REVIEW_FILENAME = re.compile(r"[0-9a-f]{64}\.pdf")
 
 KIND_IRIS = {
     "baseline": STRESS.BaselineKind,
@@ -416,8 +418,27 @@ def graphs_from_state(state):
         graph.add((study, STRESS.hasStudyProtocol, protocol))
         text(graph, study, DCTERMS.identifier, experiment_id)
         text(graph, study, RDFS.label, experiment.get("name"))
+        text(graph, study, DCTERMS.description, experiment.get("description"))
         text(graph, study, DCTERMS.creator, experiment.get("author"))
         text(graph, study, DCTERMS.subject, experiment.get("domain"))
+
+        review = experiment.get("ethicalReview")
+        review_node = None
+        if review is not None:
+            if not isinstance(review, dict):
+                raise ValueError("Ethical review must be an object.")
+            review_node = iri("studies", experiment_id, "ethical-review")
+            graph.add((protocol, DCTERMS.references, review_node))
+            graph.add((review_node, RDF.type, STRESS.EthicalReview))
+            pdf_path = review.get("pdfPath", "")
+            if not isinstance(pdf_path, str) or (pdf_path and (
+                not pdf_path.startswith(ETHICAL_REVIEW_FILES_URL)
+                or not ETHICAL_REVIEW_FILENAME.fullmatch(pdf_path[len(ETHICAL_REVIEW_FILES_URL):])
+            )):
+                raise ValueError("Ethical review PDF must reference an uploaded file.")
+            if pdf_path:
+                typed(graph, review_node, DCTERMS.references, pdf_path, XSD.anyURI)
+
         for stim_id in dict.fromkeys(experiment.get("stimulusIds") or []):
             graph.add((protocol, STRESS.definesStimulus, iri("stimuli", stim_id)))
         for report in experiment.get("selfReports") or []:
@@ -468,11 +489,15 @@ def graphs_from_state(state):
                 add_quantity(graph, participant_node, predicate, URIRef(str(participant_node) + "/" + suffix),
                              participant.get(key), unit)
             _add_session(graph, protocol, participant_node, session_node, participant.get("session") or {})
+            if review_node is not None:
+                graph.add((session_node, STRESS.hasEthicalReview, review_node))
             saved_at = participant.get("savedAt")
             if saved_at:
                 typed(graph, session_node, STRESS.lastSavedAt, saved_at, XSD.dateTimeStamp)
             if participant.get("savedSession") is not None:
                 _add_session(checkpoints, protocol, participant_node, session_node, participant["savedSession"])
+                if review_node is not None:
+                    checkpoints.add((session_node, STRESS.hasEthicalReview, review_node))
                 if saved_at:
                     typed(checkpoints, session_node, STRESS.lastSavedAt, saved_at, XSD.dateTimeStamp)
 
@@ -712,8 +737,17 @@ def state_from_graphs(graph, checkpoints):
             "participants": participants,
         }
 
+        description = value(graph, study, DCTERMS.description)
+        if description:
+            entry["description"] = description
+
         if baseline_report_id is not None:
             entry["baselineReportId"] = baseline_report_id
+
+        for review_node in graph.objects(protocol, DCTERMS.references):
+            if (review_node, RDF.type, STRESS.EthicalReview) in graph:
+                entry["ethicalReview"] = {"pdfPath": value(graph, review_node, DCTERMS.references)}
+                break
 
         experiments.append(entry)
     experiments.sort(key=lambda e: e["id"])

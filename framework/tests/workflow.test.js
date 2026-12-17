@@ -97,7 +97,7 @@ test('baseline can only occur once and phases cannot overlap', () => {
 // TEST 2: Complete experiment workflow
 // ============================================================
 
-test('one full stimulus / self-report / rest cycle permits recovery', () => {
+test('one full stimulus / self-report / rest cycle permits debriefing', () => {
   const session = newParticipantSession();
 
   // Annotations are unavailable before baseline.
@@ -194,12 +194,12 @@ test('one full stimulus / self-report / rest cycle permits recovery', () => {
 
   assert.equal(session.cyclesCompleted, 1);
 
-  // Another introduction or recovery is now possible.
+  // Another introduction or debriefing is now possible.
   assert(canStart(session, 'introduction'));
   assert(!canStart(session, 'stimulus'));
   assert(canStart(session, 'recovery'));
 
-  // Recovery.
+  // Debriefing.
   startPhase(session, 'recovery', {}, time(10));
 
   assert(!canStart(session, 'stimulus'));
@@ -233,7 +233,7 @@ test('one full stimulus / self-report / rest cycle permits recovery', () => {
   );
 
   // Baseline, Introduction, Stimulus, Self-Report,
-  // Rest and Recovery = 6 intervals.
+  // Rest and debriefing = 6 intervals.
   assert.equal(session.intervals.length, 7);
 
   // Two comments were recorded.
@@ -273,7 +273,7 @@ test('one full stimulus / self-report / rest cycle permits recovery', () => {
 // TEST 3: Multiple repeatable cycles
 // ============================================================
 
-test('any number of complete cycles can be repeated before recovery', () => {
+test('any number of complete cycles can be repeated before debriefing', () => {
   const session = newParticipantSession();
 
   // Baseline.
@@ -380,11 +380,11 @@ test('any number of complete cycles can be repeated before recovery', () => {
     [1, 2]
   );
 
-  // Recovery.
+  // Debriefing.
   startPhase(session, 'recovery', {}, time(28));
   stopPhase(session, 'recovery', time(29));
 
-  // Baseline + 2 * 4 phases + Recovery = 10 intervals.
+  // Baseline + 2 * 4 phases + debriefing = 10 intervals.
   assert.equal(session.intervals.length, 11);
 
   assert.equal(session.status, 'complete');

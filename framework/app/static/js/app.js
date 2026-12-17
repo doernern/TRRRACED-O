@@ -1462,6 +1462,10 @@ function setupDeviceRows(draft) {
 function renderSetup() {
   const draft = appState.draft;
   const editing = appState.originalExperimentId != null;
+  const review = draft.ethicalReview;
+  const pendingPdf = draft.ethicalReviewFile;
+  const storedPdf = review?.pdfPath?.split('/').pop();
+  const uploading = draft.uploadingEthicalReview;
   setHeading('SCREEN 03 / EXPERIMENT SETUP', editing ? 'Edit experiment setup' : 'New experiment setup', 'Define metadata, associate stimuli, and prepare the self-report choices used during a session.');
   const selectedStimuli = repository.getStimuli(draft.stimulusIds);
   const nLocations = locationCount(selectedStimuli);
@@ -1474,8 +1478,30 @@ function renderSetup() {
             <div class="row g-3">
               <div class="col-12 col-md-5"><label class="form-label" for="setupId">Experiment ID *</label><input id="setupId" name="id" data-draft-field="id" class="form-control" required maxlength="80" value="${htmlEscape(draft.id)}"></div>
               <div class="col-12 col-md-7"><label class="form-label" for="setupName">Name *</label><input id="setupName" name="name" data-draft-field="name" class="form-control" required maxlength="160" placeholder="e.g. Stress response study" value="${htmlEscape(draft.name)}"></div>
+              <div class="col-12">
+                <label class="form-label" for="setupDescription">Study Description</label>
+                <textarea id="setupDescription" name="description" data-draft-field="description" class="form-control" rows="3">${htmlEscape(draft.description)}</textarea>
+              </div>
               <div class="col-12 col-md-6"><label class="form-label" for="setupAuthor">Author</label><input id="setupAuthor" name="author" data-draft-field="author" class="form-control" maxlength="160" placeholder="Research team" value="${htmlEscape(draft.author)}"></div>
               <div class="col-12 col-md-6"><label class="form-label" for="setupDomain">Domain</label><input id="setupDomain" name="domain" data-draft-field="domain" class="form-control" maxlength="160" placeholder="e.g. Stress" value="${htmlEscape(draft.domain)}"></div>
+              <div class="col-12">
+                <div class="form-check">
+                  <input id="setupEthicalReview" type="checkbox" class="form-check-input" ${review ? 'checked' : ''} ${uploading ? 'disabled' : ''}>
+                  <label for="setupEthicalReview" class="form-check-label">Ethical review available</label>
+                </div>
+                ${review ? `
+                  <div class="mt-3">
+                    <label class="form-label" for="setupEthicalReviewPdf">Ethical review PDF</label>
+                    <input id="setupEthicalReviewPdf" type="file" class="form-control" accept=".pdf,application/pdf" aria-describedby="ethicalReviewPdfHelp" ${storageMode !== 'graphdb' || uploading ? 'disabled' : ''}>
+                    <div class="form-text" id="ethicalReviewPdfHelp">${storageMode === 'graphdb' ? 'Maximum file size: 10 MiB.' : 'PDF uploads are available in GraphDB mode.'}</div>
+                    ${storedPdf || pendingPdf ? `
+                      <div class="d-flex align-items-center flex-wrap gap-2 mt-2">
+                        ${pendingPdf ? `<span class="text-break">${htmlEscape(pendingPdf.name)}</span>` :
+                          `<a href="/api/ethical-review-files/${encodeURIComponent(storedPdf)}">Download attached PDF</a>`}
+                        <button type="button" class="btn btn-outline-secondary btn-sm" data-action="remove-ethical-review-pdf" ${uploading ? 'disabled' : ''}>${pendingPdf ? 'Clear selection' : 'Remove PDF'}</button>
+                      </div>` : ''}
+                  </div>` : ''}
+              </div>
             </div>
           </form>
         </section>
@@ -1613,7 +1639,7 @@ function renderSetup() {
           <p class="small-muted mt-3 mb-0">Locations are counted from unique, non-empty location names in assigned stimuli (comma-separated names are supported).</p>
         </div>
         <div class="info-banner mb-4">Experiments can be created without stimuli or reports, but both are required before a participant session can be started.</div>
-        <button type="submit" form="setupForm" class="btn btn-primary btn-lg w-100">${editing ? 'Save changes' : 'Create experiment'} <span aria-hidden="true">&rarr;</span></button>
+        <button type="submit" form="setupForm" class="btn btn-primary btn-lg w-100" ${uploading ? 'disabled' : ''}>${uploading ? 'Uploading PDF…' : editing ? 'Save changes' : 'Create experiment'} <span aria-hidden="true">&rarr;</span></button>
         <div class="text-center small-muted mt-2">${storageMode === 'graphdb' ? 'GraphDB persistence is active.' : 'DEMO MODE: no RDF is written.'}</div>
       </div>
     </div>
@@ -1832,7 +1858,7 @@ function nextInstruction(session) {
     session.next === 'introduction' &&
     session.cyclesCompleted
   ) {
-    return 'Start another introduction or finish with recovery';
+    return `Start another introduction or finish with ${PHASE_LABELS.recovery}`;
   }
 
   return `Ready for ${
@@ -3152,7 +3178,7 @@ function participantFieldsHtml(participant, experiment) {
           name="skinColor"
           maxlength="160"
           value="${htmlEscape(participant?.skinColor ?? '')}"
-          placeholder="Optional, self-described">
+          placeholder="Self-described">
       </div>
     </div>
   `;
@@ -3394,8 +3420,7 @@ function stopSessionPhase(phase) {
   }
 
   if (phase === 'recovery') {
-    // Recovery-Ende = Experiment abgeschlossen.
-    // Gleichzeitig finalen Checkpoint anlegen.
+    // Save the final checkpoint when debriefing ends.
     repository.saveSession(
       experiment.id,
       participant.id
@@ -3463,6 +3488,12 @@ function handleAction(button) {
       appState.draft = clone(repository.getExperiment(expId));
       appState.originalExperimentId = expId;
       goTo('setup'); break;
+    case 'remove-ethical-review-pdf':
+      if (appState.draft.ethicalReviewFile) delete appState.draft.ethicalReviewFile;
+      else appState.draft.ethicalReview.pdfPath = '';
+      renderSetup();
+      document.getElementById('setupEthicalReviewPdf').focus();
+      break;
     case 'new-participant':
       openParticipantModal(expId);
       break;
@@ -3858,17 +3889,43 @@ function handleAction(button) {
   }
 }
 
+async function saveExperimentSetup(form) {
+  const draft = appState.draft;
+  if (draft.uploadingEthicalReview) return;
+  const originalId = appState.originalExperimentId;
+  const { id, name, description, author, domain } = Object.fromEntries(new FormData(form));
+  Object.assign(draft, { id, name, description, author, domain });
+
+  if (draft.ethicalReviewFile) {
+    const body = new FormData();
+    body.append('pdf', draft.ethicalReviewFile);
+    draft.uploadingEthicalReview = true;
+    renderSetup();
+    try {
+      const response = await fetch('/api/ethical-review-files', { method: 'POST', body });
+      const result = await response.json().catch(() => ({}));
+      if (!response.ok || !result.path) {
+        throw new Error(result.error || 'The ethical review PDF could not be uploaded.');
+      }
+      if (appState.draft !== draft || appState.route.screen !== 'setup') return;
+      draft.ethicalReview.pdfPath = result.path;
+      delete draft.ethicalReviewFile;
+    } finally {
+      delete draft.uploadingEthicalReview;
+      if (appState.draft === draft && appState.route.screen === 'setup') renderSetup();
+    }
+  }
+
+  const previous = JSON.stringify(repository.exportState());
+  repository.saveExperiment(draft, originalId);
+  goToExperimentsAfterSave();
+  queuePersistence(previous);
+  toast(originalId ? 'Experiment updated in the workspace.' : 'Experiment created in the workspace.');
+}
+
 function submitForm(form) {
   const values = Object.fromEntries(new FormData(form).entries());
   switch (form.getAttribute('id')) {
-    case 'setupForm': {
-      Object.assign(appState.draft, { id: values.id, name: values.name, author: values.author, domain: values.domain });
-      const editing = appState.originalExperimentId != null;
-      repository.saveExperiment(appState.draft, appState.originalExperimentId);
-      goToExperimentsAfterSave();
-      toast(editing ? 'Experiment updated in the workspace.' : 'Experiment created in the workspace.');
-      break;
-    }
     case 'stimuliPickerForm': {
       const ids = new FormData(form).getAll('stimulusId');
 
@@ -4238,8 +4295,9 @@ document.addEventListener(
   }
 );
 
-document.addEventListener('submit', event => {
+document.addEventListener('submit', async event => {
   const form = event.target;
+  const formId = form.getAttribute('id');
   if (![
     'setupForm',
     'stimuliPickerForm',
@@ -4251,7 +4309,7 @@ document.addEventListener('submit', event => {
     'deviceForm',
     'participantForm',
     'commentForm'
-  ].includes(form.getAttribute('id'))) {
+  ].includes(formId)) {
     return;
   }
   event.preventDefault();
@@ -4268,12 +4326,14 @@ document.addEventListener('submit', event => {
     return;
   }
 
-  const previous =
-    JSON.stringify(repository.exportState());
-
   try {
-    submitForm(form);
-    queuePersistence(previous);
+    if (formId === 'setupForm') {
+      await saveExperimentSetup(form);
+    } else {
+      const previous = JSON.stringify(repository.exportState());
+      submitForm(form);
+      queuePersistence(previous);
+    }
   } catch (error) {
     toast(
       error.message || 'Please check your input.',
@@ -4287,6 +4347,23 @@ document.addEventListener('input', event => {
 });
 document.addEventListener('change', event => {
   const target = event.target;
+
+  if (target.id === 'setupEthicalReview') {
+    appState.draft.ethicalReview = target.checked ? { pdfPath: '' } : null;
+    delete appState.draft.ethicalReviewFile;
+    renderSetup();
+    document.getElementById('setupEthicalReview').focus();
+    return;
+  }
+
+  if (target.id === 'setupEthicalReviewPdf') {
+    const file = target.files[0];
+    if (!file) return;
+    appState.draft.ethicalReviewFile = file;
+    renderSetup();
+    document.getElementById('setupEthicalReviewPdf').focus();
+    return;
+  }
 
   if (
     target.matches('[data-baseline-report]') &&

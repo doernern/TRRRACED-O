@@ -1415,7 +1415,7 @@
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#Complete</IRI>
-        <Literal xml:lang="en">The final recovery intervention of the session has finished.</Literal>
+        <Literal xml:lang="en">The final debriefing intervention of the session has finished.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -1455,7 +1455,7 @@
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#InProgress</IRI>
-        <Literal xml:lang="en">Session has started and recovery has not yet finished.</Literal>
+        <Literal xml:lang="en">Session has started and debriefing has not yet finished.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -1465,7 +1465,7 @@
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#Intervention</IRI>
-        <Literal xml:lang="en">One temporally delimited intervention in a participant session, covering baseline, introduction, stimulus, self-report, rest or recovery.</Literal>
+        <Literal xml:lang="en">One temporally delimited intervention in a participant session, covering baseline, introduction, stimulus, self-report, rest or debriefing.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -1475,7 +1475,7 @@
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#InterventionKind</IRI>
-        <Literal xml:lang="en">Controlled type of an intervention: baseline, introduction, stimulus, self-report, rest or recovery.</Literal>
+        <Literal xml:lang="en">Controlled type of an intervention: baseline, introduction, stimulus, self-report, rest or debriefing.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -1555,12 +1555,12 @@
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#RecoveryKind</IRI>
-        <Literal xml:lang="en">Final recovery intervention ending a participant session.</Literal>
+        <Literal xml:lang="en">Final debriefing intervention ending a participant session.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#RecoveryKind</IRI>
-        <Literal xml:lang="en">Recovery</Literal>
+        <Literal xml:lang="en">Debriefing</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -1990,7 +1990,7 @@
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#hasInterventionKind</IRI>
-        <Literal xml:lang="en">Indicates the baseline, introduction, stimulus, self-report, rest or recovery kind of an intervention.</Literal>
+        <Literal xml:lang="en">Indicates the baseline, introduction, stimulus, self-report, rest or debriefing kind of an intervention.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>

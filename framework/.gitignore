@@ -6,6 +6,7 @@ node_modules/
 
 # Research data exports must not be committed.
 backups/
+data/ethical-reviews/
 *.trig
 *.nq
 TRRRACED-emergency-*.json

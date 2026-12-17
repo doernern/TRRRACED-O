@@ -13,6 +13,11 @@ See the [framework README](../README.md) for setup, tests, and the timeline back
   platforms, and QUDT values with explicit units.
 - Live state and checkpoint state use separate named graphs. Data in other
   named graphs and the imported ontology remain intact.
+- A configured ethical review is an `EthicalReview` referenced by its study
+  protocol through `dcterms:references`. The protocol's sessions use
+  `hasEthicalReview` to link to the same review. An optional PDF is represented
+  by its application path as an `xsd:anyURI` value of `dcterms:references` on
+  the review. The file lives in the web service's Docker volume.
 - Session status, active intervention and historical intervention order are
   represented explicitly; next phase, elapsed duration and completed-cycle
   count are derived upon load.

@@ -2886,7 +2886,7 @@
       "en" : "Intervention"
     },
     "comment" : {
-      "en" : "One temporally delimited intervention in a participant session, covering baseline, introduction, stimulus, self-report, rest or recovery."
+      "en" : "One temporally delimited intervention in a participant session, covering baseline, introduction, stimulus, self-report, rest or debriefing."
     },
     "id" : "94",
     "superClasses" : [ "50", "37" ]
@@ -4463,11 +4463,11 @@
       "iri" : "https://www.w3id.org/TRRRACED-O#RecoveryKind",
       "baseIri" : "https://www.w3id.org/TRRRACED-O",
       "comment" : {
-        "en" : "Final recovery intervention ending a participant session."
+        "en" : "Final debriefing intervention ending a participant session."
       },
       "labels" : {
         "IRI-based" : "RecoveryKind",
-        "en" : "Recovery"
+        "en" : "Debriefing"
       }
     }, {
       "iri" : "https://www.w3id.org/TRRRACED-O#BaselineKind",
@@ -4501,7 +4501,7 @@
       }
     } ],
     "comment" : {
-      "en" : "Controlled type of an intervention: baseline, introduction, stimulus, self-report, rest or recovery."
+      "en" : "Controlled type of an intervention: baseline, introduction, stimulus, self-report, rest or debriefing."
     },
     "id" : "481"
   }, {
@@ -4737,7 +4737,7 @@
       "iri" : "https://www.w3id.org/TRRRACED-O#Complete",
       "baseIri" : "https://www.w3id.org/TRRRACED-O",
       "comment" : {
-        "en" : "The final recovery intervention of the session has finished."
+        "en" : "The final debriefing intervention of the session has finished."
       },
       "labels" : {
         "IRI-based" : "Complete",
@@ -4757,7 +4757,7 @@
       "iri" : "https://www.w3id.org/TRRRACED-O#InProgress",
       "baseIri" : "https://www.w3id.org/TRRRACED-O",
       "comment" : {
-        "en" : "Session has started and recovery has not yet finished."
+        "en" : "Session has started and debriefing has not yet finished."
       },
       "labels" : {
         "IRI-based" : "InProgress",
@@ -13029,7 +13029,7 @@
     },
     "domain" : "94",
     "comment" : {
-      "en" : "Indicates the baseline, introduction, stimulus, self-report, rest or recovery kind of an intervention."
+      "en" : "Indicates the baseline, introduction, stimulus, self-report, rest or debriefing kind of an intervention."
     },
     "attributes" : [ "object" ],
     "id" : "542"

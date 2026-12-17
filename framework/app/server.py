@@ -1,8 +1,12 @@
 """Flask UI + safe GraphDB RDF API with automatic DEMO MODE fallback."""
+from hashlib import sha256
 import logging
 import os
+from pathlib import Path
+from tempfile import NamedTemporaryFile
 
-from flask import Flask, jsonify, render_template, request
+from flask import Flask, abort, jsonify, render_template, request, send_from_directory
+from werkzeug.exceptions import RequestEntityTooLarge
 
 from graphdb_store import (
     GraphDBConflict,
@@ -10,10 +14,14 @@ from graphdb_store import (
     GraphDBUnavailable,
     GraphDBRejected
 )
-from rdf_mapper import graphs_from_state
+from rdf_mapper import ETHICAL_REVIEW_FILENAME, ETHICAL_REVIEW_FILES_URL, graphs_from_state
 
 app = Flask(__name__)
 app.config["MAX_CONTENT_LENGTH"] = 4 * 1024 * 1024
+app.config["ETHICAL_REVIEW_DIR"] = Path(os.getenv(
+    "ETHICAL_REVIEW_DIR", str(Path(app.root_path).parent / "data" / "ethical-reviews")
+)).resolve()
+MAX_REVIEW_PDF_SIZE = 10 * 1024 * 1024
 LOG = logging.getLogger(__name__)
 store = GraphDBStore()
 
@@ -128,6 +136,58 @@ def save_state():
             "error": "Unexpected GraphDB persistence error. Data was not saved."
         }), 500
     return jsonify({"saved": True, "revision": revision})
+
+
+@app.post(ETHICAL_REVIEW_FILES_URL.rstrip("/"))
+def upload_ethical_review():
+    if requested_mode() == "demo":
+        return jsonify({"error": "PDF uploads require GraphDB mode."}), 503
+    request.max_content_length = MAX_REVIEW_PDF_SIZE + 64 * 1024
+    try:
+        upload = request.files.get("pdf")
+    except RequestEntityTooLarge:
+        return jsonify({"error": "The PDF must be 10 MiB or smaller."}), 413
+    if not upload or not upload.filename.lower().endswith(".pdf"):
+        return jsonify({"error": "Select a PDF file."}), 400
+    pdf = upload.stream.read(MAX_REVIEW_PDF_SIZE + 1)
+    if len(pdf) > MAX_REVIEW_PDF_SIZE:
+        return jsonify({"error": "The PDF must be 10 MiB or smaller."}), 413
+    if not pdf.startswith(b"%PDF-"):
+        return jsonify({"error": "The selected file is not a PDF."}), 400
+
+    directory = app.config["ETHICAL_REVIEW_DIR"]
+    filename = sha256(pdf).hexdigest() + ".pdf"
+    destination = directory / filename
+    temporary_path = None
+    try:
+        directory.mkdir(parents=True, exist_ok=True)
+        if not destination.is_file():
+            try:
+                with NamedTemporaryFile(dir=directory, delete=False) as temporary:
+                    temporary_path = Path(temporary.name)
+                    temporary.write(pdf)
+                temporary_path.replace(destination)
+            finally:
+                if temporary_path is not None:
+                    temporary_path.unlink(missing_ok=True)
+    except OSError:
+        LOG.exception("Unable to store ethical review PDF")
+        return jsonify({"error": "The review PDF could not be stored."}), 500
+
+    return jsonify({"path": ETHICAL_REVIEW_FILES_URL + filename}), 201
+
+
+@app.get(ETHICAL_REVIEW_FILES_URL + "<filename>")
+def download_ethical_review(filename):
+    if not ETHICAL_REVIEW_FILENAME.fullmatch(filename):
+        abort(404)
+    response = send_from_directory(
+        app.config["ETHICAL_REVIEW_DIR"], filename, as_attachment=True,
+        download_name="ethical-review.pdf", mimetype="application/pdf",
+    )
+    response.headers["Cache-Control"] = "no-store"
+    response.headers["X-Content-Type-Options"] = "nosniff"
+    return response
 
 
 if __name__ == "__main__":

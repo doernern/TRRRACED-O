@@ -104,6 +104,21 @@ class RDFMapperTests(unittest.TestCase):
         self.assertEqual(checkpoints.value(iri("studies", "EXP-001", "participants", "P-001", "session"),
                                            STRESS.hasSessionStatus), STRESS.Complete)
 
+    def test_optional_study_description_roundtrips_as_dublin_core(self):
+        state = deepcopy(self.state)
+        experiment = state["experiments"][0]
+        study = iri("studies", experiment["id"])
+        description = "Compare responses to two tasks.\nRecord the sequence and duration."
+        experiment["description"] = description
+        graph, checkpoints = graphs_from_state(state)
+        self.assertEqual(graph.value(study, DCTERMS.description), Literal(description))
+        self.assertEqual(state_from_graphs(graph, checkpoints)["experiments"], state["experiments"])
+
+        experiment["description"] = "  "
+        graph, checkpoints = graphs_from_state(state)
+        self.assertIsNone(graph.value(study, DCTERMS.description))
+        self.assertNotIn("description", state_from_graphs(graph, checkpoints)["experiments"][0])
+
     def test_every_stress_term_is_present_in_uploaded_ontology(self):
         ontology = Graph()
         ontology.parse(str(ROOT.parent / 'TRRRACED-O.ttl'), format='turtle')
@@ -143,19 +158,43 @@ class RDFMapperTests(unittest.TestCase):
         out = state_from_graphs(g, c)
         self.assertEqual(out["experiments"][0]["participants"][1]["session"], participant["session"])
 
+    def test_ethical_review_roundtrips_with_optional_pdf_and_links_sessions(self):
+        state = deepcopy(self.state)
+        experiment = state["experiments"][0]
+        study_id = experiment["id"]
+        protocol = iri("studies", study_id, "protocol")
+        review = iri("studies", study_id, "ethical-review")
+        session = iri("studies", study_id, "participants", "P-001", "session")
+
+        for path in ("", "/api/ethical-review-files/" + "a" * 64 + ".pdf"):
+            with self.subTest(pdf=bool(path)):
+                experiment["ethicalReview"] = {"pdfPath": path}
+                active, checkpoints = graphs_from_state(state)
+                self.assertIn((protocol, DCTERMS.references, review), active)
+                self.assertIn((review, RDF.type, STRESS.EthicalReview), active)
+                self.assertIn((session, STRESS.hasEthicalReview, review), active)
+                self.assertIn((session, STRESS.hasEthicalReview, review), checkpoints)
+                self.assertEqual(active.value(review, DCTERMS.references),
+                                 Literal(path, datatype=XSD.anyURI) if path else None)
+                self.assertEqual(state_from_graphs(active, checkpoints)["experiments"], state["experiments"])
+
+        experiment["participants"] = []
+        active, checkpoints = graphs_from_state(state)
+        self.assertEqual(state_from_graphs(active, checkpoints)["experiments"], state["experiments"])
+
     def test_timeline_relates_annotations_and_interventions_without_claiming_nonoverlap(self):
         active, checkpoints = graphs_from_state(self.state)
         session = iri("studies", "EXP-001", "participants", "P-001", "session")
         baseline = URIRef(str(session) + "/interventions/1")
         posture = URIRef(str(session) + "/annotations/1")
         introduction = URIRef(str(session) + "/interventions/2")
-        recovery = URIRef(str(session) + "/interventions/6")
+        debriefing = URIRef(str(session) + "/interventions/6")
         after_completion = URIRef(str(session) + "/annotations/4")
         for graph in (active, checkpoints):
             self.assertIn((baseline, STRESS.nextInTimeline, posture), graph)
             self.assertIn((posture, STRESS.previousInTimeline, baseline), graph)
             self.assertIn((posture, STRESS.nextInTimeline, introduction), graph)
-            self.assertIn((recovery, STRESS.nextInTimeline, after_completion), graph)
+            self.assertIn((debriefing, STRESS.nextInTimeline, after_completion), graph)
             self.assertIn((baseline, STRESS.precedesInTimeline, posture), graph)
             self.assertNotIn((baseline, TIME.before, posture), graph)
             self.assertEqual(len(list(graph.triples((None, STRESS.nextInTimeline, None)))), 9)

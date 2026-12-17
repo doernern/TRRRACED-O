@@ -373,7 +373,7 @@
     <owl:ObjectProperty rdf:about="https://www.w3id.org/TRRRACED-O#hasInterventionKind">
         <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#Intervention"/>
         <rdfs:range rdf:resource="https://www.w3id.org/TRRRACED-O#InterventionKind"/>
-        <rdfs:comment xml:lang="en">Indicates the baseline, introduction, stimulus, self-report, rest or recovery kind of an intervention.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Indicates the baseline, introduction, stimulus, self-report, rest or debriefing kind of an intervention.</rdfs:comment>
         <rdfs:label xml:lang="en">has intervention kind</rdfs:label>
     </owl:ObjectProperty>
     
@@ -1169,7 +1169,7 @@
                 <owl:onClass rdf:resource="https://www.w3id.org/TRRRACED-O#InterventionKind"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <rdfs:comment xml:lang="en">One temporally delimited intervention in a participant session, covering baseline, introduction, stimulus, self-report, rest or recovery.</rdfs:comment>
+        <rdfs:comment xml:lang="en">One temporally delimited intervention in a participant session, covering baseline, introduction, stimulus, self-report, rest or debriefing.</rdfs:comment>
         <rdfs:label xml:lang="en">Intervention</rdfs:label>
     </owl:Class>
     
@@ -1191,7 +1191,7 @@
                 </owl:oneOf>
             </owl:Class>
         </owl:equivalentClass>
-        <rdfs:comment xml:lang="en">Controlled type of an intervention: baseline, introduction, stimulus, self-report, rest or recovery.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Controlled type of an intervention: baseline, introduction, stimulus, self-report, rest or debriefing.</rdfs:comment>
         <rdfs:label xml:lang="en">Intervention kind</rdfs:label>
     </owl:Class>
     
@@ -1500,7 +1500,7 @@
 
     <owl:NamedIndividual rdf:about="https://www.w3id.org/TRRRACED-O#Complete">
         <rdf:type rdf:resource="https://www.w3id.org/TRRRACED-O#SessionStatus"/>
-        <rdfs:comment xml:lang="en">The final recovery intervention of the session has finished.</rdfs:comment>
+        <rdfs:comment xml:lang="en">The final debriefing intervention of the session has finished.</rdfs:comment>
         <rdfs:label xml:lang="en">Complete</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1511,7 +1511,7 @@
 
     <owl:NamedIndividual rdf:about="https://www.w3id.org/TRRRACED-O#InProgress">
         <rdf:type rdf:resource="https://www.w3id.org/TRRRACED-O#SessionStatus"/>
-        <rdfs:comment xml:lang="en">Session has started and recovery has not yet finished.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Session has started and debriefing has not yet finished.</rdfs:comment>
         <rdfs:label xml:lang="en">In progress</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1555,8 +1555,8 @@
 
     <owl:NamedIndividual rdf:about="https://www.w3id.org/TRRRACED-O#RecoveryKind">
         <rdf:type rdf:resource="https://www.w3id.org/TRRRACED-O#InterventionKind"/>
-        <rdfs:comment xml:lang="en">Final recovery intervention ending a participant session.</rdfs:comment>
-        <rdfs:label xml:lang="en">Recovery</rdfs:label>
+        <rdfs:comment xml:lang="en">Final debriefing intervention ending a participant session.</rdfs:comment>
+        <rdfs:label xml:lang="en">Debriefing</rdfs:label>
     </owl:NamedIndividual>
     
 

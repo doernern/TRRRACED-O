@@ -205,7 +205,7 @@
 <https://www.w3id.org/TRRRACED-O#hasInterventionKind> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <https://www.w3id.org/TRRRACED-O#hasInterventionKind> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/TRRRACED-O#Intervention> .
 <https://www.w3id.org/TRRRACED-O#hasInterventionKind> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/TRRRACED-O#InterventionKind> .
-<https://www.w3id.org/TRRRACED-O#hasInterventionKind> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates the baseline, introduction, stimulus, self-report, rest or recovery kind of an intervention."@en .
+<https://www.w3id.org/TRRRACED-O#hasInterventionKind> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates the baseline, introduction, stimulus, self-report, rest or debriefing kind of an intervention."@en .
 <https://www.w3id.org/TRRRACED-O#hasInterventionKind> <http://www.w3.org/2000/01/rdf-schema#label> "has intervention kind"@en .
 # 
 # https://www.w3id.org/TRRRACED-O#hasParticipant
@@ -672,7 +672,7 @@ _:genid8 <http://www.w3.org/2002/07/owl#onClass> <https://www.w3id.org/TRRRACED-
 _:genid8 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
 _:genid8 <http://www.w3.org/2002/07/owl#onProperty> <https://www.w3id.org/TRRRACED-O#hasInterventionKind> .
 _:genid8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://www.w3id.org/TRRRACED-O#Intervention> <http://www.w3.org/2000/01/rdf-schema#comment> "One temporally delimited intervention in a participant session, covering baseline, introduction, stimulus, self-report, rest or recovery."@en .
+<https://www.w3id.org/TRRRACED-O#Intervention> <http://www.w3.org/2000/01/rdf-schema#comment> "One temporally delimited intervention in a participant session, covering baseline, introduction, stimulus, self-report, rest or debriefing."@en .
 <https://www.w3id.org/TRRRACED-O#Intervention> <http://www.w3.org/2000/01/rdf-schema#label> "Intervention"@en .
 # 
 # https://www.w3id.org/TRRRACED-O#InterventionKind
@@ -698,7 +698,7 @@ _:genid14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1
 _:genid15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://www.w3id.org/TRRRACED-O#BaselineKind> .
 _:genid15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
 _:genid9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://www.w3id.org/TRRRACED-O#InterventionKind> <http://www.w3.org/2000/01/rdf-schema#comment> "Controlled type of an intervention: baseline, introduction, stimulus, self-report, rest or recovery."@en .
+<https://www.w3id.org/TRRRACED-O#InterventionKind> <http://www.w3.org/2000/01/rdf-schema#comment> "Controlled type of an intervention: baseline, introduction, stimulus, self-report, rest or debriefing."@en .
 <https://www.w3id.org/TRRRACED-O#InterventionKind> <http://www.w3.org/2000/01/rdf-schema#label> "Intervention kind"@en .
 # 
 # https://www.w3id.org/TRRRACED-O#Participant
@@ -884,13 +884,13 @@ _:genid26 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # https://www.w3id.org/TRRRACED-O#Complete
 <https://www.w3id.org/TRRRACED-O#Complete> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
 <https://www.w3id.org/TRRRACED-O#Complete> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3id.org/TRRRACED-O#SessionStatus> .
-<https://www.w3id.org/TRRRACED-O#Complete> <http://www.w3.org/2000/01/rdf-schema#comment> "The final recovery intervention of the session has finished."@en .
+<https://www.w3id.org/TRRRACED-O#Complete> <http://www.w3.org/2000/01/rdf-schema#comment> "The final debriefing intervention of the session has finished."@en .
 <https://www.w3id.org/TRRRACED-O#Complete> <http://www.w3.org/2000/01/rdf-schema#label> "Complete"@en .
 # 
 # https://www.w3id.org/TRRRACED-O#InProgress
 <https://www.w3id.org/TRRRACED-O#InProgress> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
 <https://www.w3id.org/TRRRACED-O#InProgress> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3id.org/TRRRACED-O#SessionStatus> .
-<https://www.w3id.org/TRRRACED-O#InProgress> <http://www.w3.org/2000/01/rdf-schema#comment> "Session has started and recovery has not yet finished."@en .
+<https://www.w3id.org/TRRRACED-O#InProgress> <http://www.w3.org/2000/01/rdf-schema#comment> "Session has started and debriefing has not yet finished."@en .
 <https://www.w3id.org/TRRRACED-O#InProgress> <http://www.w3.org/2000/01/rdf-schema#label> "In progress"@en .
 # 
 # https://www.w3id.org/TRRRACED-O#IntroductionKind
@@ -914,8 +914,8 @@ _:genid26 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # https://www.w3id.org/TRRRACED-O#RecoveryKind
 <https://www.w3id.org/TRRRACED-O#RecoveryKind> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
 <https://www.w3id.org/TRRRACED-O#RecoveryKind> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3id.org/TRRRACED-O#InterventionKind> .
-<https://www.w3id.org/TRRRACED-O#RecoveryKind> <http://www.w3.org/2000/01/rdf-schema#comment> "Final recovery intervention ending a participant session."@en .
-<https://www.w3id.org/TRRRACED-O#RecoveryKind> <http://www.w3.org/2000/01/rdf-schema#label> "Recovery"@en .
+<https://www.w3id.org/TRRRACED-O#RecoveryKind> <http://www.w3.org/2000/01/rdf-schema#comment> "Final debriefing intervention ending a participant session."@en .
+<https://www.w3id.org/TRRRACED-O#RecoveryKind> <http://www.w3.org/2000/01/rdf-schema#label> "Debriefing"@en .
 # 
 # https://www.w3id.org/TRRRACED-O#RestKind
 <https://www.w3id.org/TRRRACED-O#RestKind> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .

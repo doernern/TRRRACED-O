@@ -235,7 +235,7 @@
 :hasInterventionKind rdf:type owl:ObjectProperty ;
                      rdfs:domain :Intervention ;
                      rdfs:range :InterventionKind ;
-                     rdfs:comment "Indicates the baseline, introduction, stimulus, self-report, rest or recovery kind of an intervention."@en ;
+                     rdfs:comment "Indicates the baseline, introduction, stimulus, self-report, rest or debriefing kind of an intervention."@en ;
                      rdfs:label "has intervention kind"@en .
 
 
@@ -753,7 +753,7 @@
                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
                                 owl:onClass :InterventionKind
                               ] ;
-              rdfs:comment "One temporally delimited intervention in a participant session, covering baseline, introduction, stimulus, self-report, rest or recovery."@en ;
+              rdfs:comment "One temporally delimited intervention in a participant session, covering baseline, introduction, stimulus, self-report, rest or debriefing."@en ;
               rdfs:label "Intervention"@en .
 
 
@@ -768,7 +768,7 @@
                                                     :StimulusKind
                                                   )
                                       ] ;
-                  rdfs:comment "Controlled type of an intervention: baseline, introduction, stimulus, self-report, rest or recovery."@en ;
+                  rdfs:comment "Controlled type of an intervention: baseline, introduction, stimulus, self-report, rest or debriefing."@en ;
                   rdfs:label "Intervention kind"@en .
 
 
@@ -961,14 +961,14 @@
 ###  https://www.w3id.org/TRRRACED-O#Complete
 :Complete rdf:type owl:NamedIndividual ,
                    :SessionStatus ;
-          rdfs:comment "The final recovery intervention of the session has finished."@en ;
+          rdfs:comment "The final debriefing intervention of the session has finished."@en ;
           rdfs:label "Complete"@en .
 
 
 ###  https://www.w3id.org/TRRRACED-O#InProgress
 :InProgress rdf:type owl:NamedIndividual ,
                      :SessionStatus ;
-            rdfs:comment "Session has started and recovery has not yet finished."@en ;
+            rdfs:comment "Session has started and debriefing has not yet finished."@en ;
             rdfs:label "In progress"@en .
 
 
@@ -996,8 +996,8 @@
 ###  https://www.w3id.org/TRRRACED-O#RecoveryKind
 :RecoveryKind rdf:type owl:NamedIndividual ,
                        :InterventionKind ;
-              rdfs:comment "Final recovery intervention ending a participant session."@en ;
-              rdfs:label "Recovery"@en .
+              rdfs:comment "Final debriefing intervention ending a participant session."@en ;
+              rdfs:label "Debriefing"@en .
 
 
 ###  https://www.w3id.org/TRRRACED-O#RestKind

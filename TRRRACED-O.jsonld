@@ -457,7 +457,7 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
-    "@value" : "The final recovery intervention of the session has finished."
+    "@value" : "The final debriefing intervention of the session has finished."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -507,7 +507,7 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
-    "@value" : "Session has started and recovery has not yet finished."
+    "@value" : "Session has started and debriefing has not yet finished."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -518,7 +518,7 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
-    "@value" : "One temporally delimited intervention in a participant session, covering baseline, introduction, stimulus, self-report, rest or recovery."
+    "@value" : "One temporally delimited intervention in a participant session, covering baseline, introduction, stimulus, self-report, rest or debriefing."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -538,7 +538,7 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
-    "@value" : "Controlled type of an intervention: baseline, introduction, stimulus, self-report, rest or recovery."
+    "@value" : "Controlled type of an intervention: baseline, introduction, stimulus, self-report, rest or debriefing."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -658,11 +658,11 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
-    "@value" : "Final recovery intervention ending a participant session."
+    "@value" : "Final debriefing intervention ending a participant session."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
-    "@value" : "Recovery"
+    "@value" : "Debriefing"
   } ]
 }, {
   "@id" : "https://www.w3id.org/TRRRACED-O#RestKind",
@@ -1313,7 +1313,7 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
-    "@value" : "Indicates the baseline, introduction, stimulus, self-report, rest or recovery kind of an intervention."
+    "@value" : "Indicates the baseline, introduction, stimulus, self-report, rest or debriefing kind of an intervention."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
     "@id" : "https://www.w3id.org/TRRRACED-O#Intervention"

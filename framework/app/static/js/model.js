@@ -330,6 +330,7 @@ export class DemoRepository {
     return {
       id: makeId('EXP', this.experiments),
       name: '',
+      description: '',
       author: '',
       domain: '',
       stimulusIds: [],
@@ -423,13 +424,21 @@ export class DemoRepository {
       participants: previous ? previous.participants : []
     };
 
-    if (previous) {
-      Object.assign(previous, cleaned);
+    const experiment = previous ?? cleaned;
+    const description = String(draft.description ?? previous?.description ?? '').trim();
+    if (description) experiment.description = description;
+    else delete experiment.description;
+
+    if (draft.ethicalReview) {
+      experiment.ethicalReview = { pdfPath: draft.ethicalReview.pdfPath || '' };
     } else {
-      this.experiments.push(cleaned);
+      delete experiment.ethicalReview;
     }
 
-    return previous ?? cleaned;
+    if (previous) Object.assign(previous, cleaned);
+    else this.experiments.push(experiment);
+
+    return experiment;
   }
 
   updateExperimentField(experimentId, field, value) {

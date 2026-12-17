@@ -40,6 +40,17 @@ A new GraphDB repository starts with empty catalogs. Set `APP_MODE=demo` to
 run with in-memory example data. Use `docker compose down` to stop the services
 and retain the GraphDB volume.
 
+## Ethical review PDFs
+
+In **Experiment Setup**, select **Ethical review available** to record a review.
+In GraphDB mode, you can optionally attach a PDF of up to 10 MiB. Open the
+experiment setup again to download, replace, or detach the PDF.
+
+PDF files are stored under `/workspace/data/ethical-reviews` in the Compose
+volume `ethical-review-files`. Back up this volume alongside GraphDB. An RDF
+export contains the file reference. Detaching a PDF removes the reference
+from the experiment and leaves the file in the volume.
+
 ## Architecture
 
 - Flask `app/server.py`: `GET /api/health`, `GET /api/state`, `PUT /api/state`

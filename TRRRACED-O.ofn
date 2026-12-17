@@ -281,7 +281,7 @@ ObjectPropertyRange(:hasIntervention :Intervention)
 
 # Object Property: :hasInterventionKind (has intervention kind)
 
-AnnotationAssertion(rdfs:comment :hasInterventionKind "Indicates the baseline, introduction, stimulus, self-report, rest or recovery kind of an intervention."@en)
+AnnotationAssertion(rdfs:comment :hasInterventionKind "Indicates the baseline, introduction, stimulus, self-report, rest or debriefing kind of an intervention."@en)
 AnnotationAssertion(rdfs:label :hasInterventionKind "has intervention kind"@en)
 ObjectPropertyDomain(:hasInterventionKind :Intervention)
 ObjectPropertyRange(:hasInterventionKind :InterventionKind)
@@ -694,7 +694,7 @@ AnnotationAssertion(rdfs:label :ExperimentalSession "Experimental session"@en)
 
 # Class: :Intervention (Intervention)
 
-AnnotationAssertion(rdfs:comment :Intervention "One temporally delimited intervention in a participant session, covering baseline, introduction, stimulus, self-report, rest or recovery."@en)
+AnnotationAssertion(rdfs:comment :Intervention "One temporally delimited intervention in a participant session, covering baseline, introduction, stimulus, self-report, rest or debriefing."@en)
 AnnotationAssertion(rdfs:label :Intervention "Intervention"@en)
 SubClassOf(:Intervention <https://burbachs.github.io/WISDOM/wisdom.owl#Activity>)
 SubClassOf(:Intervention :TimelineEvent)
@@ -703,7 +703,7 @@ SubClassOf(:Intervention ObjectExactCardinality(1 :hasInterventionKind :Interven
 
 # Class: :InterventionKind (Intervention kind)
 
-AnnotationAssertion(rdfs:comment :InterventionKind "Controlled type of an intervention: baseline, introduction, stimulus, self-report, rest or recovery."@en)
+AnnotationAssertion(rdfs:comment :InterventionKind "Controlled type of an intervention: baseline, introduction, stimulus, self-report, rest or debriefing."@en)
 AnnotationAssertion(rdfs:label :InterventionKind "Intervention kind"@en)
 EquivalentClasses(:InterventionKind ObjectOneOf(:BaselineKind :IntroductionKind :RecoveryKind :RestKind :SelfReportKind :StimulusKind))
 
@@ -854,13 +854,13 @@ ClassAssertion(:AnnotationType :Comment)
 
 # Individual: :Complete (Complete)
 
-AnnotationAssertion(rdfs:comment :Complete "The final recovery intervention of the session has finished."@en)
+AnnotationAssertion(rdfs:comment :Complete "The final debriefing intervention of the session has finished."@en)
 AnnotationAssertion(rdfs:label :Complete "Complete"@en)
 ClassAssertion(:SessionStatus :Complete)
 
 # Individual: :InProgress (In progress)
 
-AnnotationAssertion(rdfs:comment :InProgress "Session has started and recovery has not yet finished."@en)
+AnnotationAssertion(rdfs:comment :InProgress "Session has started and debriefing has not yet finished."@en)
 AnnotationAssertion(rdfs:label :InProgress "In progress"@en)
 ClassAssertion(:SessionStatus :InProgress)
 
@@ -882,10 +882,10 @@ AnnotationAssertion(rdfs:comment :Ready "Session is configured but has not start
 AnnotationAssertion(rdfs:label :Ready "Ready"@en)
 ClassAssertion(:SessionStatus :Ready)
 
-# Individual: :RecoveryKind (Recovery)
+# Individual: :RecoveryKind (Debriefing)
 
-AnnotationAssertion(rdfs:comment :RecoveryKind "Final recovery intervention ending a participant session."@en)
-AnnotationAssertion(rdfs:label :RecoveryKind "Recovery"@en)
+AnnotationAssertion(rdfs:comment :RecoveryKind "Final debriefing intervention ending a participant session."@en)
+AnnotationAssertion(rdfs:label :RecoveryKind "Debriefing"@en)
 ClassAssertion(:InterventionKind :RecoveryKind)
 
 # Individual: :RestKind (Rest)
