@@ -7,7 +7,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 from rdflib import Dataset, Graph, Literal, URIRef
-from rdflib.namespace import RDF, XSD
+from rdflib.namespace import RDF, RDFS, XSD
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "app"))
@@ -181,6 +181,38 @@ class RDFMapperTests(unittest.TestCase):
         experiment["participants"] = []
         active, checkpoints = graphs_from_state(state)
         self.assertEqual(state_from_graphs(active, checkpoints)["experiments"], state["experiments"])
+
+    def test_participant_information_and_session_confirmations_roundtrip(self):
+        state = deepcopy(self.state)
+        experiment = state["experiments"][0]
+        study = iri("studies", experiment["id"])
+        pdf_prefix = "/api/participant-information-files/"
+        documents = {"briefing": pdf_prefix + "a" * 64 + ".pdf",
+                     "debriefing": pdf_prefix + "b" * 64 + ".pdf"}
+        participant = experiment["participants"][0]
+        participant["session"].update(briefingCompleted=True, debriefingCompleted=True)
+        participant["savedSession"].update(briefingCompleted=True, debriefingCompleted=False)
+        session = iri("studies", experiment["id"], "participants", participant["id"], "session")
+        ontology = Graph().parse(ROOT.parent / "TRRRACED-O.ttl", format="turtle")
+
+        for selected in (documents, {"debriefing": documents["debriefing"]}, {}):
+            with self.subTest(documents=tuple(selected)):
+                experiment["participantInformation"] = selected
+                active, checkpoints = graphs_from_state(state)
+                self.assertEqual(len(set(active.objects(study, STRESS.hasParticipantInformation))), len(selected))
+                for kind, pdf_path in selected.items():
+                    resource = iri("studies", experiment["id"], "participant-information", kind)
+                    class_iri = STRESS[kind.capitalize()]
+                    self.assertIn((class_iri, RDFS.subClassOf, STRESS.ParticipantInformation), ontology)
+                    self.assertIn((study, STRESS.hasParticipantInformation, resource), active)
+                    self.assertIn((resource, RDF.type, class_iri), active)
+                    self.assertEqual(active.value(resource, DCTERMS.references), Literal(pdf_path, datatype=XSD.anyURI))
+                self.assertEqual(active.value(session, STRESS.briefingCompleted), Literal(True))
+                self.assertEqual(active.value(session, STRESS.debriefingCompleted), Literal(True))
+                self.assertEqual(checkpoints.value(session, STRESS.debriefingCompleted), Literal(False))
+                restored = state_from_graphs(active, checkpoints)["experiments"][0]
+                self.assertEqual(restored.get("participantInformation", {}), selected)
+                self.assertEqual(restored["participants"], experiment["participants"])
 
     def test_timeline_relates_annotations_and_interventions_without_claiming_nonoverlap(self):
         active, checkpoints = graphs_from_state(self.state)

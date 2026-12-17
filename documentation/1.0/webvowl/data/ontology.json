@@ -742,6 +742,21 @@
   }, {
     "id" : "219",
     "type" : "owl:Class"
+  }, {
+    "id" : "549",
+    "type" : "owl:Class"
+  }, {
+    "id" : "550",
+    "type" : "owl:Class"
+  }, {
+    "id" : "552",
+    "type" : "owl:Class"
+  }, {
+    "id" : "555",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "557",
+    "type" : "rdfs:Datatype"
   } ],
   "classAttribute" : [ {
     "iri" : "http://www.w3.org/2001/XMLSchema#decimal",
@@ -5212,6 +5227,66 @@
     "attributes" : [ "external" ],
     "id" : "219",
     "superClasses" : [ "159" ]
+  }, {
+    "instances" : 0,
+    "iri" : "https://www.w3id.org/TRRRACED-O#ParticipantInformation",
+    "baseIri" : "https://www.w3id.org/TRRRACED-O",
+    "label" : {
+      "IRI-based" : "ParticipantInformation",
+      "en" : "Participant information"
+    },
+    "comment" : {
+      "en" : "Study material to be read to, provided to, or signed by a participant. Its document may be linked using dcterms:references."
+    },
+    "id" : "549",
+    "subClasses" : [
+      "550",
+      "552"
+    ]
+  }, {
+    "instances" : 0,
+    "superClasses" : [
+      "549"
+    ],
+    "iri" : "https://www.w3id.org/TRRRACED-O#Briefing",
+    "baseIri" : "https://www.w3id.org/TRRRACED-O",
+    "label" : {
+      "IRI-based" : "Briefing",
+      "en" : "Briefing"
+    },
+    "comment" : {
+      "en" : "Material presented to a participant before the experimental procedure."
+    },
+    "id" : "550"
+  }, {
+    "instances" : 0,
+    "superClasses" : [
+      "549"
+    ],
+    "iri" : "https://www.w3id.org/TRRRACED-O#Debriefing",
+    "baseIri" : "https://www.w3id.org/TRRRACED-O",
+    "label" : {
+      "IRI-based" : "Debriefing",
+      "en" : "Debriefing"
+    },
+    "comment" : {
+      "en" : "Material presented to a participant after the experimental procedure."
+    },
+    "id" : "552"
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "label" : {
+      "IRI-based" : "boolean"
+    },
+    "id" : "555"
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "label" : {
+      "IRI-based" : "boolean"
+    },
+    "id" : "557"
   } ],
   "property" : [ {
     "id" : "1",
@@ -6224,6 +6299,21 @@
   }, {
     "id" : "431",
     "type" : "owl:objectProperty"
+  }, {
+    "id" : "551",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "553",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "554",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "556",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "558",
+    "type" : "owl:datatypeProperty"
   } ],
   "propertyAttribute" : [ {
     "range" : "3",
@@ -13323,5 +13413,66 @@
     },
     "attributes" : [ "object", "external" ],
     "id" : "431"
+  }, {
+    "domain" : "550",
+    "range" : "549",
+    "attributes" : [
+      "object",
+      "anonymous"
+    ],
+    "id" : "551"
+  }, {
+    "domain" : "552",
+    "range" : "549",
+    "attributes" : [
+      "object",
+      "anonymous"
+    ],
+    "id" : "553"
+  }, {
+    "domain" : "409",
+    "range" : "549",
+    "attributes" : [
+      "object"
+    ],
+    "iri" : "https://www.w3id.org/TRRRACED-O#hasParticipantInformation",
+    "baseIri" : "https://www.w3id.org/TRRRACED-O",
+    "label" : {
+      "IRI-based" : "hasParticipantInformation",
+      "en" : "has participant information"
+    },
+    "id" : "554"
+  }, {
+    "domain" : "93",
+    "range" : "555",
+    "attributes" : [
+      "datatype"
+    ],
+    "iri" : "https://www.w3id.org/TRRRACED-O#briefingCompleted",
+    "baseIri" : "https://www.w3id.org/TRRRACED-O",
+    "label" : {
+      "IRI-based" : "briefingCompleted",
+      "en" : "briefing completed"
+    },
+    "comment" : {
+      "en" : "Records whether the participant was briefed for this session."
+    },
+    "id" : "556"
+  }, {
+    "domain" : "93",
+    "range" : "557",
+    "attributes" : [
+      "datatype"
+    ],
+    "iri" : "https://www.w3id.org/TRRRACED-O#debriefingCompleted",
+    "baseIri" : "https://www.w3id.org/TRRRACED-O",
+    "label" : {
+      "IRI-based" : "debriefingCompleted",
+      "en" : "debriefing completed"
+    },
+    "comment" : {
+      "en" : "Records whether the participant was debriefed for this session."
+    },
+    "id" : "558"
   } ]
 }

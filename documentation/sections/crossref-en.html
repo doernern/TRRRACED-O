@@ -5,13 +5,16 @@ This section provides details for each class and property defined by TRRRACED-O.
  <ul class="hlist">
   <li><a href="#AnnotationRecording" title="https://www.w3id.org/TRRRACED-O#AnnotationRecording">Annotation recording</a></li>
   <li><a href="#AnnotationType" title="https://www.w3id.org/TRRRACED-O#AnnotationType">Annotation type</a></li>
+  <li><a href="#Briefing" title="https://www.w3id.org/TRRRACED-O#Briefing">Briefing</a></li>
   <li><a href="#CommentAnnotation" title="https://www.w3id.org/TRRRACED-O#CommentAnnotation">Comment annotation</a></li>
+  <li><a href="#Debriefing" title="https://www.w3id.org/TRRRACED-O#Debriefing">Debriefing</a></li>
   <li><a href="#Device" title="https://www.w3id.org/TRRRACED-O#Device">Device</a></li>
   <li><a href="#EthicalReview" title="https://www.w3id.org/TRRRACED-O#EthicalReview">Ethical review</a></li>
   <li><a href="#ExperimentalSession" title="https://www.w3id.org/TRRRACED-O#ExperimentalSession">Experimental session</a></li>
   <li><a href="#Intervention" title="https://www.w3id.org/TRRRACED-O#Intervention">Intervention</a></li>
   <li><a href="#InterventionKind" title="https://www.w3id.org/TRRRACED-O#InterventionKind">Intervention kind</a></li>
   <li><a href="#Participant" title="https://www.w3id.org/TRRRACED-O#Participant">Participant</a></li>
+  <li><a href="#ParticipantInformation" title="https://www.w3id.org/TRRRACED-O#ParticipantInformation">Participant information</a></li>
   <li><a href="#PostureAnnotation" title="https://www.w3id.org/TRRRACED-O#PostureAnnotation">Posture annotation</a></li>
   <li><a href="#PostureValue" title="https://www.w3id.org/TRRRACED-O#PostureValue">Posture value</a></li>
   <li><a href="#QuestionnaireItem" title="https://www.w3id.org/TRRRACED-O#QuestionnaireItem">Questionnaire item</a></li>
@@ -90,6 +93,21 @@ This section provides details for each class and property defined by TRRRACED-O.
    </dd>
   </dl>
  </div>
+ <div class="entity" id="Briefing">
+  <h3>Briefing<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://www.w3id.org/TRRRACED-O#Briefing</p>
+  <div class="comment">
+   <span class="markdown">Material presented to a participant before the experimental procedure.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#ParticipantInformation" title="https://www.w3id.org/TRRRACED-O#ParticipantInformation">Participant information</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
  <div class="entity" id="CommentAnnotation">
   <h3>Comment annotation<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://www.w3id.org/TRRRACED-O#CommentAnnotation</p>
@@ -114,6 +132,21 @@ This section provides details for each class and property defined by TRRRACED-O.
    </dt>
    <dd>
     <a href="#PostureAnnotation" title="https://www.w3id.org/TRRRACED-O#PostureAnnotation">Posture annotation</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="Debriefing">
+  <h3>Debriefing<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://www.w3id.org/TRRRACED-O#Debriefing</p>
+  <div class="comment">
+   <span class="markdown">Material presented to a participant after the experimental procedure.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#ParticipantInformation" title="https://www.w3id.org/TRRRACED-O#ParticipantInformation">Participant information</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
@@ -164,7 +197,7 @@ This section provides details for each class and property defined by TRRRACED-O.
     is in domain of
    </dt>
    <dd>
-    <a href="#activeIntervention" title="https://www.w3id.org/TRRRACED-O#activeIntervention">active intervention</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasAnnotationRecording" title="https://www.w3id.org/TRRRACED-O#hasAnnotationRecording">has annotation recording</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasEthicalReview" title="https://www.w3id.org/TRRRACED-O#hasEthicalReview">has ethical review</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasIntervention" title="https://www.w3id.org/TRRRACED-O#hasIntervention">has intervention</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasParticipant" title="https://www.w3id.org/TRRRACED-O#hasParticipant">has participant</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasSelfReport" title="https://www.w3id.org/TRRRACED-O#hasSelfReport">has self-report</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasSessionDeployment" title="https://www.w3id.org/TRRRACED-O#hasSessionDeployment">has session deployment</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasSessionStatus" title="https://www.w3id.org/TRRRACED-O#hasSessionStatus">has session status</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasSignalRecording" title="https://www.w3id.org/TRRRACED-O#hasSignalRecording">has signal recording</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasStimulusCycle" title="https://www.w3id.org/TRRRACED-O#hasStimulusCycle">has stimulus cycle</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasSupervisor" title="https://www.w3id.org/TRRRACED-O#hasSupervisor">has supervisor</a> <sup class="type-op" title="object property">op</sup>, <a href="#lastSavedAt" title="https://www.w3id.org/TRRRACED-O#lastSavedAt">last saved at</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#separateBaselineReport" title="https://www.w3id.org/TRRRACED-O#separateBaselineReport">separate baseline self-report step</a> <sup class="type-dp" title="data property">dp</sup>
+    <a href="#activeIntervention" title="https://www.w3id.org/TRRRACED-O#activeIntervention">active intervention</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasAnnotationRecording" title="https://www.w3id.org/TRRRACED-O#hasAnnotationRecording">has annotation recording</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasEthicalReview" title="https://www.w3id.org/TRRRACED-O#hasEthicalReview">has ethical review</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasIntervention" title="https://www.w3id.org/TRRRACED-O#hasIntervention">has intervention</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasParticipant" title="https://www.w3id.org/TRRRACED-O#hasParticipant">has participant</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasSelfReport" title="https://www.w3id.org/TRRRACED-O#hasSelfReport">has self-report</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasSessionDeployment" title="https://www.w3id.org/TRRRACED-O#hasSessionDeployment">has session deployment</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasSessionStatus" title="https://www.w3id.org/TRRRACED-O#hasSessionStatus">has session status</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasSignalRecording" title="https://www.w3id.org/TRRRACED-O#hasSignalRecording">has signal recording</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasStimulusCycle" title="https://www.w3id.org/TRRRACED-O#hasStimulusCycle">has stimulus cycle</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasSupervisor" title="https://www.w3id.org/TRRRACED-O#hasSupervisor">has supervisor</a> <sup class="type-op" title="object property">op</sup>, <a href="#lastSavedAt" title="https://www.w3id.org/TRRRACED-O#lastSavedAt">last saved at</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#separateBaselineReport" title="https://www.w3id.org/TRRRACED-O#separateBaselineReport">separate baseline self-report step</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#briefingCompleted" title="https://www.w3id.org/TRRRACED-O#briefingCompleted">briefing completed</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#debriefingCompleted" title="https://www.w3id.org/TRRRACED-O#debriefingCompleted">debriefing completed</a> <sup class="type-dp" title="data property">dp</sup>
    </dd>
    <dt>
     is in range of
@@ -252,6 +285,27 @@ This section provides details for each class and property defined by TRRRACED-O.
    </dt>
    <dd>
     <a href="#hasParticipant" title="https://www.w3id.org/TRRRACED-O#hasParticipant">has participant</a> <sup class="type-op" title="object property">op</sup>, <a href="#isAppliedTo" title="https://www.w3id.org/TRRRACED-O#isAppliedTo">is applied to</a> <sup class="type-op" title="object property">op</sup>, <a href="#reportedBy" title="https://www.w3id.org/TRRRACED-O#reportedBy">reported by</a> <sup class="type-op" title="object property">op</sup>, <a href="#supervises" title="https://www.w3id.org/TRRRACED-O#supervises">supervises</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="ParticipantInformation">
+  <h3>Participant information<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://www.w3id.org/TRRRACED-O#ParticipantInformation</p>
+  <div class="comment">
+   <span class="markdown">Study material to be read to, provided to, or signed by a participant. Its document may be linked using dcterms:references.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#Briefing" title="https://www.w3id.org/TRRRACED-O#Briefing">Briefing</a> <sup class="type-c" title="class">c</sup>, <a href="#Debriefing" title="https://www.w3id.org/TRRRACED-O#Debriefing">Debriefing</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    is in range of
+   </dt>
+   <dd>
+    <a href="#hasParticipantInformation" title="https://www.w3id.org/TRRRACED-O#hasParticipantInformation">has participant information</a> <sup class="type-op" title="object property">op</sup>
    </dd>
   </dl>
  </div>
@@ -564,7 +618,7 @@ This section provides details for each class and property defined by TRRRACED-O.
     is in domain of
    </dt>
    <dd>
-    <a href="#hasStudyProtocol" title="https://www.w3id.org/TRRRACED-O#hasStudyProtocol">has study protocol</a> <sup class="type-op" title="object property">op</sup>
+    <a href="#hasStudyProtocol" title="https://www.w3id.org/TRRRACED-O#hasStudyProtocol">has study protocol</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasParticipantInformation" title="https://www.w3id.org/TRRRACED-O#hasParticipantInformation">has participant information</a> <sup class="type-op" title="object property">op</sup>
    </dd>
   </dl>
  </div>
@@ -680,6 +734,7 @@ This section provides details for each class and property defined by TRRRACED-O.
   <li><a href="#hasParticipant" title="https://www.w3id.org/TRRRACED-O#hasParticipant">has participant</a></li>
   <li><a href="#hasQuestionnaireItem" title="https://www.w3id.org/TRRRACED-O#hasQuestionnaireItem">has questionnaire item</a></li>
   <li><a href="#hasResponse" title="https://www.w3id.org/TRRRACED-O#hasResponse">has response</a></li>
+  <li><a href="#hasParticipantInformation" title="https://www.w3id.org/TRRRACED-O#hasParticipantInformation">has participant information</a></li>
   <li><a href="#hasSelfReport" title="https://www.w3id.org/TRRRACED-O#hasSelfReport">has self-report</a></li>
   <li><a href="#hasSessionDeployment" title="https://www.w3id.org/TRRRACED-O#hasSessionDeployment">has session deployment</a></li>
   <li><a href="#hasSessionStatus" title="https://www.w3id.org/TRRRACED-O#hasSessionStatus">has session status</a></li>
@@ -1161,6 +1216,24 @@ This section provides details for each class and property defined by TRRRACED-O.
     </dd>
    </dl>
   </div>
+ </div>
+ <div class="entity" id="hasParticipantInformation">
+  <h3>has participant information<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#properties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://www.w3id.org/TRRRACED-O#hasParticipantInformation</p>
+  <dl class="description">
+   <dt>
+    has domain
+   </dt>
+   <dd>
+    <a href="#Study" title="https://www.w3id.org/TRRRACED-O#Study">Study</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has range
+   </dt>
+   <dd>
+    <a href="#ParticipantInformation" title="https://www.w3id.org/TRRRACED-O#ParticipantInformation">Participant information</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
  </div>
  <div class="entity" id="hasSelfReport">
   <h3>has self-report<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
@@ -1856,9 +1929,11 @@ This section provides details for each class and property defined by TRRRACED-O.
  <ul class="hlist">
   <li><a href="#afterCompletion" title="https://www.w3id.org/TRRRACED-O#afterCompletion">after completion</a></li>
   <li><a href="#ageYears" title="https://www.w3id.org/TRRRACED-O#ageYears">age in years</a></li>
+  <li><a href="#briefingCompleted" title="https://www.w3id.org/TRRRACED-O#briefingCompleted">briefing completed</a></li>
   <li><a href="#buzzerEnabled" title="https://www.w3id.org/TRRRACED-O#buzzerEnabled">buzzer enabled</a></li>
   <li><a href="#commentText" title="https://www.w3id.org/TRRRACED-O#commentText">comment text</a></li>
   <li><a href="#cycleNumber" title="https://www.w3id.org/TRRRACED-O#cycleNumber">cycle number</a></li>
+  <li><a href="#debriefingCompleted" title="https://www.w3id.org/TRRRACED-O#debriefingCompleted">debriefing completed</a></li>
   <li><a href="#gender" title="https://www.w3id.org/TRRRACED-O#gender">gender</a></li>
   <li><a href="#hairDensity" title="https://www.w3id.org/TRRRACED-O#hairDensity">hair density</a></li>
   <li><a href="#hasLocation" title="https://www.w3id.org/TRRRACED-O#hasLocation">has location</a></li>
@@ -1919,6 +1994,27 @@ This section provides details for each class and property defined by TRRRACED-O.
     </dd>
    </dl>
   </div>
+ </div>
+ <div class="entity" id="briefingCompleted">
+  <h3>briefing completed<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://www.w3id.org/TRRRACED-O#briefingCompleted</p>
+  <div class="comment">
+   <span class="markdown">Records whether the participant was briefed for this session.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has domain
+   </dt>
+   <dd>
+    <a href="#ExperimentalSession" title="https://www.w3id.org/TRRRACED-O#ExperimentalSession">Experimental session</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has range
+   </dt>
+   <dd>
+    <a href="http://www.w3.org/2001/XMLSchema#boolean" target="_blank" title="http://www.w3.org/2001/XMLSchema#boolean">boolean</a>
+   </dd>
+  </dl>
  </div>
  <div class="entity" id="buzzerEnabled">
   <h3>buzzer enabled<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
@@ -1988,6 +2084,27 @@ This section provides details for each class and property defined by TRRRACED-O.
     </dd>
    </dl>
   </div>
+ </div>
+ <div class="entity" id="debriefingCompleted">
+  <h3>debriefing completed<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://www.w3id.org/TRRRACED-O#debriefingCompleted</p>
+  <div class="comment">
+   <span class="markdown">Records whether the participant was debriefed for this session.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has domain
+   </dt>
+   <dd>
+    <a href="#ExperimentalSession" title="https://www.w3id.org/TRRRACED-O#ExperimentalSession">Experimental session</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has range
+   </dt>
+   <dd>
+    <a href="http://www.w3.org/2001/XMLSchema#boolean" target="_blank" title="http://www.w3.org/2001/XMLSchema#boolean">boolean</a>
+   </dd>
+  </dl>
  </div>
  <div class="entity" id="gender">
   <h3>gender<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>

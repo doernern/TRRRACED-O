@@ -2422,6 +2422,111 @@
         <IRI>#usesStimulus</IRI>
         <Literal xml:lang="en">uses stimulus</Literal>
     </AnnotationAssertion>
+    <Declaration>
+        <Class IRI="#Briefing"/>
+    </Declaration>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Briefing</IRI>
+        <Literal xml:lang="en">Material presented to a participant before the experimental procedure.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Briefing</IRI>
+        <Literal xml:lang="en">Briefing</Literal>
+    </AnnotationAssertion>
+    <SubClassOf>
+        <Class IRI="#Briefing"/>
+        <Class IRI="#ParticipantInformation"/>
+    </SubClassOf>
+    <Declaration>
+        <Class IRI="#Debriefing"/>
+    </Declaration>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Debriefing</IRI>
+        <Literal xml:lang="en">Material presented to a participant after the experimental procedure.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Debriefing</IRI>
+        <Literal xml:lang="en">Debriefing</Literal>
+    </AnnotationAssertion>
+    <SubClassOf>
+        <Class IRI="#Debriefing"/>
+        <Class IRI="#ParticipantInformation"/>
+    </SubClassOf>
+    <Declaration>
+        <Class IRI="#ParticipantInformation"/>
+    </Declaration>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#ParticipantInformation</IRI>
+        <Literal xml:lang="en">Study material to be read to, provided to, or signed by a participant. Its document may be linked using dcterms:references.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#ParticipantInformation</IRI>
+        <Literal xml:lang="en">Participant information</Literal>
+    </AnnotationAssertion>
+    <Declaration>
+        <ObjectProperty IRI="#hasParticipantInformation"/>
+    </Declaration>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasParticipantInformation"/>
+        <Class IRI="#Study"/>
+    </ObjectPropertyDomain>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#hasParticipantInformation</IRI>
+        <Literal xml:lang="en">has participant information</Literal>
+    </AnnotationAssertion>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasParticipantInformation"/>
+        <Class IRI="#ParticipantInformation"/>
+    </ObjectPropertyRange>
+    <Declaration>
+        <DataProperty IRI="#briefingCompleted"/>
+    </Declaration>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#briefingCompleted</IRI>
+        <Literal xml:lang="en">Records whether the participant was briefed for this session.</Literal>
+    </AnnotationAssertion>
+    <DataPropertyDomain>
+        <DataProperty IRI="#briefingCompleted"/>
+        <Class IRI="#ExperimentalSession"/>
+    </DataPropertyDomain>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#briefingCompleted</IRI>
+        <Literal xml:lang="en">briefing completed</Literal>
+    </AnnotationAssertion>
+    <DataPropertyRange>
+        <DataProperty IRI="#briefingCompleted"/>
+        <Datatype abbreviatedIRI="xsd:boolean"/>
+    </DataPropertyRange>
+    <Declaration>
+        <DataProperty IRI="#debriefingCompleted"/>
+    </Declaration>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#debriefingCompleted</IRI>
+        <Literal xml:lang="en">Records whether the participant was debriefed for this session.</Literal>
+    </AnnotationAssertion>
+    <DataPropertyDomain>
+        <DataProperty IRI="#debriefingCompleted"/>
+        <Class IRI="#ExperimentalSession"/>
+    </DataPropertyDomain>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#debriefingCompleted</IRI>
+        <Literal xml:lang="en">debriefing completed</Literal>
+    </AnnotationAssertion>
+    <DataPropertyRange>
+        <DataProperty IRI="#debriefingCompleted"/>
+        <Datatype abbreviatedIRI="xsd:boolean"/>
+    </DataPropertyRange>
 </Ontology>
 
 

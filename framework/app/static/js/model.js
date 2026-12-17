@@ -103,6 +103,8 @@ export function newParticipantSession() {
     endedAt: null,
     next: 'baseline',
     separateBaselineReport: true,
+    briefingCompleted: false,
+    debriefingCompleted: false,
     active: null,
     intervals: [],
     annotations: [],
@@ -433,6 +435,13 @@ export class DemoRepository {
       experiment.ethicalReview = { pdfPath: draft.ethicalReview.pdfPath || '' };
     } else {
       delete experiment.ethicalReview;
+    }
+
+    const participantInformation = draft.participantInformation ?? previous?.participantInformation;
+    if (participantInformation && Object.keys(participantInformation).length) {
+      experiment.participantInformation = { ...participantInformation };
+    } else {
+      delete experiment.participantInformation;
     }
 
     if (previous) Object.assign(previous, cleaned);

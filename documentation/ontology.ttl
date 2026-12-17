@@ -279,6 +279,13 @@
                       rdfs:label "has session deployment"@en .
 
 
+###  https://www.w3id.org/TRRRACED-O#hasParticipantInformation
+:hasParticipantInformation rdf:type owl:ObjectProperty ;
+                           rdfs:domain :Study ;
+                           rdfs:range :ParticipantInformation ;
+                           rdfs:label "has participant information"@en .
+
+
 ###  https://www.w3id.org/TRRRACED-O#hasSessionStatus
 :hasSessionStatus rdf:type owl:ObjectProperty ;
                   rdfs:domain :ExperimentalSession ;
@@ -515,12 +522,28 @@
           rdfs:label "age in years"@en .
 
 
+###  https://www.w3id.org/TRRRACED-O#briefingCompleted
+:briefingCompleted rdf:type owl:DatatypeProperty ;
+                   rdfs:domain :ExperimentalSession ;
+                   rdfs:range xsd:boolean ;
+                   rdfs:comment "Records whether the participant was briefed for this session."@en ;
+                   rdfs:label "briefing completed"@en .
+
+
 ###  https://www.w3id.org/TRRRACED-O#buzzerEnabled
 :buzzerEnabled rdf:type owl:DatatypeProperty ;
                rdfs:domain :Stimulus ;
                rdfs:range xsd:boolean ;
                rdfs:comment "Whether this stimulus allows a mistake buzzer. Runtime audio availability is checked separately."@en ;
                rdfs:label "buzzer enabled"@en .
+
+
+###  https://www.w3id.org/TRRRACED-O#debriefingCompleted
+:debriefingCompleted rdf:type owl:DatatypeProperty ;
+                     rdfs:domain :ExperimentalSession ;
+                     rdfs:range xsd:boolean ;
+                     rdfs:comment "Records whether the participant was debriefed for this session."@en ;
+                     rdfs:label "debriefing completed"@en .
 
 
 ###  https://www.w3id.org/TRRRACED-O#commentText
@@ -705,6 +728,13 @@
                 rdfs:label "Annotation type"@en .
 
 
+###  https://www.w3id.org/TRRRACED-O#Briefing
+:Briefing rdf:type owl:Class ;
+          rdfs:subClassOf :ParticipantInformation ;
+          rdfs:comment "Material presented to a participant before the experimental procedure."@en ;
+          rdfs:label "Briefing"@en .
+
+
 ###  https://www.w3id.org/TRRRACED-O#CommentAnnotation
 :CommentAnnotation rdf:type owl:Class ;
                    rdfs:subClassOf :AnnotationRecording ,
@@ -719,6 +749,13 @@
                    owl:disjointWith :PostureAnnotation ;
                    rdfs:comment "A free-text comment associated with one time instant, including comments made after session completion."@en ;
                    rdfs:label "Comment annotation"@en .
+
+
+###  https://www.w3id.org/TRRRACED-O#Debriefing
+:Debriefing rdf:type owl:Class ;
+            rdfs:subClassOf :ParticipantInformation ;
+            rdfs:comment "Material presented to a participant after the experimental procedure."@en ;
+            rdfs:label "Debriefing"@en .
 
 
 ###  https://www.w3id.org/TRRRACED-O#Device
@@ -779,6 +816,12 @@
                              <https://burbachs.github.io/WISDOM/wisdom.owl#Subject> ;
              rdfs:comment "Human subject taking part in one or more experimental sessions."@en ;
              rdfs:label "Participant"@en .
+
+
+###  https://www.w3id.org/TRRRACED-O#ParticipantInformation
+:ParticipantInformation rdf:type owl:Class ;
+                        rdfs:comment "Study material to be read to, provided to, or signed by a participant. Its document may be linked using dcterms:references."@en ;
+                        rdfs:label "Participant information"@en .
 
 
 ###  https://www.w3id.org/TRRRACED-O#PostureAnnotation

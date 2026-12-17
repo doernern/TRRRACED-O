@@ -41,6 +41,9 @@ Declaration(Class(<https://burbachs.github.io/WISDOM/wisdom.owl#HumanObserver>))
 Declaration(Class(<https://burbachs.github.io/WISDOM/wisdom.owl#Subject>))
 Declaration(Class(:AnnotationRecording))
 Declaration(Class(:AnnotationType))
+Declaration(Class(:Briefing))
+Declaration(Class(:Debriefing))
+Declaration(Class(:ParticipantInformation))
 Declaration(Class(:CommentAnnotation))
 Declaration(Class(:Device))
 Declaration(Class(:EthicalReview))
@@ -85,6 +88,7 @@ Declaration(ObjectProperty(:hasInterventionKind))
 Declaration(ObjectProperty(:hasParticipant))
 Declaration(ObjectProperty(:hasQuestionnaireItem))
 Declaration(ObjectProperty(:hasResponse))
+Declaration(ObjectProperty(:hasParticipantInformation))
 Declaration(ObjectProperty(:hasSelfReport))
 Declaration(ObjectProperty(:hasSessionDeployment))
 Declaration(ObjectProperty(:hasSessionStatus))
@@ -116,6 +120,8 @@ Declaration(ObjectProperty(:usesStimulus))
 Declaration(DataProperty(:afterCompletion))
 Declaration(DataProperty(:ageYears))
 Declaration(DataProperty(:buzzerEnabled))
+Declaration(DataProperty(:briefingCompleted))
+Declaration(DataProperty(:debriefingCompleted))
 Declaration(DataProperty(:commentText))
 Declaration(DataProperty(:cycleNumber))
 Declaration(DataProperty(:gender))
@@ -306,6 +312,12 @@ AnnotationAssertion(rdfs:comment :hasResponse "Links a completed self-report to 
 AnnotationAssertion(rdfs:label :hasResponse "has response"@en)
 ObjectPropertyDomain(:hasResponse :SelfReport)
 ObjectPropertyRange(:hasResponse :SelfReportResponse)
+
+# Object Property: :hasParticipantInformation (has participant information)
+
+ObjectPropertyDomain(:hasParticipantInformation :Study)
+AnnotationAssertion(rdfs:label :hasParticipantInformation "has participant information"@en)
+ObjectPropertyRange(:hasParticipantInformation :ParticipantInformation)
 
 # Object Property: :hasSelfReport (has self-report)
 
@@ -537,6 +549,20 @@ AnnotationAssertion(rdfs:label :buzzerEnabled "buzzer enabled"@en)
 DataPropertyDomain(:buzzerEnabled :Stimulus)
 DataPropertyRange(:buzzerEnabled xsd:boolean)
 
+# Data Property: :briefingCompleted (briefing completed)
+
+AnnotationAssertion(rdfs:comment :briefingCompleted "Records whether the participant was briefed for this session."@en)
+DataPropertyDomain(:briefingCompleted :ExperimentalSession)
+AnnotationAssertion(rdfs:label :briefingCompleted "briefing completed"@en)
+DataPropertyRange(:briefingCompleted xsd:boolean)
+
+# Data Property: :debriefingCompleted (debriefing completed)
+
+AnnotationAssertion(rdfs:comment :debriefingCompleted "Records whether the participant was debriefed for this session."@en)
+DataPropertyDomain(:debriefingCompleted :ExperimentalSession)
+AnnotationAssertion(rdfs:label :debriefingCompleted "debriefing completed"@en)
+DataPropertyRange(:debriefingCompleted xsd:boolean)
+
 # Data Property: :commentText (comment text)
 
 AnnotationAssertion(rdfs:comment :commentText "Text of a timestamped comment annotation."@en)
@@ -666,6 +692,23 @@ SubClassOf(:AnnotationRecording ObjectExactCardinality(1 :annotationType :Annota
 AnnotationAssertion(rdfs:comment :AnnotationType "Closed set of annotation categories: Comment and Posture."@en)
 AnnotationAssertion(rdfs:label :AnnotationType "Annotation type"@en)
 EquivalentClasses(:AnnotationType ObjectOneOf(:Comment :Posture))
+
+# Class: :Briefing (Briefing)
+
+AnnotationAssertion(rdfs:comment :Briefing "Material presented to a participant before the experimental procedure."@en)
+AnnotationAssertion(rdfs:label :Briefing "Briefing"@en)
+SubClassOf(:Briefing :ParticipantInformation)
+
+# Class: :Debriefing (Debriefing)
+
+AnnotationAssertion(rdfs:comment :Debriefing "Material presented to a participant after the experimental procedure."@en)
+AnnotationAssertion(rdfs:label :Debriefing "Debriefing"@en)
+SubClassOf(:Debriefing :ParticipantInformation)
+
+# Class: :ParticipantInformation (Participant information)
+
+AnnotationAssertion(rdfs:comment :ParticipantInformation "Study material to be read to, provided to, or signed by a participant. Its document may be linked using dcterms:references."@en)
+AnnotationAssertion(rdfs:label :ParticipantInformation "Participant information"@en)
 
 # Class: :CommentAnnotation (Comment annotation)
 

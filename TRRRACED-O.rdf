@@ -1525,6 +1525,43 @@
             <rdf:Description rdf:about="https://www.w3id.org/TRRRACED-O#Walking"/>
         </owl:distinctMembers>
     </rdf:Description>
+    <owl:Class rdf:about="https://www.w3id.org/TRRRACED-O#Briefing">
+        <rdfs:comment xml:lang="en">Material presented to a participant before the experimental procedure.</rdfs:comment>
+        <rdfs:label xml:lang="en">Briefing</rdfs:label>
+        <rdfs:subClassOf rdf:resource="https://www.w3id.org/TRRRACED-O#ParticipantInformation"/>
+    </owl:Class>
+
+    <owl:Class rdf:about="https://www.w3id.org/TRRRACED-O#Debriefing">
+        <rdfs:comment xml:lang="en">Material presented to a participant after the experimental procedure.</rdfs:comment>
+        <rdfs:label xml:lang="en">Debriefing</rdfs:label>
+        <rdfs:subClassOf rdf:resource="https://www.w3id.org/TRRRACED-O#ParticipantInformation"/>
+    </owl:Class>
+
+    <owl:Class rdf:about="https://www.w3id.org/TRRRACED-O#ParticipantInformation">
+        <rdfs:comment xml:lang="en">Study material to be read to, provided to, or signed by a participant. Its document may be linked using dcterms:references.</rdfs:comment>
+        <rdfs:label xml:lang="en">Participant information</rdfs:label>
+    </owl:Class>
+
+    <owl:ObjectProperty rdf:about="https://www.w3id.org/TRRRACED-O#hasParticipantInformation">
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#Study"/>
+        <rdfs:label xml:lang="en">has participant information</rdfs:label>
+        <rdfs:range rdf:resource="https://www.w3id.org/TRRRACED-O#ParticipantInformation"/>
+    </owl:ObjectProperty>
+
+    <owl:DatatypeProperty rdf:about="https://www.w3id.org/TRRRACED-O#briefingCompleted">
+        <rdfs:comment xml:lang="en">Records whether the participant was briefed for this session.</rdfs:comment>
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#ExperimentalSession"/>
+        <rdfs:label xml:lang="en">briefing completed</rdfs:label>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    </owl:DatatypeProperty>
+
+    <owl:DatatypeProperty rdf:about="https://www.w3id.org/TRRRACED-O#debriefingCompleted">
+        <rdfs:comment xml:lang="en">Records whether the participant was debriefed for this session.</rdfs:comment>
+        <rdfs:domain rdf:resource="https://www.w3id.org/TRRRACED-O#ExperimentalSession"/>
+        <rdfs:label xml:lang="en">debriefing completed</rdfs:label>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    </owl:DatatypeProperty>
+
 </rdf:RDF>
 
 

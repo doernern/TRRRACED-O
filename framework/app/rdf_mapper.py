@@ -23,7 +23,13 @@ DATA = "https://www.w3id.org/TRRRACED-O/data/"
 ACTIVE_GRAPH = URIRef(DATA + "graphs/experiment-annotation")
 CHECKPOINT_GRAPH = URIRef(DATA + "graphs/experiment-annotation-checkpoints")
 ETHICAL_REVIEW_FILES_URL = "/api/ethical-review-files/"
-ETHICAL_REVIEW_FILENAME = re.compile(r"[0-9a-f]{64}\.pdf")
+PARTICIPANT_INFORMATION_FILES_URL = "/api/participant-information-files/"
+STUDY_PDF_FILENAME = re.compile(r"[0-9a-f]{64}\.pdf")
+PARTICIPANT_INFORMATION_TYPES = {"briefing": STRESS.Briefing, "debriefing": STRESS.Debriefing}
+SESSION_CONFIRMATIONS = {
+    "briefingCompleted": STRESS.briefingCompleted,
+    "debriefingCompleted": STRESS.debriefingCompleted,
+}
 
 KIND_IRIS = {
     "baseline": STRESS.BaselineKind,
@@ -81,6 +87,12 @@ def typed(graph, subject, predicate, value, dtype):
 def value(graph, subject, predicate, default=""):
     result = graph.value(subject, predicate)
     return str(result) if result is not None else default
+
+
+def valid_study_pdf_path(path, prefix):
+    return isinstance(path, str) and path.startswith(prefix) and bool(
+        STUDY_PDF_FILENAME.fullmatch(path[len(prefix):])
+    )
 
 
 def decimal_literal(number):
@@ -230,6 +242,12 @@ def _add_session(graph, protocol, participant_uri, session_node, session):
     graph.add((session_node, STRESS.hasParticipant, participant_uri))
     status = STATUS_IRIS.get(session.get("status", "ready"), STRESS.Ready)
     graph.add((session_node, STRESS.hasSessionStatus, status))
+
+    for field, predicate in SESSION_CONFIRMATIONS.items():
+        if field in session:
+            if not isinstance(session[field], bool):
+                raise ValueError(f"Session {field} must be a boolean.")
+            typed(graph, session_node, predicate, session[field], XSD.boolean)
 
     if "separateBaselineReport" in session:
         typed(
@@ -431,13 +449,23 @@ def graphs_from_state(state):
             graph.add((protocol, DCTERMS.references, review_node))
             graph.add((review_node, RDF.type, STRESS.EthicalReview))
             pdf_path = review.get("pdfPath", "")
-            if not isinstance(pdf_path, str) or (pdf_path and (
-                not pdf_path.startswith(ETHICAL_REVIEW_FILES_URL)
-                or not ETHICAL_REVIEW_FILENAME.fullmatch(pdf_path[len(ETHICAL_REVIEW_FILES_URL):])
-            )):
+            if pdf_path != "" and not valid_study_pdf_path(pdf_path, ETHICAL_REVIEW_FILES_URL):
                 raise ValueError("Ethical review PDF must reference an uploaded file.")
             if pdf_path:
                 typed(graph, review_node, DCTERMS.references, pdf_path, XSD.anyURI)
+
+        participant_information = experiment.get("participantInformation", {})
+        if not isinstance(participant_information, dict):
+            raise ValueError("Participant information must be an object.")
+        for kind, pdf_path in participant_information.items():
+            if kind not in PARTICIPANT_INFORMATION_TYPES or not valid_study_pdf_path(
+                pdf_path, PARTICIPANT_INFORMATION_FILES_URL
+            ):
+                raise ValueError("Briefing and debriefing PDFs must reference uploaded files.")
+            information = iri("studies", experiment_id, "participant-information", kind)
+            graph.add((study, STRESS.hasParticipantInformation, information))
+            graph.add((information, RDF.type, PARTICIPANT_INFORMATION_TYPES[kind]))
+            typed(graph, information, DCTERMS.references, pdf_path, XSD.anyURI)
 
         for stim_id in dict.fromkeys(experiment.get("stimulusIds") or []):
             graph.add((protocol, STRESS.definesStimulus, iri("stimuli", stim_id)))
@@ -635,6 +663,11 @@ def _read_session(graph, node):
     if separate_literal is not None:
         result["separateBaselineReport"] = separate
 
+    for field, predicate in SESSION_CONFIRMATIONS.items():
+        confirmation = graph.value(node, predicate)
+        if confirmation is not None:
+            result[field] = confirmation.toPython()
+
     return result
 
 
@@ -748,6 +781,15 @@ def state_from_graphs(graph, checkpoints):
             if (review_node, RDF.type, STRESS.EthicalReview) in graph:
                 entry["ethicalReview"] = {"pdfPath": value(graph, review_node, DCTERMS.references)}
                 break
+
+        documents = {}
+        for information in graph.objects(study, STRESS.hasParticipantInformation):
+            pdf_path = value(graph, information, DCTERMS.references)
+            for kind, class_iri in PARTICIPANT_INFORMATION_TYPES.items():
+                if (information, RDF.type, class_iri) in graph and pdf_path:
+                    documents[kind] = pdf_path
+        if documents:
+            entry["participantInformation"] = documents
 
         experiments.append(entry)
     experiments.sort(key=lambda e: e["id"])

@@ -2071,4 +2071,140 @@
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://www.w3id.org/TRRRACED-O#Stimulus"
   } ]
+}, {
+  "@id" : "https://www.w3id.org/TRRRACED-O#debriefingCompleted",
+  "@type" : [
+    "http://www.w3.org/2002/07/owl#DatatypeProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [
+    {
+      "@language" : "en",
+      "@value" : "Records whether the participant was debriefed for this session."
+    }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [
+    {
+      "@id" : "https://www.w3id.org/TRRRACED-O#ExperimentalSession"
+    }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [
+    {
+      "@language" : "en",
+      "@value" : "debriefing completed"
+    }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [
+    {
+      "@id" : "http://www.w3.org/2001/XMLSchema#boolean"
+    }
+  ]
+}, {
+  "@id" : "https://www.w3id.org/TRRRACED-O#Briefing",
+  "@type" : [
+    "http://www.w3.org/2002/07/owl#Class"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [
+    {
+      "@language" : "en",
+      "@value" : "Material presented to a participant before the experimental procedure."
+    }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [
+    {
+      "@language" : "en",
+      "@value" : "Briefing"
+    }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [
+    {
+      "@id" : "https://www.w3id.org/TRRRACED-O#ParticipantInformation"
+    }
+  ]
+}, {
+  "@id" : "https://www.w3id.org/TRRRACED-O#ParticipantInformation",
+  "@type" : [
+    "http://www.w3.org/2002/07/owl#Class"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [
+    {
+      "@language" : "en",
+      "@value" : "Study material to be read to, provided to, or signed by a participant. Its document may be linked using dcterms:references."
+    }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [
+    {
+      "@language" : "en",
+      "@value" : "Participant information"
+    }
+  ]
+}, {
+  "@id" : "https://www.w3id.org/TRRRACED-O#hasParticipantInformation",
+  "@type" : [
+    "http://www.w3.org/2002/07/owl#ObjectProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [
+    {
+      "@id" : "https://www.w3id.org/TRRRACED-O#Study"
+    }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [
+    {
+      "@language" : "en",
+      "@value" : "has participant information"
+    }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [
+    {
+      "@id" : "https://www.w3id.org/TRRRACED-O#ParticipantInformation"
+    }
+  ]
+}, {
+  "@id" : "https://www.w3id.org/TRRRACED-O#Debriefing",
+  "@type" : [
+    "http://www.w3.org/2002/07/owl#Class"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [
+    {
+      "@language" : "en",
+      "@value" : "Material presented to a participant after the experimental procedure."
+    }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [
+    {
+      "@language" : "en",
+      "@value" : "Debriefing"
+    }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [
+    {
+      "@id" : "https://www.w3id.org/TRRRACED-O#ParticipantInformation"
+    }
+  ]
+}, {
+  "@id" : "https://www.w3id.org/TRRRACED-O#briefingCompleted",
+  "@type" : [
+    "http://www.w3.org/2002/07/owl#DatatypeProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [
+    {
+      "@language" : "en",
+      "@value" : "Records whether the participant was briefed for this session."
+    }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [
+    {
+      "@id" : "https://www.w3id.org/TRRRACED-O#ExperimentalSession"
+    }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [
+    {
+      "@language" : "en",
+      "@value" : "briefing completed"
+    }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [
+    {
+      "@id" : "http://www.w3.org/2001/XMLSchema#boolean"
+    }
+  ]
 } ]

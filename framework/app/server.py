@@ -14,14 +14,16 @@ from graphdb_store import (
     GraphDBUnavailable,
     GraphDBRejected
 )
-from rdf_mapper import ETHICAL_REVIEW_FILENAME, ETHICAL_REVIEW_FILES_URL, graphs_from_state
+from rdf_mapper import (
+    ETHICAL_REVIEW_FILES_URL, PARTICIPANT_INFORMATION_FILES_URL, STUDY_PDF_FILENAME, graphs_from_state,
+)
 
 app = Flask(__name__)
 app.config["MAX_CONTENT_LENGTH"] = 4 * 1024 * 1024
 app.config["ETHICAL_REVIEW_DIR"] = Path(os.getenv(
     "ETHICAL_REVIEW_DIR", str(Path(app.root_path).parent / "data" / "ethical-reviews")
 )).resolve()
-MAX_REVIEW_PDF_SIZE = 10 * 1024 * 1024
+MAX_STUDY_PDF_SIZE = 10 * 1024 * 1024
 LOG = logging.getLogger(__name__)
 store = GraphDBStore()
 
@@ -138,24 +140,32 @@ def save_state():
     return jsonify({"saved": True, "revision": revision})
 
 
+def study_pdf_directory():
+    directory = app.config["ETHICAL_REVIEW_DIR"]
+    if request.path.startswith(PARTICIPANT_INFORMATION_FILES_URL.rstrip("/")):
+        return directory / "participant-information"
+    return directory
+
+
 @app.post(ETHICAL_REVIEW_FILES_URL.rstrip("/"))
-def upload_ethical_review():
+@app.post(PARTICIPANT_INFORMATION_FILES_URL.rstrip("/"))
+def upload_study_pdf():
     if requested_mode() == "demo":
         return jsonify({"error": "PDF uploads require GraphDB mode."}), 503
-    request.max_content_length = MAX_REVIEW_PDF_SIZE + 64 * 1024
+    request.max_content_length = MAX_STUDY_PDF_SIZE + 64 * 1024
     try:
         upload = request.files.get("pdf")
     except RequestEntityTooLarge:
         return jsonify({"error": "The PDF must be 10 MiB or smaller."}), 413
     if not upload or not upload.filename.lower().endswith(".pdf"):
         return jsonify({"error": "Select a PDF file."}), 400
-    pdf = upload.stream.read(MAX_REVIEW_PDF_SIZE + 1)
-    if len(pdf) > MAX_REVIEW_PDF_SIZE:
+    pdf = upload.stream.read(MAX_STUDY_PDF_SIZE + 1)
+    if len(pdf) > MAX_STUDY_PDF_SIZE:
         return jsonify({"error": "The PDF must be 10 MiB or smaller."}), 413
     if not pdf.startswith(b"%PDF-"):
         return jsonify({"error": "The selected file is not a PDF."}), 400
 
-    directory = app.config["ETHICAL_REVIEW_DIR"]
+    directory = study_pdf_directory()
     filename = sha256(pdf).hexdigest() + ".pdf"
     destination = directory / filename
     temporary_path = None
@@ -171,19 +181,21 @@ def upload_ethical_review():
                 if temporary_path is not None:
                     temporary_path.unlink(missing_ok=True)
     except OSError:
-        LOG.exception("Unable to store ethical review PDF")
-        return jsonify({"error": "The review PDF could not be stored."}), 500
+        LOG.exception("Unable to store study PDF")
+        return jsonify({"error": "The PDF could not be stored."}), 500
 
-    return jsonify({"path": ETHICAL_REVIEW_FILES_URL + filename}), 201
+    return jsonify({"path": f"{request.path}/{filename}"}), 201
 
 
 @app.get(ETHICAL_REVIEW_FILES_URL + "<filename>")
-def download_ethical_review(filename):
-    if not ETHICAL_REVIEW_FILENAME.fullmatch(filename):
+@app.get(PARTICIPANT_INFORMATION_FILES_URL + "<filename>")
+def download_study_pdf(filename):
+    if not STUDY_PDF_FILENAME.fullmatch(filename):
         abort(404)
+    download_name = "ethical-review.pdf" if request.path.startswith(ETHICAL_REVIEW_FILES_URL) else "participant-information.pdf"
     response = send_from_directory(
-        app.config["ETHICAL_REVIEW_DIR"], filename, as_attachment=True,
-        download_name="ethical-review.pdf", mimetype="application/pdf",
+        study_pdf_directory(), filename, as_attachment=True,
+        download_name=download_name, mimetype="application/pdf",
     )
     response.headers["Cache-Control"] = "no-store"
     response.headers["X-Content-Type-Options"] = "nosniff"

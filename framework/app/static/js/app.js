@@ -18,6 +18,9 @@ const repository = new DemoRepository();
 
 // The browser can only play a local audio file, not control USB/GPIO hardware.
 const BUZZER_URL = '/static/audio/buzzer.mp3';
+const ETHICAL_REVIEW_PDFS_URL = '/api/ethical-review-files';
+const PARTICIPANT_INFORMATION_PDFS_URL = '/api/participant-information-files';
+const PARTICIPANT_INFORMATION_LABELS = { briefing: 'Briefing', debriefing: 'Debriefing' };
 let buzzerReady = false;
 let buzzerAudio = null;
 
@@ -1459,13 +1462,35 @@ function setupDeviceRows(draft) {
   `).join('');
 }
 
+function participantInformationFields(draft) {
+  return Object.entries(PARTICIPANT_INFORMATION_LABELS).map(([kind, label]) => {
+    const path = draft.participantInformation?.[kind];
+    const pending = draft.participantInformationFiles?.[kind];
+    return `
+      <div class="col-12 col-md-6">
+        <label class="form-label" for="setup-${kind}-pdf">${label} PDF</label>
+        <input id="setup-${kind}-pdf" type="file" class="form-control" accept=".pdf,application/pdf" data-participant-information-file="${kind}" aria-describedby="participantInformationPdfHelp" ${storageMode !== 'graphdb' || draft.uploadingStudyPdfs ? 'disabled' : ''}>
+        ${path || pending ? `
+          <div class="d-flex align-items-center flex-wrap gap-2 mt-2">
+            ${pending ? `<span class="text-break">${htmlEscape(pending.name)}</span>` : participantInformationLink(path, label)}
+            <button type="button" class="btn btn-outline-secondary btn-sm" data-action="remove-participant-information-pdf" data-kind="${kind}" ${draft.uploadingStudyPdfs ? 'disabled' : ''}>${pending ? 'Clear selection' : 'Remove PDF'}</button>
+          </div>` : ''}
+      </div>`;
+  }).join('');
+}
+
+function participantInformationLink(path, label) {
+  const filename = path.split('/').pop();
+  return `<a href="${PARTICIPANT_INFORMATION_PDFS_URL}/${encodeURIComponent(filename)}">Download ${label.toLowerCase()} PDF</a>`;
+}
+
 function renderSetup() {
   const draft = appState.draft;
   const editing = appState.originalExperimentId != null;
   const review = draft.ethicalReview;
   const pendingPdf = draft.ethicalReviewFile;
   const storedPdf = review?.pdfPath?.split('/').pop();
-  const uploading = draft.uploadingEthicalReview;
+  const uploading = draft.uploadingStudyPdfs;
   setHeading('SCREEN 03 / EXPERIMENT SETUP', editing ? 'Edit experiment setup' : 'New experiment setup', 'Define metadata, associate stimuli, and prepare the self-report choices used during a session.');
   const selectedStimuli = repository.getStimuli(draft.stimulusIds);
   const nLocations = locationCount(selectedStimuli);
@@ -1497,11 +1522,16 @@ function renderSetup() {
                     ${storedPdf || pendingPdf ? `
                       <div class="d-flex align-items-center flex-wrap gap-2 mt-2">
                         ${pendingPdf ? `<span class="text-break">${htmlEscape(pendingPdf.name)}</span>` :
-                          `<a href="/api/ethical-review-files/${encodeURIComponent(storedPdf)}">Download attached PDF</a>`}
+                          `<a href="${ETHICAL_REVIEW_PDFS_URL}/${encodeURIComponent(storedPdf)}">Download attached PDF</a>`}
                         <button type="button" class="btn btn-outline-secondary btn-sm" data-action="remove-ethical-review-pdf" ${uploading ? 'disabled' : ''}>${pendingPdf ? 'Clear selection' : 'Remove PDF'}</button>
                       </div>` : ''}
                   </div>` : ''}
               </div>
+              <fieldset class="col-12">
+                <legend class="h6 mb-2">Participant information</legend>
+                <div class="row g-3">${participantInformationFields(draft)}</div>
+                <div class="form-text" id="participantInformationPdfHelp">${storageMode === 'graphdb' ? 'Maximum file size: 10 MiB per PDF.' : 'PDF uploads are available in GraphDB mode.'}</div>
+              </fieldset>
             </div>
           </form>
         </section>
@@ -1652,6 +1682,20 @@ function badgeForPhase(session, phase) {
   if (finished) return `<span class="phase-status done">${plural(finished, 'completed run')}</span>`;
   return '<span class="phase-status">Not started</span>';
 }
+function sessionInformationConfirmation(experiment, session, kind) {
+  const label = PARTICIPANT_INFORMATION_LABELS[kind];
+  const field = `${kind}Completed`;
+  const path = experiment.participantInformation?.[kind];
+  return `
+    <div class="mb-2">
+      ${path ? participantInformationLink(path, label) : ''}
+      <div class="form-check">
+        <input id="${field}" type="checkbox" class="form-check-input" data-session-confirmation="${field}" ${session[field] ? 'checked' : ''} ${buttonDisabled(storageMode === 'locked' || storageMode === 'recovery-error')}>
+        <label for="${field}" class="form-check-label">${label} completed</label>
+      </div>
+    </div>`;
+}
+
 function baselineCard(experiment, session, selection) {
   const reportSelection =
     selection.baselineReportId ||
@@ -1714,6 +1758,7 @@ function baselineCard(experiment, session, selection) {
         the self-report separately.
       </p>
 
+      ${sessionInformationConfirmation(experiment, session, 'briefing')}
       ${controls('baseline', 'Baseline recording')}
 
       <hr class="my-2">
@@ -2088,7 +2133,13 @@ function renderSession() {
           <div class="col-12 col-md-6">
             ${baselineCard(experiment, session, selection)}
           </div>
-          <div class="col-12 col-md-6">${phaseCard({ phase: 'recovery', description: 'Finish after at least one complete stimulus cycle.', session, showStopLabel: 'Finish' })}</div>
+          <div class="col-12 col-md-6">${phaseCard({
+            phase: 'recovery',
+            description: 'Finish after at least one complete stimulus cycle.',
+            session,
+            extra: sessionInformationConfirmation(experiment, session, 'debriefing'),
+            showStopLabel: 'Finish'
+          })}</div>
         </div>
         <div class="cycle-heading">
           <h2>Repeatable stimulus cycle</h2>
@@ -3494,6 +3545,15 @@ function handleAction(button) {
       renderSetup();
       document.getElementById('setupEthicalReviewPdf').focus();
       break;
+    case 'remove-participant-information-pdf': {
+      const { draft } = appState;
+      const kind = button.dataset.kind;
+      if (draft.participantInformationFiles?.[kind]) delete draft.participantInformationFiles[kind];
+      else delete draft.participantInformation[kind];
+      renderSetup();
+      document.getElementById(`setup-${kind}-pdf`).focus();
+      break;
+    }
     case 'new-participant':
       openParticipantModal(expId);
       break;
@@ -3889,30 +3949,46 @@ function handleAction(button) {
   }
 }
 
+async function uploadStudyPdf(url, file) {
+  const body = new FormData();
+  body.append('pdf', file);
+  const response = await fetch(url, { method: 'POST', body });
+  const result = await response.json().catch(() => ({}));
+  if (!response.ok || !result.path) {
+    throw new Error(result.error || 'The study PDF could not be uploaded.');
+  }
+  return result.path;
+}
+
 async function saveExperimentSetup(form) {
   const draft = appState.draft;
-  if (draft.uploadingEthicalReview) return;
+  if (draft.uploadingStudyPdfs) return;
   const originalId = appState.originalExperimentId;
   const { id, name, description, author, domain } = Object.fromEntries(new FormData(form));
   Object.assign(draft, { id, name, description, author, domain });
 
-  if (draft.ethicalReviewFile) {
-    const body = new FormData();
-    body.append('pdf', draft.ethicalReviewFile);
-    draft.uploadingEthicalReview = true;
+  const participantFiles = Object.entries(draft.participantInformationFiles ?? {});
+  if (draft.ethicalReviewFile || participantFiles.length) {
+    const setupIsOpen = () => appState.draft === draft && appState.route.screen === 'setup';
+    draft.uploadingStudyPdfs = true;
     renderSetup();
     try {
-      const response = await fetch('/api/ethical-review-files', { method: 'POST', body });
-      const result = await response.json().catch(() => ({}));
-      if (!response.ok || !result.path) {
-        throw new Error(result.error || 'The ethical review PDF could not be uploaded.');
+      if (draft.ethicalReviewFile) {
+        const path = await uploadStudyPdf(ETHICAL_REVIEW_PDFS_URL, draft.ethicalReviewFile);
+        if (!setupIsOpen()) return;
+        draft.ethicalReview.pdfPath = path;
+        delete draft.ethicalReviewFile;
       }
-      if (appState.draft !== draft || appState.route.screen !== 'setup') return;
-      draft.ethicalReview.pdfPath = result.path;
-      delete draft.ethicalReviewFile;
+      for (const [kind, file] of participantFiles) {
+        const path = await uploadStudyPdf(PARTICIPANT_INFORMATION_PDFS_URL, file);
+        if (!setupIsOpen()) return;
+        draft.participantInformation ??= {};
+        draft.participantInformation[kind] = path;
+        delete draft.participantInformationFiles[kind];
+      }
     } finally {
-      delete draft.uploadingEthicalReview;
-      if (appState.draft === draft && appState.route.screen === 'setup') renderSetup();
+      delete draft.uploadingStudyPdfs;
+      if (setupIsOpen()) renderSetup();
     }
   }
 
@@ -4362,6 +4438,24 @@ document.addEventListener('change', event => {
     appState.draft.ethicalReviewFile = file;
     renderSetup();
     document.getElementById('setupEthicalReviewPdf').focus();
+    return;
+  }
+
+  if (target.dataset.participantInformationFile && appState.draft) {
+    const file = target.files[0];
+    if (!file) return;
+    appState.draft.participantInformationFiles ??= {};
+    appState.draft.participantInformationFiles[target.dataset.participantInformationFile] = file;
+    renderSetup();
+    document.getElementById(target.id).focus();
+    return;
+  }
+
+  const confirmation = target.dataset.sessionConfirmation;
+  if (confirmation === 'briefingCompleted' || confirmation === 'debriefingCompleted') {
+    const previous = JSON.stringify(repository.exportState());
+    currentParticipant().session[confirmation] = target.checked;
+    queuePersistence(previous);
     return;
   }
 

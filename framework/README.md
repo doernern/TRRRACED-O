@@ -40,11 +40,16 @@ A new GraphDB repository starts with empty catalogs. Set `APP_MODE=demo` to
 run with in-memory example data. Use `docker compose down` to stop the services
 and retain the GraphDB volume.
 
-## Ethical review PDFs
+## Study PDFs
 
 In **Experiment Setup**, select **Ethical review available** to record a review.
 In GraphDB mode, you can optionally attach a PDF of up to 10 MiB. Open the
 experiment setup again to download, replace, or detach the PDF.
+
+Attach briefing and debriefing PDFs for the study in **Participant information**
+below the ethical review. Both attachments are independent. In **Live
+Annotations**, the **Baseline** and **Debriefing** cards link to the study PDFs
+and let you record each confirmation for the current participant session.
 
 PDF files are stored under `/workspace/data/ethical-reviews` in the Compose
 volume `ethical-review-files`. Back up this volume alongside GraphDB. An RDF
