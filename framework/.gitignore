@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+.DS_Store
+node_modules/
+
+# Research data exports must not be committed.
+backups/
+*.trig
+*.nq
+TRRRACED-emergency-*.json

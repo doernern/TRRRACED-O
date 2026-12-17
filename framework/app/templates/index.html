@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Local experiment setup, phase timing, and annotation interface.">
+    <title>Experiment Annotation Interface</title>
+    <link rel="stylesheet" href="/static/vendor/bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="/static/css/styles.css">
+  </head>
+  <body>
+    <div class="app-shell d-flex flex-column min-vh-100">
+      <header class="app-header">
+        <div class="container-xxl">
+          <div class="topbar d-flex align-items-center gap-3">
+            <button id="backButton" type="button" class="btn btn-outline-light btn-back" aria-label="Go back" disabled>
+              <span aria-hidden="true">&#8592;</span><span class="ms-2 d-none d-sm-inline">Back</span>
+            </button>
+            <div class="brand-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M3 13h4l2.5-6 5 12 3-6H23" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div class="brand-copy me-auto">
+              <div class="brand-eyebrow">RESEARCH WORKSPACE</div>
+              <div class="brand-name">Experiment Annotation Interface</div>
+            </div>
+            <span class="demo-state" id="storageStatus"><span class="status-dot"></span> LOADING</span>
+          </div>
+          <div class="page-heading py-4">
+            <div id="screenEyebrow" class="page-eyebrow">GET STARTED</div>
+            <div class="d-flex flex-wrap justify-content-between align-items-end gap-2">
+              <h1 id="screenTitle" class="page-title mb-0">Welcome</h1>
+              <div id="screenMeta" class="screen-meta"></div>
+            </div>
+            <p id="screenSubtitle" class="page-subtitle mb-0">Choose how you would like to begin.</p>
+          </div>
+        </div>
+      </header>
+
+      <main id="mainContent" class="flex-grow-1 container-xxl py-4 py-lg-5" tabindex="-1" aria-live="polite"></main>
+
+      <footer class="app-footer mt-auto">
+        <div class="container-xxl d-flex flex-wrap justify-content-between gap-2 py-3">
+
+          <span>
+            &copy; <span id="currentYear"></span>
+            Research Team. Placeholder copyright notice.
+          </span>
+
+          <div class="d-flex flex-wrap gap-2 align-items-center">
+
+            <span id="storageFooter">
+              Loading storage mode…
+            </span>
+
+            <button
+              id="retryGraphdbButton"
+              type="button"
+              class="btn btn-sm btn-outline-secondary d-none">
+              Reconnect now
+            </button>
+
+            <button
+              id="exportRecoveryButton"
+              type="button"
+              class="btn btn-sm btn-outline-secondary">
+              Emergency JSON export
+            </button>
+
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <div id="modalHost"></div>
+    <div id="toastHost" class="toast-container position-fixed bottom-0 end-0 p-3" aria-live="polite"></div>
+
+    <script src="/static/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+    <script type="module" src="/static/js/app.js"></script>
+  </body>
+</html>

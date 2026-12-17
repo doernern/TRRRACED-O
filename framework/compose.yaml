@@ -1,0 +1,43 @@
+services:
+  web:
+    build: .
+    container_name: stress_web
+
+    environment:
+      APP_MODE: ${APP_MODE:-auto}
+      GRAPHDB_REPOSITORY: ${GRAPHDB_REPOSITORY:-trrraced}
+      GRAPHDB_URL: ${GRAPHDB_URL:-http://graphdb:7200}
+      GRAPHDB_TIMEOUT: ${GRAPHDB_TIMEOUT:-15}
+      GRAPHDB_CONNECT_TIMEOUT: ${GRAPHDB_CONNECT_TIMEOUT:-2}
+
+    ports:
+      - "127.0.0.1:8080:8080"
+
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8080/api/health', timeout=3)"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 15s
+
+    restart: unless-stopped
+
+    volumes:
+      - ./buzzer:/workspace/app/static/audio:ro
+
+  graphdb:
+    image: ontotext/graphdb:10.8.14
+    container_name: stress_graphdb
+
+    ports:
+      - "127.0.0.1:7200:7200"
+
+    volumes:
+      - graphdb-home:/opt/graphdb/home
+
+    stop_grace_period: 60s
+
+    restart: unless-stopped
+
+volumes:
+  graphdb-home:

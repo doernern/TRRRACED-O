@@ -1,0 +1,12 @@
+.git
+*.zip
+node_modules
+__pycache__
+.pytest_cache
+*.pyc
+.DS_Store
+
+backups/
+*.trig
+*.nq
+TRRRACED-emergency-*.json
