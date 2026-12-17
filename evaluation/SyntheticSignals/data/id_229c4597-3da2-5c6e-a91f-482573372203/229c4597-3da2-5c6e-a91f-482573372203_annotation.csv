@@ -1,0 +1,36 @@
+timestamp,Button Name
+2026-11-16 12:42:39.436000+00:00,Baseline Start (Start of Experiment)
+2026-11-16 12:42:41.436000+00:00,Sitting
+2026-11-16 12:52:49.270000+00:00,Baseline Stop
+2026-11-16 12:53:45.407000+00:00,Self-Report: Start
+2026-11-16 12:55:08.771000+00:00,Self-Report: Stop
+2026-11-16 12:55:42.845000+00:00,Cognitive: Introduction
+2026-11-16 12:57:32.783000+00:00,Cognitive: Start
+2026-11-16 13:02:38.287000+00:00,Cognitive: Stop
+2026-11-16 13:03:23.130000+00:00,Self-Report: Start
+2026-11-16 13:04:37.870000+00:00,Self-Report: Stop
+2026-11-16 13:05:00.292000+00:00,Rest: Start
+2026-11-16 13:11:21.464000+00:00,Rest: Stop
+2026-11-16 13:12:06.308000+00:00,Combination: Introduction
+2026-11-16 13:15:05.684000+00:00,Combination: Start
+2026-11-16 13:20:14.846000+00:00,Combination: Stop
+2026-11-16 13:20:44.091000+00:00,Self-Report: Start
+2026-11-16 13:21:32.834000+00:00,Self-Report: Stop
+2026-11-16 13:21:47.457000+00:00,Rest: Start
+2026-11-16 13:25:56.044000+00:00,Rest: Stop
+2026-11-16 13:26:25.290000+00:00,Public Speaking: Introduction
+2026-11-16 13:28:22.273000+00:00,Public Speaking Start
+2026-11-16 13:33:49.716000+00:00,Public Speaking Stop
+2026-11-16 13:34:16.282000+00:00,Self-Report: Start
+2026-11-16 13:35:00.558000+00:00,Self-Report: Stop
+2026-11-16 13:35:13.841000+00:00,Rest: Start
+2026-11-16 13:38:59.652000+00:00,Rest: Stop
+2026-11-16 13:39:26.218000+00:00,Physical: Introduction
+2026-11-16 13:41:12.483000+00:00,Physical: Start
+2026-11-16 13:51:18.723000+00:00,Physical: Stop
+2026-11-16 13:51:51.349000+00:00,Self-Report: Start
+2026-11-16 13:52:45.726000+00:00,Self-Report: Stop
+2026-11-16 13:53:02.040000+00:00,Rest: Start
+2026-11-16 13:57:39.364000+00:00,Rest: Stop
+2026-11-16 13:58:11.991000+00:00,Debriefing/Recovery Start
+2026-11-16 14:00:22.497000+00:00,Debriefing/Recovery Stop (End of Experiment)

@@ -1,0 +1,3060 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ex: <https://example.org/trrraced-test/> .
+@prefix qudt: <http://qudt.org/schema/qudt/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema1: <http://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix sosa: <http://www.w3.org/ns/sosa/> .
+@prefix stress: <https://www.w3id.org/TRRRACED-O#> .
+@prefix time: <http://www.w3.org/2006/time#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:study a stress:Study ;
+    rdfs:label "StressResponseStudy" ;
+    dcterms:creator "Data Engineering" ;
+    dcterms:description "This is a description of the stress response study." ;
+    dcterms:hasPart <https://example.org/trrraced-test/document/briefing>,
+        <https://example.org/trrraced-test/document/debriefing>,
+        <https://example.org/trrraced-test/document/ethicalReview> ;
+    dcterms:identifier "StressResponseStudy" ;
+    dcterms:subject "Stress, psychological signals" ;
+    stress:hasParticipantInformation <https://example.org/trrraced-test/document/briefing>,
+        <https://example.org/trrraced-test/document/debriefing> ;
+    stress:hasStudyProtocol ex:protocol .
+
+<https://example.org/trrraced-test/annotation/S_15/1/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_15/1/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_15/1/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_15/1/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T12:42:54.415Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/1/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T12:52:49.270Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/10/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_15/10/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_15/10/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_15/10/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:02:45.049Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/10/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:03:24.746Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/11/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_15/11/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_15/11/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_15/11/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:03:24.746Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/11/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:03:32.344Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/12/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_15/12/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_15/12/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_15/12/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:03:32.344Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/12/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:03:54.083Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/13/hasTime> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:03:44.867Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/14/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_15/14/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_15/14/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_15/14/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:04:00.476Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/14/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:09:06.514Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/15/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_15/15/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_15/15/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_15/15/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:10:08.919Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/15/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:14:37.206Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/16/hasTime> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:14:58.900Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/17/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_15/17/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_15/17/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_15/17/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:15:05.684Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/17/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:16:54.703Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/18/hasTime> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:15:35.343Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/19/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_15/19/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_15/19/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_15/19/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:16:54.703Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/19/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:20:14.846Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/2/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_15/2/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_15/2/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_15/2/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T12:53:45.407Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/2/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T12:55:08.771Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/20/hasTime> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:17:47.590Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/21/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_15/21/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_15/21/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_15/21/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:20:32.465Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/21/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:20:34.200Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/22/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_15/22/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_15/22/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_15/22/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:20:34.200Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/22/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:21:18.392Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/23/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_15/23/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_15/23/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_15/23/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:21:19.979Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/23/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:26:34.504Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/24/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_15/24/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_15/24/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_15/24/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:26:39.830Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/24/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:26:51.408Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/25/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_15/25/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_15/25/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_15/25/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:26:51.408Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/25/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:26:53.022Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/26/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_15/26/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_15/26/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_15/26/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:26:53.022Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/26/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:28:18.645Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/27/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_15/27/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_15/27/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_15/27/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:28:22.273Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/27/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:33:49.716Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/28/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_15/28/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_15/28/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_15/28/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:33:55.889Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/28/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:34:11.734Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/29/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_15/29/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_15/29/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_15/29/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:34:11.734Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/29/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:34:12.673Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/3/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_15/3/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_15/3/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_15/3/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T12:55:13.133Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/3/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T12:55:42.845Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/30/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_15/30/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_15/30/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_15/30/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:34:12.673Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/30/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:34:42.035Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/31/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_15/31/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_15/31/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_15/31/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:34:49.334Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/31/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:39:56.794Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/32/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_15/32/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_15/32/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_15/32/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:40:00.947Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/32/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:40:11.309Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/33/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_15/33/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_15/33/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_15/33/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:40:11.309Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/33/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:41:09.150Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/34/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_15/34/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_15/34/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_15/34/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:41:12.483Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/34/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:51:16.514Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/35/hasTime> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:41:24.800Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/36/hasTime> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:43:19.587Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/37/hasTime> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:45:20.991Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/38/hasTime> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:47:22.323Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/39/hasTime> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:49:21.055Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/4/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_15/4/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_15/4/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_15/4/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T12:55:42.845Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/4/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T12:57:20.213Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/40/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_15/40/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_15/40/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_15/40/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:51:16.514Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/40/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:51:18.723Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/41/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_15/41/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_15/41/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_15/41/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:51:21.984Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/41/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:51:31.589Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/42/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_15/42/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_15/42/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_15/42/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:51:31.589Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/42/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:51:39.846Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/43/hasTime> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:51:35.369Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/44/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_15/44/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_15/44/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_15/44/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:51:39.846Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/44/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:51:55.551Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/45/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_15/45/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_15/45/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_15/45/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:51:55.551Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/45/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:52:23.490Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/46/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_15/46/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_15/46/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_15/46/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:52:25.464Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/46/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:57:32.564Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/47/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_15/47/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_15/47/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_15/47/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:57:34.499Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/47/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T14:00:22.497Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/5/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_15/5/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_15/5/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_15/5/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T12:57:32.783Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/5/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:02:38.287Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/6/hasTime> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T12:58:43.944Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/7/hasTime> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T12:59:36.903Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/8/hasTime> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:00:11.399Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_15/9/hasTime> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:00:49.896Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/1/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_20/1/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_20/1/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_20/1/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T12:45:09.531Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/1/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T12:55:10.407Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/10/hasTime> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:03:52.658Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/11/hasTime> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:04:12.022Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/12/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_20/12/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_20/12/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_20/12/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:04:24.022Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/12/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:04:33.877Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/13/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_20/13/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_20/13/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_20/13/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:04:33.877Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/13/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:04:54.797Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/14/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_20/14/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_20/14/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_20/14/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:04:54.797Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/14/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:05:15.209Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/15/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_20/15/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_20/15/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_20/15/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:05:22.661Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/15/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:10:26.628Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/16/hasTime> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:09:22.430Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/17/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_20/17/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_20/17/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_20/17/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:10:42.299Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/17/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:10:44.251Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/18/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_20/18/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_20/18/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_20/18/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:10:44.251Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/18/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:16:29.927Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/19/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_20/19/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_20/19/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_20/19/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:18:40.924Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/19/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:23:52.187Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/2/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_20/2/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_20/2/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_20/2/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T12:56:15.144Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/2/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T12:56:48.753Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/20/hasTime> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:19:00.787Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/21/hasTime> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:21:27.549Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/22/hasTime> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:23:27.942Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/23/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_20/23/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_20/23/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_20/23/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:24:19.546Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/23/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:24:29.886Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/24/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_20/24/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_20/24/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_20/24/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:24:33.712Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/24/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:24:35.994Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/25/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_20/25/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_20/25/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_20/25/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:24:35.994Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/25/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:29:43.811Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/26/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_20/26/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_20/26/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_20/26/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:29:45.662Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/26/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:29:47.012Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/27/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_20/27/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_20/27/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_20/27/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:29:47.012Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/27/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:30:18.392Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/28/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_20/28/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_20/28/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_20/28/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:30:18.392Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/28/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:30:30.392Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/29/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_20/29/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_20/29/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_20/29/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:30:35.926Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/29/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:40:44.267Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/3/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_20/3/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_20/3/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_20/3/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T12:56:50.234Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/3/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T12:56:51.701Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/30/hasTime> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:31:28.050Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/31/hasTime> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:32:42.785Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/32/hasTime> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:32:59.976Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/33/hasTime> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:34:43.297Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/34/hasTime> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:36:44.000Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/35/hasTime> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:38:47.386Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/36/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_20/36/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_20/36/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_20/36/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:41:18.313Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/36/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:41:20.801Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/37/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_20/37/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_20/37/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_20/37/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:41:20.801Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/37/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:41:25.221Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/38/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_20/38/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_20/38/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_20/38/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:41:25.221Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/38/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:41:50.801Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/39/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_20/39/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_20/39/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_20/39/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:41:57.652Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/39/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:47:03.545Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/4/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_20/4/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_20/4/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_20/4/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T12:56:51.701Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/4/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T12:57:31.112Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/40/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_20/40/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_20/40/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_20/40/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:47:09.100Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/40/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:47:10.015Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/41/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_20/41/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_20/41/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_20/41/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:47:10.015Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/41/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:47:19.525Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/42/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_20/42/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_20/42/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_20/42/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:47:19.525Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/42/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:47:20.955Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/43/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_20/43/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_20/43/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_20/43/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:47:20.955Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/43/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:49:14.964Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/44/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_20/44/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_20/44/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_20/44/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:49:19.116Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/44/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:54:42.824Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/45/hasTime> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:50:14.461Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/46/hasTime> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:50:33.696Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/47/hasTime> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:52:12.668Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/48/hasTime> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:53:36.727Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/49/hasTime> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:54:03.161Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/5/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_20/5/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_20/5/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_20/5/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T12:57:31.112Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/5/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T12:57:32.624Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/50/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_20/50/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_20/50/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_20/50/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:54:49.428Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/50/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:54:57.270Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/51/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_20/51/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_20/51/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_20/51/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:54:57.270Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/51/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:55:11.104Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/52/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_20/52/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_20/52/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_20/52/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:55:11.104Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/52/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:55:26.361Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/53/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_20/53/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_20/53/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_20/53/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:55:35.687Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/53/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T14:01:02.650Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/54/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_20/54/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_20/54/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_20/54/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T14:01:06.618Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/54/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T14:03:05.032Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/6/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_20/6/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_20/6/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_20/6/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T12:57:32.624Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/6/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T12:58:59.904Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/7/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/annotation/S_20/7/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/annotation/S_20/7/interval/hasEnd> .
+
+<https://example.org/trrraced-test/annotation/S_20/7/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T12:59:15.949Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/7/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:04:17.806Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/8/hasTime> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:00:47.389Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/annotation/S_20/9/hasTime> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:03:41.295Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/device/DEV-001> a stress:Device ;
+    rdfs:label "Corsano CardioWatch 287-2 Bracelet" ;
+    dcterms:description "The Corsano CardioWatch 287-2 is an EU MDR-certified wristband for the wireless remote monitoring of adults (aged 18 and over) in home and healthcare settings. It works in conjunction with a mobile app (in patient or healthcare professional mode) and a web portal." ;
+    dcterms:identifier "DEV-001" ;
+    sosa:hosts <https://example.org/trrraced-test/sensor/DEV-001/SEN-001>,
+        <https://example.org/trrraced-test/sensor/DEV-001/SEN-002>,
+        <https://example.org/trrraced-test/sensor/DEV-001/SEN-004>,
+        <https://example.org/trrraced-test/sensor/DEV-001/SEN-005> .
+
+<https://example.org/trrraced-test/device/DEV-002> a stress:Device ;
+    rdfs:label "EC-12S Resting and Stress ECG System" ;
+    dcterms:description """Twelve channel Resting and Stress ECG with built-in blood pressure monitor from LabTech.
+
+https://www.labtech.hu/en/product/stress-test-ecg-systems/ec-12s/""" ;
+    dcterms:identifier "DEV-002" ;
+    sosa:hosts <https://example.org/trrraced-test/sensor/DEV-002/SEN-001> .
+
+<https://example.org/trrraced-test/media/S_15/hr> a schema1:MediaObject ;
+    schema1:contentUrl <signals/S_15_hr.csv> ;
+    schema1:encodingFormat "text/csv" .
+
+<https://example.org/trrraced-test/media/S_15/ppg> a schema1:MediaObject ;
+    schema1:contentUrl <signals/S_15_ppg.csv> ;
+    schema1:encodingFormat "text/csv" .
+
+<https://example.org/trrraced-test/media/S_20/hr> a schema1:MediaObject ;
+    schema1:contentUrl <signals/S_20_hr.csv> ;
+    schema1:encodingFormat "text/csv" .
+
+<https://example.org/trrraced-test/media/S_20/ppg> a schema1:MediaObject ;
+    schema1:contentUrl <signals/S_20_ppg.csv> ;
+    schema1:encodingFormat "text/csv" .
+
+<https://example.org/trrraced-test/participant/S_15/heightCm> a qudt:QuantityValue ;
+    qudt:numericValue 166 ;
+    qudt:unit <http://qudt.org/vocab/unit/CentiM> .
+
+<https://example.org/trrraced-test/participant/S_15/weightKg> a qudt:QuantityValue ;
+    qudt:numericValue 65 ;
+    qudt:unit <http://qudt.org/vocab/unit/KiloGM> .
+
+<https://example.org/trrraced-test/participant/S_20/heightCm> a qudt:QuantityValue ;
+    qudt:numericValue 193 ;
+    qudt:unit <http://qudt.org/vocab/unit/CentiM> .
+
+<https://example.org/trrraced-test/participant/S_20/weightKg> a qudt:QuantityValue ;
+    qudt:numericValue 88 ;
+    qudt:unit <http://qudt.org/vocab/unit/KiloGM> .
+
+<https://example.org/trrraced-test/phase/S_15/1> a stress:Intervention ;
+    dcterms:identifier "S_15-phase-01" ;
+    stress:hasAnnotation <https://example.org/trrraced-test/annotation/S_15/1> ;
+    stress:hasInterventionKind stress:BaselineKind ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/phase/S_15/1/interval> ;
+    stress:interventionOrder "1"^^xsd:positiveInteger ;
+    stress:isAppliedTo <https://example.org/trrraced-test/participant/S_15> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/recording/S_15/hr> ;
+    stress:occursInSession <https://example.org/trrraced-test/session/S_15> .
+
+<https://example.org/trrraced-test/phase/S_15/1/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/phase/S_15/1/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/phase/S_15/1/interval/hasEnd> .
+
+<https://example.org/trrraced-test/phase/S_15/1/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T12:42:39.436Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_15/1/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T12:52:49.270Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_15/10/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/phase/S_15/10/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/phase/S_15/10/interval/hasEnd> .
+
+<https://example.org/trrraced-test/phase/S_15/10/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:21:19.979Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_15/10/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:26:34.504Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_15/11/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/phase/S_15/11/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/phase/S_15/11/interval/hasEnd> .
+
+<https://example.org/trrraced-test/phase/S_15/11/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:26:53.022Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_15/11/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:28:18.645Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_15/12/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/phase/S_15/12/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/phase/S_15/12/interval/hasEnd> .
+
+<https://example.org/trrraced-test/phase/S_15/12/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:28:22.273Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_15/12/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:33:49.716Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_15/13/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/phase/S_15/13/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/phase/S_15/13/interval/hasEnd> .
+
+<https://example.org/trrraced-test/phase/S_15/13/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:34:11.734Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_15/13/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:34:42.035Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_15/14/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/phase/S_15/14/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/phase/S_15/14/interval/hasEnd> .
+
+<https://example.org/trrraced-test/phase/S_15/14/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:34:49.334Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_15/14/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:39:56.794Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_15/15/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/phase/S_15/15/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/phase/S_15/15/interval/hasEnd> .
+
+<https://example.org/trrraced-test/phase/S_15/15/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:40:11.309Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_15/15/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:41:09.150Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_15/16/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/phase/S_15/16/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/phase/S_15/16/interval/hasEnd> .
+
+<https://example.org/trrraced-test/phase/S_15/16/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:41:12.483Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_15/16/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:51:18.723Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_15/17/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/phase/S_15/17/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/phase/S_15/17/interval/hasEnd> .
+
+<https://example.org/trrraced-test/phase/S_15/17/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:51:55.551Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_15/17/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:52:23.490Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_15/18/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/phase/S_15/18/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/phase/S_15/18/interval/hasEnd> .
+
+<https://example.org/trrraced-test/phase/S_15/18/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:52:25.464Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_15/18/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:57:32.564Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_15/19/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/phase/S_15/19/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/phase/S_15/19/interval/hasEnd> .
+
+<https://example.org/trrraced-test/phase/S_15/19/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:57:34.499Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_15/19/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T14:00:22.497Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_15/2/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/phase/S_15/2/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/phase/S_15/2/interval/hasEnd> .
+
+<https://example.org/trrraced-test/phase/S_15/2/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T12:53:45.407Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_15/2/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T12:55:08.771Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_15/3/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/phase/S_15/3/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/phase/S_15/3/interval/hasEnd> .
+
+<https://example.org/trrraced-test/phase/S_15/3/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T12:55:42.845Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_15/3/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T12:57:20.213Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_15/4/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/phase/S_15/4/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/phase/S_15/4/interval/hasEnd> .
+
+<https://example.org/trrraced-test/phase/S_15/4/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T12:57:32.783Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_15/4/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:02:38.287Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_15/5/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/phase/S_15/5/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/phase/S_15/5/interval/hasEnd> .
+
+<https://example.org/trrraced-test/phase/S_15/5/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:03:32.344Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_15/5/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:03:54.083Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_15/6/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/phase/S_15/6/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/phase/S_15/6/interval/hasEnd> .
+
+<https://example.org/trrraced-test/phase/S_15/6/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:04:00.476Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_15/6/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:09:06.514Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_15/7/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/phase/S_15/7/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/phase/S_15/7/interval/hasEnd> .
+
+<https://example.org/trrraced-test/phase/S_15/7/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:10:08.919Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_15/7/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:14:37.206Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_15/8/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/phase/S_15/8/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/phase/S_15/8/interval/hasEnd> .
+
+<https://example.org/trrraced-test/phase/S_15/8/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:15:05.684Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_15/8/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:20:14.846Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_15/9/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/phase/S_15/9/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/phase/S_15/9/interval/hasEnd> .
+
+<https://example.org/trrraced-test/phase/S_15/9/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:20:32.465Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_15/9/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T13:21:18.392Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_20/1> a stress:Intervention ;
+    dcterms:identifier "S_20-phase-01" ;
+    stress:hasAnnotation <https://example.org/trrraced-test/annotation/S_20/1> ;
+    stress:hasInterventionKind stress:BaselineKind ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/phase/S_20/1/interval> ;
+    stress:interventionOrder "1"^^xsd:positiveInteger ;
+    stress:isAppliedTo <https://example.org/trrraced-test/participant/S_20> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/recording/S_20/hr> ;
+    stress:occursInSession <https://example.org/trrraced-test/session/S_20> .
+
+<https://example.org/trrraced-test/phase/S_20/1/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/phase/S_20/1/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/phase/S_20/1/interval/hasEnd> .
+
+<https://example.org/trrraced-test/phase/S_20/1/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T12:45:04.875Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_20/1/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T12:55:10.407Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_20/10/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/phase/S_20/10/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/phase/S_20/10/interval/hasEnd> .
+
+<https://example.org/trrraced-test/phase/S_20/10/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:24:33.712Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_20/10/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:29:43.811Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_20/11/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/phase/S_20/11/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/phase/S_20/11/interval/hasEnd> .
+
+<https://example.org/trrraced-test/phase/S_20/11/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:30:18.392Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_20/11/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:30:30.392Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_20/12/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/phase/S_20/12/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/phase/S_20/12/interval/hasEnd> .
+
+<https://example.org/trrraced-test/phase/S_20/12/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:30:35.926Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_20/12/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:40:44.267Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_20/13/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/phase/S_20/13/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/phase/S_20/13/interval/hasEnd> .
+
+<https://example.org/trrraced-test/phase/S_20/13/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:41:25.221Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_20/13/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:41:50.801Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_20/14/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/phase/S_20/14/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/phase/S_20/14/interval/hasEnd> .
+
+<https://example.org/trrraced-test/phase/S_20/14/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:41:57.652Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_20/14/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:47:03.545Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_20/15/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/phase/S_20/15/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/phase/S_20/15/interval/hasEnd> .
+
+<https://example.org/trrraced-test/phase/S_20/15/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:47:20.955Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_20/15/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:49:14.964Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_20/16/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/phase/S_20/16/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/phase/S_20/16/interval/hasEnd> .
+
+<https://example.org/trrraced-test/phase/S_20/16/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:49:19.116Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_20/16/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:54:42.824Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_20/17/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/phase/S_20/17/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/phase/S_20/17/interval/hasEnd> .
+
+<https://example.org/trrraced-test/phase/S_20/17/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:55:11.104Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_20/17/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:55:26.361Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_20/18/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/phase/S_20/18/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/phase/S_20/18/interval/hasEnd> .
+
+<https://example.org/trrraced-test/phase/S_20/18/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:55:35.687Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_20/18/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T14:01:02.650Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_20/19/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/phase/S_20/19/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/phase/S_20/19/interval/hasEnd> .
+
+<https://example.org/trrraced-test/phase/S_20/19/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T14:01:06.618Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_20/19/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T14:03:05.032Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_20/2/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/phase/S_20/2/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/phase/S_20/2/interval/hasEnd> .
+
+<https://example.org/trrraced-test/phase/S_20/2/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T12:56:15.144Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_20/2/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T12:56:48.753Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_20/3/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/phase/S_20/3/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/phase/S_20/3/interval/hasEnd> .
+
+<https://example.org/trrraced-test/phase/S_20/3/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T12:57:32.624Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_20/3/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T12:58:59.904Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_20/4/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/phase/S_20/4/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/phase/S_20/4/interval/hasEnd> .
+
+<https://example.org/trrraced-test/phase/S_20/4/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T12:59:15.949Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_20/4/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:04:17.806Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_20/5/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/phase/S_20/5/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/phase/S_20/5/interval/hasEnd> .
+
+<https://example.org/trrraced-test/phase/S_20/5/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:04:54.797Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_20/5/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:05:15.209Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_20/6/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/phase/S_20/6/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/phase/S_20/6/interval/hasEnd> .
+
+<https://example.org/trrraced-test/phase/S_20/6/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:05:22.661Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_20/6/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:10:26.628Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_20/7/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/phase/S_20/7/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/phase/S_20/7/interval/hasEnd> .
+
+<https://example.org/trrraced-test/phase/S_20/7/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:10:44.251Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_20/7/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:16:29.927Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_20/8/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/phase/S_20/8/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/phase/S_20/8/interval/hasEnd> .
+
+<https://example.org/trrraced-test/phase/S_20/8/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:18:40.924Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_20/8/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:23:52.187Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_20/9/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/phase/S_20/9/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/phase/S_20/9/interval/hasEnd> .
+
+<https://example.org/trrraced-test/phase/S_20/9/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:24:19.546Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/phase/S_20/9/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T13:24:29.886Z"^^xsd:dateTimeStamp .
+
+ex:protocol a stress:StudyProtocol ;
+    stress:baselineSelfReportInstrument <https://example.org/trrraced-test/instrument/SR-004> ;
+    stress:definesStimulus <https://example.org/trrraced-test/stimulus/MentalArithmetic>,
+        <https://example.org/trrraced-test/stimulus/PhysicalActivity>,
+        <https://example.org/trrraced-test/stimulus/PhysicalAndCognitive>,
+        <https://example.org/trrraced-test/stimulus/PublicSpeaking> ;
+    stress:hasExperimentalSession <https://example.org/trrraced-test/session/S_15>,
+        <https://example.org/trrraced-test/session/S_20> ;
+    stress:hasStimulusReportLink <https://example.org/trrraced-test/report-link/MentalArithmetic>,
+        <https://example.org/trrraced-test/report-link/PhysicalActivity>,
+        <https://example.org/trrraced-test/report-link/PhysicalAndCognitive>,
+        <https://example.org/trrraced-test/report-link/PublicSpeaking> ;
+    stress:offersSelfReportInstrument <https://example.org/trrraced-test/instrument/SR-004> ;
+    stress:usesDevice <https://example.org/trrraced-test/device/DEV-001>,
+        <https://example.org/trrraced-test/device/DEV-002> .
+
+<https://example.org/trrraced-test/recording/S_15/hr/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/recording/S_15/hr/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/recording/S_15/hr/interval/hasEnd> .
+
+<https://example.org/trrraced-test/recording/S_15/hr/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T12:42:39.436Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/recording/S_15/hr/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T14:00:22.497Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/recording/S_15/hr/rate> a qudt:QuantityValue ;
+    qudt:numericValue 1 ;
+    qudt:unit <http://qudt.org/vocab/unit/HZ> .
+
+<https://example.org/trrraced-test/recording/S_15/ppg/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/recording/S_15/ppg/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/recording/S_15/ppg/interval/hasEnd> .
+
+<https://example.org/trrraced-test/recording/S_15/ppg/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T12:42:39.436Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/recording/S_15/ppg/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T14:00:22.497Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/recording/S_15/ppg/rate> a qudt:QuantityValue ;
+    qudt:numericValue 32 ;
+    qudt:unit <http://qudt.org/vocab/unit/HZ> .
+
+<https://example.org/trrraced-test/recording/S_20/hr/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/recording/S_20/hr/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/recording/S_20/hr/interval/hasEnd> .
+
+<https://example.org/trrraced-test/recording/S_20/hr/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T12:45:04.875Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/recording/S_20/hr/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T14:03:05.032Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/recording/S_20/hr/rate> a qudt:QuantityValue ;
+    qudt:numericValue 1 ;
+    qudt:unit <http://qudt.org/vocab/unit/HZ> .
+
+<https://example.org/trrraced-test/recording/S_20/ppg/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/recording/S_20/ppg/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/recording/S_20/ppg/interval/hasEnd> .
+
+<https://example.org/trrraced-test/recording/S_20/ppg/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T12:45:04.875Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/recording/S_20/ppg/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T14:03:05.032Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/recording/S_20/ppg/rate> a qudt:QuantityValue ;
+    qudt:numericValue 32 ;
+    qudt:unit <http://qudt.org/vocab/unit/HZ> .
+
+<https://example.org/trrraced-test/report-link/MentalArithmetic> a stress:StimulusReportLink ;
+    stress:linkInstrument <https://example.org/trrraced-test/instrument/SR-004> ;
+    stress:linkStimulus <https://example.org/trrraced-test/stimulus/MentalArithmetic> .
+
+<https://example.org/trrraced-test/report-link/PhysicalActivity> a stress:StimulusReportLink ;
+    stress:linkInstrument <https://example.org/trrraced-test/instrument/SR-004> ;
+    stress:linkStimulus <https://example.org/trrraced-test/stimulus/PhysicalActivity> .
+
+<https://example.org/trrraced-test/report-link/PhysicalAndCognitive> a stress:StimulusReportLink ;
+    stress:linkInstrument <https://example.org/trrraced-test/instrument/SR-004> ;
+    stress:linkStimulus <https://example.org/trrraced-test/stimulus/PhysicalAndCognitive> .
+
+<https://example.org/trrraced-test/report-link/PublicSpeaking> a stress:StimulusReportLink ;
+    stress:linkInstrument <https://example.org/trrraced-test/instrument/SR-004> ;
+    stress:linkStimulus <https://example.org/trrraced-test/stimulus/PublicSpeaking> .
+
+<https://example.org/trrraced-test/sensor/DEV-001/SEN-001/rate> a qudt:QuantityValue ;
+    qudt:numericValue 64 ;
+    qudt:unit <http://qudt.org/vocab/unit/HZ> .
+
+<https://example.org/trrraced-test/sensor/DEV-001/SEN-002> a sosa:Sensor ;
+    rdfs:label "Accelerometer (ACC)" ;
+    dcterms:identifier "SEN-002" ;
+    stress:samplingFrequency <https://example.org/trrraced-test/sensor/DEV-001/SEN-002/rate> ;
+    stress:sensorPlacement "wrist non-dominant hand" .
+
+<https://example.org/trrraced-test/sensor/DEV-001/SEN-002/rate> a qudt:QuantityValue ;
+    qudt:numericValue 32 ;
+    qudt:unit <http://qudt.org/vocab/unit/HZ> .
+
+<https://example.org/trrraced-test/sensor/DEV-001/SEN-004> a sosa:Sensor ;
+    rdfs:label "Skin temperature" ;
+    dcterms:identifier "SEN-004" ;
+    stress:samplingFrequency <https://example.org/trrraced-test/sensor/DEV-001/SEN-004/rate> ;
+    stress:sensorPlacement "wrist non-dominant hand" .
+
+<https://example.org/trrraced-test/sensor/DEV-001/SEN-004/rate> a qudt:QuantityValue ;
+    qudt:numericValue 1 ;
+    qudt:unit <http://qudt.org/vocab/unit/HZ> .
+
+<https://example.org/trrraced-test/sensor/DEV-001/SEN-005> a sosa:Sensor ;
+    rdfs:label "Galvanic skin response (GSR)" ;
+    dcterms:identifier "SEN-005" ;
+    stress:samplingFrequency <https://example.org/trrraced-test/sensor/DEV-001/SEN-005/rate> ;
+    stress:sensorPlacement "wrist non-dominant hand" .
+
+<https://example.org/trrraced-test/sensor/DEV-001/SEN-005/rate> a qudt:QuantityValue ;
+    qudt:numericValue 25 ;
+    qudt:unit <http://qudt.org/vocab/unit/HZ> .
+
+<https://example.org/trrraced-test/sensor/DEV-002/SEN-001> a sosa:Sensor ;
+    rdfs:label "12-lead ECG" ;
+    dcterms:identifier "SEN-001" ;
+    stress:samplingFrequency <https://example.org/trrraced-test/sensor/DEV-002/SEN-001/rate> ;
+    stress:sensorPlacement "Mason-Likar system" .
+
+<https://example.org/trrraced-test/sensor/DEV-002/SEN-001/rate> a qudt:QuantityValue ;
+    qudt:numericValue 1000 ;
+    qudt:unit <http://qudt.org/vocab/unit/HZ> .
+
+<https://example.org/trrraced-test/session/S_15/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/session/S_15/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/session/S_15/interval/hasEnd> .
+
+<https://example.org/trrraced-test/session/S_15/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T12:42:39.436Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/session/S_15/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T14:00:22.497Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/session/S_20/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/session/S_20/interval/hasBeginning> ;
+    time:hasEnd <https://example.org/trrraced-test/session/S_20/interval/hasEnd> .
+
+<https://example.org/trrraced-test/session/S_20/interval/hasBeginning> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T12:45:04.875Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/session/S_20/interval/hasEnd> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T14:03:05.032Z"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/target/MentalArithmetic> a stress:Target ;
+    rdfs:label "Cognitive stress" .
+
+<https://example.org/trrraced-test/target/PhysicalActivity> a stress:Target ;
+    rdfs:label "Physical stress" .
+
+<https://example.org/trrraced-test/target/PhysicalAndCognitive> a stress:Target ;
+    rdfs:label "combination of physical and cognitive test" .
+
+<https://example.org/trrraced-test/target/PublicSpeaking> a stress:Target ;
+    rdfs:label "Socio-evaluative stress" .
+
+ex:ProtocolTimingDeviation a skos:Concept ;
+    skos:prefLabel "Protocol timing deviation"@en .
+
+<https://example.org/trrraced-test/annotation/S_15/10> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_15-ann-10" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_15/10/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_15/11> ;
+    stress:postureValue stress:Walking .
+
+<https://example.org/trrraced-test/annotation/S_15/11> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_15-ann-11" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_15/11/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/phase/S_15/5> ;
+    stress:postureValue stress:Sitting .
+
+<https://example.org/trrraced-test/annotation/S_15/16> a stress:AnnotationRecording,
+        stress:CommentAnnotation ;
+    dcterms:identifier "S_15-ann-16" ;
+    time:hasTime <https://example.org/trrraced-test/annotation/S_15/16/hasTime> ;
+    stress:afterCompletion false ;
+    stress:annotationType stress:Comment ;
+    stress:commentText "3 speed" ;
+    stress:nextInTimeline <https://example.org/trrraced-test/phase/S_15/8> .
+
+<https://example.org/trrraced-test/annotation/S_15/24> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_15-ann-24" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_15/24/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_15/25> ;
+    stress:postureValue stress:Walking .
+
+<https://example.org/trrraced-test/annotation/S_15/25> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_15-ann-25" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_15/25/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/phase/S_15/11> ;
+    stress:postureValue stress:Standing .
+
+<https://example.org/trrraced-test/annotation/S_15/28> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_15-ann-28" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_15/28/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/phase/S_15/13> ;
+    stress:postureValue stress:Walking .
+
+<https://example.org/trrraced-test/annotation/S_15/3> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_15-ann-03" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_15/3/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/phase/S_15/3> ;
+    stress:postureValue stress:Walking .
+
+<https://example.org/trrraced-test/annotation/S_15/32> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_15-ann-32" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_15/32/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/phase/S_15/15> ;
+    stress:postureValue stress:Standing .
+
+<https://example.org/trrraced-test/annotation/S_15/41> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_15-ann-41" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_15/41/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_15/42> ;
+    stress:postureValue stress:Walking .
+
+<https://example.org/trrraced-test/annotation/S_15/42> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_15-ann-42" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_15/42/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_15/43> ;
+    stress:postureValue stress:Standing .
+
+<https://example.org/trrraced-test/annotation/S_15/43> a stress:AnnotationRecording,
+        stress:CommentAnnotation ;
+    dcterms:identifier "S_15-ann-43" ;
+    time:hasTime <https://example.org/trrraced-test/annotation/S_15/43/hasTime> ;
+    stress:afterCompletion false ;
+    stress:annotationType stress:Comment ;
+    stress:commentText "drinking" ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_15/44> .
+
+<https://example.org/trrraced-test/annotation/S_15/44> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_15-ann-44" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_15/44/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/phase/S_15/17> ;
+    stress:postureValue stress:Sitting .
+
+<https://example.org/trrraced-test/annotation/S_20/12> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_20-ann-12" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_20/12/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_20/13> ;
+    stress:postureValue stress:Walking .
+
+<https://example.org/trrraced-test/annotation/S_20/13> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_20-ann-13" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_20/13/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/phase/S_20/5> ;
+    stress:postureValue stress:Sitting .
+
+<https://example.org/trrraced-test/annotation/S_20/17> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_20-ann-17" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_20/17/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/phase/S_20/7> ;
+    stress:postureValue stress:Standing .
+
+<https://example.org/trrraced-test/annotation/S_20/26> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_20-ann-26" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_20/26/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_20/27> ;
+    stress:postureValue stress:Standing .
+
+<https://example.org/trrraced-test/annotation/S_20/27> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_20-ann-27" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_20/27/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/phase/S_20/11> ;
+    stress:postureValue stress:Walking .
+
+<https://example.org/trrraced-test/annotation/S_20/3> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_20-ann-03" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_20/3/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_20/4> ;
+    stress:postureValue stress:Standing .
+
+<https://example.org/trrraced-test/annotation/S_20/36> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_20-ann-36" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_20/36/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_20/37> ;
+    stress:postureValue stress:Standing .
+
+<https://example.org/trrraced-test/annotation/S_20/37> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_20-ann-37" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_20/37/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/phase/S_20/13> ;
+    stress:postureValue stress:Sitting .
+
+<https://example.org/trrraced-test/annotation/S_20/4> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_20-ann-04" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_20/4/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_20/5> ;
+    stress:postureValue stress:Walking .
+
+<https://example.org/trrraced-test/annotation/S_20/40> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_20-ann-40" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_20/40/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_20/41> ;
+    stress:postureValue stress:Standing .
+
+<https://example.org/trrraced-test/annotation/S_20/41> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_20-ann-41" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_20/41/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_20/42> ;
+    stress:postureValue stress:Walking .
+
+<https://example.org/trrraced-test/annotation/S_20/42> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_20-ann-42" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_20/42/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/phase/S_20/15> ;
+    stress:postureValue stress:Standing .
+
+<https://example.org/trrraced-test/annotation/S_20/5> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_20-ann-05" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_20/5/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/phase/S_20/3> ;
+    stress:postureValue stress:Standing .
+
+<https://example.org/trrraced-test/annotation/S_20/50> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_20-ann-50" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_20/50/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_20/51> ;
+    stress:postureValue stress:Walking .
+
+<https://example.org/trrraced-test/annotation/S_20/51> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_20-ann-51" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_20/51/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/phase/S_20/17> ;
+    stress:postureValue stress:Sitting .
+
+<https://example.org/trrraced-test/document/briefing> a schema1:MediaObject,
+        stress:Briefing,
+        stress:ParticipantInformation ;
+    rdfs:label "Briefing" ;
+    dcterms:identifier "briefing" ;
+    dcterms:references "/api/participant-information-files/924f1b587cc9cab4c0cb8680e6d2f8121dcbe6a0e710a5c9d637bae951219afa.pdf"^^xsd:anyURI ;
+    schema1:contentUrl "/api/participant-information-files/924f1b587cc9cab4c0cb8680e6d2f8121dcbe6a0e710a5c9d637bae951219afa.pdf"^^xsd:anyURI ;
+    schema1:encodingFormat "application/pdf" .
+
+<https://example.org/trrraced-test/document/debriefing> a schema1:MediaObject,
+        stress:Debriefing,
+        stress:ParticipantInformation ;
+    rdfs:label "Debriefing" ;
+    dcterms:identifier "debriefing" ;
+    dcterms:references "/api/participant-information-files/d3627f0dc64a694341ee1db5bb30b7586c8c72fd45a4f0396b3192898efd30b6.pdf"^^xsd:anyURI ;
+    schema1:contentUrl "/api/participant-information-files/d3627f0dc64a694341ee1db5bb30b7586c8c72fd45a4f0396b3192898efd30b6.pdf"^^xsd:anyURI ;
+    schema1:encodingFormat "application/pdf" .
+
+<https://example.org/trrraced-test/phase/S_15/10> a stress:Intervention ;
+    dcterms:identifier "S_15-phase-10" ;
+    stress:hasAnnotation <https://example.org/trrraced-test/annotation/S_15/23> ;
+    stress:hasInterventionKind stress:RestKind ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/phase/S_15/10/interval> ;
+    stress:inStimulusCycle <https://example.org/trrraced-test/cycle/S_15/2> ;
+    stress:interventionOrder "10"^^xsd:positiveInteger ;
+    stress:isAppliedTo <https://example.org/trrraced-test/participant/S_15> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_15/23> ;
+    stress:occursInSession <https://example.org/trrraced-test/session/S_15> .
+
+<https://example.org/trrraced-test/phase/S_15/11> a stress:Intervention ;
+    dcterms:identifier "S_15-phase-11" ;
+    stress:hasAnnotation <https://example.org/trrraced-test/annotation/S_15/26> ;
+    stress:hasInterventionKind stress:IntroductionKind ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/phase/S_15/11/interval> ;
+    stress:inStimulusCycle <https://example.org/trrraced-test/cycle/S_15/3> ;
+    stress:interventionOrder "11"^^xsd:positiveInteger ;
+    stress:isAppliedTo <https://example.org/trrraced-test/participant/S_15> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_15/26> ;
+    stress:occursInSession <https://example.org/trrraced-test/session/S_15> .
+
+<https://example.org/trrraced-test/phase/S_15/12> a stress:Intervention ;
+    dcterms:identifier "S_15-phase-12" ;
+    stress:hasAnnotation <https://example.org/trrraced-test/annotation/S_15/27> ;
+    stress:hasInterventionKind stress:StimulusKind ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/phase/S_15/12/interval> ;
+    stress:inStimulusCycle <https://example.org/trrraced-test/cycle/S_15/3> ;
+    stress:interventionOrder "12"^^xsd:positiveInteger ;
+    stress:isAppliedTo <https://example.org/trrraced-test/participant/S_15> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_15/27> ;
+    stress:occursInSession <https://example.org/trrraced-test/session/S_15> ;
+    stress:usesStimulus <https://example.org/trrraced-test/stimulus/PublicSpeaking> .
+
+<https://example.org/trrraced-test/phase/S_15/13> a stress:Intervention ;
+    dcterms:identifier "S_15-phase-13" ;
+    stress:administersInstrument <https://example.org/trrraced-test/instrument/SR-004> ;
+    stress:hasAnnotation <https://example.org/trrraced-test/annotation/S_15/29>,
+        <https://example.org/trrraced-test/annotation/S_15/30> ;
+    stress:hasInterventionKind stress:SelfReportKind ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/phase/S_15/13/interval> ;
+    stress:inStimulusCycle <https://example.org/trrraced-test/cycle/S_15/3> ;
+    stress:interventionOrder "13"^^xsd:positiveInteger ;
+    stress:isAppliedTo <https://example.org/trrraced-test/participant/S_15> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_15/29> ;
+    stress:occursInSession <https://example.org/trrraced-test/session/S_15> .
+
+<https://example.org/trrraced-test/phase/S_15/14> a stress:Intervention ;
+    dcterms:identifier "S_15-phase-14" ;
+    stress:hasAnnotation <https://example.org/trrraced-test/annotation/S_15/31> ;
+    stress:hasInterventionKind stress:RestKind ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/phase/S_15/14/interval> ;
+    stress:inStimulusCycle <https://example.org/trrraced-test/cycle/S_15/3> ;
+    stress:interventionOrder "14"^^xsd:positiveInteger ;
+    stress:isAppliedTo <https://example.org/trrraced-test/participant/S_15> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_15/31> ;
+    stress:occursInSession <https://example.org/trrraced-test/session/S_15> .
+
+<https://example.org/trrraced-test/phase/S_15/15> a stress:Intervention ;
+    dcterms:identifier "S_15-phase-15" ;
+    stress:hasAnnotation <https://example.org/trrraced-test/annotation/S_15/33> ;
+    stress:hasInterventionKind stress:IntroductionKind ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/phase/S_15/15/interval> ;
+    stress:inStimulusCycle <https://example.org/trrraced-test/cycle/S_15/4> ;
+    stress:interventionOrder "15"^^xsd:positiveInteger ;
+    stress:isAppliedTo <https://example.org/trrraced-test/participant/S_15> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_15/33> ;
+    stress:occursInSession <https://example.org/trrraced-test/session/S_15> .
+
+<https://example.org/trrraced-test/phase/S_15/16> a stress:Intervention ;
+    dcterms:identifier "S_15-phase-16" ;
+    stress:hasAnnotation <https://example.org/trrraced-test/annotation/S_15/34>,
+        <https://example.org/trrraced-test/annotation/S_15/35>,
+        <https://example.org/trrraced-test/annotation/S_15/36>,
+        <https://example.org/trrraced-test/annotation/S_15/37>,
+        <https://example.org/trrraced-test/annotation/S_15/38>,
+        <https://example.org/trrraced-test/annotation/S_15/39>,
+        <https://example.org/trrraced-test/annotation/S_15/40> ;
+    stress:hasInterventionKind stress:StimulusKind ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/phase/S_15/16/interval> ;
+    stress:inStimulusCycle <https://example.org/trrraced-test/cycle/S_15/4> ;
+    stress:interventionOrder "16"^^xsd:positiveInteger ;
+    stress:isAppliedTo <https://example.org/trrraced-test/participant/S_15> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_15/34> ;
+    stress:occursInSession <https://example.org/trrraced-test/session/S_15> ;
+    stress:usesStimulus <https://example.org/trrraced-test/stimulus/PhysicalActivity> .
+
+<https://example.org/trrraced-test/phase/S_15/17> a stress:Intervention ;
+    dcterms:identifier "S_15-phase-17" ;
+    stress:administersInstrument <https://example.org/trrraced-test/instrument/SR-004> ;
+    stress:hasAnnotation <https://example.org/trrraced-test/annotation/S_15/45> ;
+    stress:hasInterventionKind stress:SelfReportKind ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/phase/S_15/17/interval> ;
+    stress:inStimulusCycle <https://example.org/trrraced-test/cycle/S_15/4> ;
+    stress:interventionOrder "17"^^xsd:positiveInteger ;
+    stress:isAppliedTo <https://example.org/trrraced-test/participant/S_15> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_15/45> ;
+    stress:occursInSession <https://example.org/trrraced-test/session/S_15> .
+
+<https://example.org/trrraced-test/phase/S_15/18> a stress:Intervention ;
+    dcterms:identifier "S_15-phase-18" ;
+    stress:hasAnnotation <https://example.org/trrraced-test/annotation/S_15/46> ;
+    stress:hasInterventionKind stress:RestKind ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/phase/S_15/18/interval> ;
+    stress:inStimulusCycle <https://example.org/trrraced-test/cycle/S_15/4> ;
+    stress:interventionOrder "18"^^xsd:positiveInteger ;
+    stress:isAppliedTo <https://example.org/trrraced-test/participant/S_15> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_15/46> ;
+    stress:occursInSession <https://example.org/trrraced-test/session/S_15> .
+
+<https://example.org/trrraced-test/phase/S_15/19> a stress:Intervention ;
+    dcterms:identifier "S_15-phase-19" ;
+    stress:hasAnnotation <https://example.org/trrraced-test/annotation/S_15/47> ;
+    stress:hasInterventionKind stress:RecoveryKind ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/phase/S_15/19/interval> ;
+    stress:interventionOrder "19"^^xsd:positiveInteger ;
+    stress:isAppliedTo <https://example.org/trrraced-test/participant/S_15> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_15/47> ;
+    stress:occursInSession <https://example.org/trrraced-test/session/S_15> .
+
+<https://example.org/trrraced-test/phase/S_15/2> a stress:Intervention ;
+    dcterms:identifier "S_15-phase-02" ;
+    stress:administersInstrument <https://example.org/trrraced-test/instrument/SR-004> ;
+    stress:hasAnnotation <https://example.org/trrraced-test/annotation/S_15/2> ;
+    stress:hasInterventionKind stress:SelfReportKind ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/phase/S_15/2/interval> ;
+    stress:interventionOrder "2"^^xsd:positiveInteger ;
+    stress:isAppliedTo <https://example.org/trrraced-test/participant/S_15> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_15/2> ;
+    stress:occursInSession <https://example.org/trrraced-test/session/S_15> .
+
+<https://example.org/trrraced-test/phase/S_15/3> a stress:Intervention ;
+    dcterms:identifier "S_15-phase-03" ;
+    stress:hasAnnotation <https://example.org/trrraced-test/annotation/S_15/4> ;
+    stress:hasInterventionKind stress:IntroductionKind ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/phase/S_15/3/interval> ;
+    stress:inStimulusCycle <https://example.org/trrraced-test/cycle/S_15/1> ;
+    stress:interventionOrder "3"^^xsd:positiveInteger ;
+    stress:isAppliedTo <https://example.org/trrraced-test/participant/S_15> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_15/4> ;
+    stress:occursInSession <https://example.org/trrraced-test/session/S_15> .
+
+<https://example.org/trrraced-test/phase/S_15/4> a stress:Intervention ;
+    dcterms:identifier "S_15-phase-04" ;
+    stress:hasAnnotation <https://example.org/trrraced-test/annotation/S_15/5>,
+        <https://example.org/trrraced-test/annotation/S_15/6>,
+        <https://example.org/trrraced-test/annotation/S_15/7>,
+        <https://example.org/trrraced-test/annotation/S_15/8>,
+        <https://example.org/trrraced-test/annotation/S_15/9> ;
+    stress:hasInterventionKind stress:StimulusKind ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/phase/S_15/4/interval> ;
+    stress:inStimulusCycle <https://example.org/trrraced-test/cycle/S_15/1> ;
+    stress:interventionOrder "4"^^xsd:positiveInteger ;
+    stress:isAppliedTo <https://example.org/trrraced-test/participant/S_15> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_15/5> ;
+    stress:occursInSession <https://example.org/trrraced-test/session/S_15> ;
+    stress:usesStimulus <https://example.org/trrraced-test/stimulus/MentalArithmetic> .
+
+<https://example.org/trrraced-test/phase/S_15/5> a stress:Intervention ;
+    dcterms:identifier "S_15-phase-05" ;
+    stress:administersInstrument <https://example.org/trrraced-test/instrument/SR-004> ;
+    stress:hasAnnotation <https://example.org/trrraced-test/annotation/S_15/12>,
+        <https://example.org/trrraced-test/annotation/S_15/13> ;
+    stress:hasInterventionKind stress:SelfReportKind ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/phase/S_15/5/interval> ;
+    stress:inStimulusCycle <https://example.org/trrraced-test/cycle/S_15/1> ;
+    stress:interventionOrder "5"^^xsd:positiveInteger ;
+    stress:isAppliedTo <https://example.org/trrraced-test/participant/S_15> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_15/12> ;
+    stress:occursInSession <https://example.org/trrraced-test/session/S_15> .
+
+<https://example.org/trrraced-test/phase/S_15/6> a stress:Intervention ;
+    dcterms:identifier "S_15-phase-06" ;
+    stress:hasAnnotation <https://example.org/trrraced-test/annotation/S_15/14> ;
+    stress:hasInterventionKind stress:RestKind ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/phase/S_15/6/interval> ;
+    stress:inStimulusCycle <https://example.org/trrraced-test/cycle/S_15/1> ;
+    stress:interventionOrder "6"^^xsd:positiveInteger ;
+    stress:isAppliedTo <https://example.org/trrraced-test/participant/S_15> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_15/14> ;
+    stress:occursInSession <https://example.org/trrraced-test/session/S_15> .
+
+<https://example.org/trrraced-test/phase/S_15/7> a stress:Intervention ;
+    dcterms:identifier "S_15-phase-07" ;
+    stress:hasAnnotation <https://example.org/trrraced-test/annotation/S_15/15> ;
+    stress:hasInterventionKind stress:IntroductionKind ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/phase/S_15/7/interval> ;
+    stress:inStimulusCycle <https://example.org/trrraced-test/cycle/S_15/2> ;
+    stress:interventionOrder "7"^^xsd:positiveInteger ;
+    stress:isAppliedTo <https://example.org/trrraced-test/participant/S_15> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_15/15> ;
+    stress:occursInSession <https://example.org/trrraced-test/session/S_15> .
+
+<https://example.org/trrraced-test/phase/S_15/8> a stress:Intervention ;
+    dcterms:identifier "S_15-phase-08" ;
+    stress:hasAnnotation <https://example.org/trrraced-test/annotation/S_15/17>,
+        <https://example.org/trrraced-test/annotation/S_15/18>,
+        <https://example.org/trrraced-test/annotation/S_15/19>,
+        <https://example.org/trrraced-test/annotation/S_15/20> ;
+    stress:hasInterventionKind stress:StimulusKind ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/phase/S_15/8/interval> ;
+    stress:inStimulusCycle <https://example.org/trrraced-test/cycle/S_15/2> ;
+    stress:interventionOrder "8"^^xsd:positiveInteger ;
+    stress:isAppliedTo <https://example.org/trrraced-test/participant/S_15> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_15/17> ;
+    stress:occursInSession <https://example.org/trrraced-test/session/S_15> ;
+    stress:usesStimulus <https://example.org/trrraced-test/stimulus/PhysicalAndCognitive> .
+
+<https://example.org/trrraced-test/phase/S_15/9> a stress:Intervention ;
+    dcterms:identifier "S_15-phase-09" ;
+    stress:administersInstrument <https://example.org/trrraced-test/instrument/SR-004> ;
+    stress:hasAnnotation <https://example.org/trrraced-test/annotation/S_15/21>,
+        <https://example.org/trrraced-test/annotation/S_15/22> ;
+    stress:hasInterventionKind stress:SelfReportKind ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/phase/S_15/9/interval> ;
+    stress:inStimulusCycle <https://example.org/trrraced-test/cycle/S_15/2> ;
+    stress:interventionOrder "9"^^xsd:positiveInteger ;
+    stress:isAppliedTo <https://example.org/trrraced-test/participant/S_15> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_15/21> ;
+    stress:occursInSession <https://example.org/trrraced-test/session/S_15> .
+
+<https://example.org/trrraced-test/phase/S_20/10> a stress:Intervention ;
+    dcterms:identifier "S_20-phase-10" ;
+    stress:hasAnnotation <https://example.org/trrraced-test/annotation/S_20/24>,
+        <https://example.org/trrraced-test/annotation/S_20/25> ;
+    stress:hasInterventionKind stress:RestKind ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/phase/S_20/10/interval> ;
+    stress:inStimulusCycle <https://example.org/trrraced-test/cycle/S_20/2> ;
+    stress:interventionOrder "10"^^xsd:positiveInteger ;
+    stress:isAppliedTo <https://example.org/trrraced-test/participant/S_20> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_20/24> ;
+    stress:occursInSession <https://example.org/trrraced-test/session/S_20> .
+
+<https://example.org/trrraced-test/phase/S_20/11> a stress:Intervention ;
+    dcterms:identifier "S_20-phase-11" ;
+    stress:hasAnnotation <https://example.org/trrraced-test/annotation/S_20/28> ;
+    stress:hasInterventionKind stress:IntroductionKind ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/phase/S_20/11/interval> ;
+    stress:inStimulusCycle <https://example.org/trrraced-test/cycle/S_20/3> ;
+    stress:interventionOrder "11"^^xsd:positiveInteger ;
+    stress:isAppliedTo <https://example.org/trrraced-test/participant/S_20> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_20/28> ;
+    stress:occursInSession <https://example.org/trrraced-test/session/S_20> .
+
+<https://example.org/trrraced-test/phase/S_20/12> a stress:Intervention ;
+    dcterms:identifier "S_20-phase-12" ;
+    stress:hasAnnotation <https://example.org/trrraced-test/annotation/S_20/29>,
+        <https://example.org/trrraced-test/annotation/S_20/30>,
+        <https://example.org/trrraced-test/annotation/S_20/31>,
+        <https://example.org/trrraced-test/annotation/S_20/32>,
+        <https://example.org/trrraced-test/annotation/S_20/33>,
+        <https://example.org/trrraced-test/annotation/S_20/34>,
+        <https://example.org/trrraced-test/annotation/S_20/35> ;
+    stress:hasInterventionKind stress:StimulusKind ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/phase/S_20/12/interval> ;
+    stress:inStimulusCycle <https://example.org/trrraced-test/cycle/S_20/3> ;
+    stress:interventionOrder "12"^^xsd:positiveInteger ;
+    stress:isAppliedTo <https://example.org/trrraced-test/participant/S_20> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_20/29> ;
+    stress:occursInSession <https://example.org/trrraced-test/session/S_20> ;
+    stress:usesStimulus <https://example.org/trrraced-test/stimulus/PhysicalActivity> .
+
+<https://example.org/trrraced-test/phase/S_20/13> a stress:Intervention ;
+    dcterms:identifier "S_20-phase-13" ;
+    stress:administersInstrument <https://example.org/trrraced-test/instrument/SR-004> ;
+    stress:hasAnnotation <https://example.org/trrraced-test/annotation/S_20/38> ;
+    stress:hasInterventionKind stress:SelfReportKind ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/phase/S_20/13/interval> ;
+    stress:inStimulusCycle <https://example.org/trrraced-test/cycle/S_20/3> ;
+    stress:interventionOrder "13"^^xsd:positiveInteger ;
+    stress:isAppliedTo <https://example.org/trrraced-test/participant/S_20> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_20/38> ;
+    stress:occursInSession <https://example.org/trrraced-test/session/S_20> .
+
+<https://example.org/trrraced-test/phase/S_20/14> a stress:Intervention ;
+    dcterms:identifier "S_20-phase-14" ;
+    stress:hasAnnotation <https://example.org/trrraced-test/annotation/S_20/39> ;
+    stress:hasInterventionKind stress:RestKind ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/phase/S_20/14/interval> ;
+    stress:inStimulusCycle <https://example.org/trrraced-test/cycle/S_20/3> ;
+    stress:interventionOrder "14"^^xsd:positiveInteger ;
+    stress:isAppliedTo <https://example.org/trrraced-test/participant/S_20> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_20/39> ;
+    stress:occursInSession <https://example.org/trrraced-test/session/S_20> .
+
+<https://example.org/trrraced-test/phase/S_20/15> a stress:Intervention ;
+    dcterms:identifier "S_20-phase-15" ;
+    stress:hasAnnotation <https://example.org/trrraced-test/annotation/S_20/43> ;
+    stress:hasInterventionKind stress:IntroductionKind ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/phase/S_20/15/interval> ;
+    stress:inStimulusCycle <https://example.org/trrraced-test/cycle/S_20/4> ;
+    stress:interventionOrder "15"^^xsd:positiveInteger ;
+    stress:isAppliedTo <https://example.org/trrraced-test/participant/S_20> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_20/43> ;
+    stress:occursInSession <https://example.org/trrraced-test/session/S_20> .
+
+<https://example.org/trrraced-test/phase/S_20/16> a stress:Intervention ;
+    dcterms:identifier "S_20-phase-16" ;
+    stress:hasAnnotation <https://example.org/trrraced-test/annotation/S_20/44>,
+        <https://example.org/trrraced-test/annotation/S_20/45>,
+        <https://example.org/trrraced-test/annotation/S_20/46>,
+        <https://example.org/trrraced-test/annotation/S_20/47>,
+        <https://example.org/trrraced-test/annotation/S_20/48>,
+        <https://example.org/trrraced-test/annotation/S_20/49> ;
+    stress:hasInterventionKind stress:StimulusKind ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/phase/S_20/16/interval> ;
+    stress:inStimulusCycle <https://example.org/trrraced-test/cycle/S_20/4> ;
+    stress:interventionOrder "16"^^xsd:positiveInteger ;
+    stress:isAppliedTo <https://example.org/trrraced-test/participant/S_20> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_20/44> ;
+    stress:occursInSession <https://example.org/trrraced-test/session/S_20> ;
+    stress:usesStimulus <https://example.org/trrraced-test/stimulus/PublicSpeaking> .
+
+<https://example.org/trrraced-test/phase/S_20/17> a stress:Intervention ;
+    dcterms:identifier "S_20-phase-17" ;
+    stress:administersInstrument <https://example.org/trrraced-test/instrument/SR-004> ;
+    stress:hasAnnotation <https://example.org/trrraced-test/annotation/S_20/52> ;
+    stress:hasInterventionKind stress:SelfReportKind ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/phase/S_20/17/interval> ;
+    stress:inStimulusCycle <https://example.org/trrraced-test/cycle/S_20/4> ;
+    stress:interventionOrder "17"^^xsd:positiveInteger ;
+    stress:isAppliedTo <https://example.org/trrraced-test/participant/S_20> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_20/52> ;
+    stress:occursInSession <https://example.org/trrraced-test/session/S_20> .
+
+<https://example.org/trrraced-test/phase/S_20/18> a stress:Intervention ;
+    dcterms:identifier "S_20-phase-18" ;
+    stress:hasAnnotation <https://example.org/trrraced-test/annotation/S_20/53> ;
+    stress:hasInterventionKind stress:RestKind ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/phase/S_20/18/interval> ;
+    stress:inStimulusCycle <https://example.org/trrraced-test/cycle/S_20/4> ;
+    stress:interventionOrder "18"^^xsd:positiveInteger ;
+    stress:isAppliedTo <https://example.org/trrraced-test/participant/S_20> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_20/53> ;
+    stress:occursInSession <https://example.org/trrraced-test/session/S_20> .
+
+<https://example.org/trrraced-test/phase/S_20/19> a stress:Intervention ;
+    dcterms:identifier "S_20-phase-19" ;
+    stress:hasAnnotation <https://example.org/trrraced-test/annotation/S_20/54> ;
+    stress:hasInterventionKind stress:RecoveryKind ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/phase/S_20/19/interval> ;
+    stress:interventionOrder "19"^^xsd:positiveInteger ;
+    stress:isAppliedTo <https://example.org/trrraced-test/participant/S_20> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_20/54> ;
+    stress:occursInSession <https://example.org/trrraced-test/session/S_20> .
+
+<https://example.org/trrraced-test/phase/S_20/2> a stress:Intervention ;
+    dcterms:identifier "S_20-phase-02" ;
+    stress:administersInstrument <https://example.org/trrraced-test/instrument/SR-004> ;
+    stress:hasAnnotation <https://example.org/trrraced-test/annotation/S_20/2> ;
+    stress:hasInterventionKind stress:SelfReportKind ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/phase/S_20/2/interval> ;
+    stress:interventionOrder "2"^^xsd:positiveInteger ;
+    stress:isAppliedTo <https://example.org/trrraced-test/participant/S_20> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_20/2> ;
+    stress:occursInSession <https://example.org/trrraced-test/session/S_20> .
+
+<https://example.org/trrraced-test/phase/S_20/3> a stress:Intervention ;
+    dcterms:identifier "S_20-phase-03" ;
+    stress:hasAnnotation <https://example.org/trrraced-test/annotation/S_20/6> ;
+    stress:hasInterventionKind stress:IntroductionKind ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/phase/S_20/3/interval> ;
+    stress:inStimulusCycle <https://example.org/trrraced-test/cycle/S_20/1> ;
+    stress:interventionOrder "3"^^xsd:positiveInteger ;
+    stress:isAppliedTo <https://example.org/trrraced-test/participant/S_20> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_20/6> ;
+    stress:occursInSession <https://example.org/trrraced-test/session/S_20> .
+
+<https://example.org/trrraced-test/phase/S_20/4> a stress:Intervention ;
+    dcterms:identifier "S_20-phase-04" ;
+    stress:hasAnnotation <https://example.org/trrraced-test/annotation/S_20/10>,
+        <https://example.org/trrraced-test/annotation/S_20/11>,
+        <https://example.org/trrraced-test/annotation/S_20/7>,
+        <https://example.org/trrraced-test/annotation/S_20/8>,
+        <https://example.org/trrraced-test/annotation/S_20/9> ;
+    stress:hasInterventionKind stress:StimulusKind ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/phase/S_20/4/interval> ;
+    stress:inStimulusCycle <https://example.org/trrraced-test/cycle/S_20/1> ;
+    stress:interventionOrder "4"^^xsd:positiveInteger ;
+    stress:isAppliedTo <https://example.org/trrraced-test/participant/S_20> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_20/7> ;
+    stress:occursInSession <https://example.org/trrraced-test/session/S_20> ;
+    stress:usesStimulus <https://example.org/trrraced-test/stimulus/MentalArithmetic> .
+
+<https://example.org/trrraced-test/phase/S_20/5> a stress:Intervention ;
+    dcterms:identifier "S_20-phase-05" ;
+    stress:administersInstrument <https://example.org/trrraced-test/instrument/SR-004> ;
+    stress:hasAnnotation <https://example.org/trrraced-test/annotation/S_20/14> ;
+    stress:hasInterventionKind stress:SelfReportKind ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/phase/S_20/5/interval> ;
+    stress:inStimulusCycle <https://example.org/trrraced-test/cycle/S_20/1> ;
+    stress:interventionOrder "5"^^xsd:positiveInteger ;
+    stress:isAppliedTo <https://example.org/trrraced-test/participant/S_20> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_20/14> ;
+    stress:occursInSession <https://example.org/trrraced-test/session/S_20> .
+
+<https://example.org/trrraced-test/phase/S_20/6> a stress:Intervention ;
+    dcterms:identifier "S_20-phase-06" ;
+    stress:hasAnnotation <https://example.org/trrraced-test/annotation/S_20/15>,
+        <https://example.org/trrraced-test/annotation/S_20/16> ;
+    stress:hasInterventionKind stress:RestKind ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/phase/S_20/6/interval> ;
+    stress:inStimulusCycle <https://example.org/trrraced-test/cycle/S_20/1> ;
+    stress:interventionOrder "6"^^xsd:positiveInteger ;
+    stress:isAppliedTo <https://example.org/trrraced-test/participant/S_20> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_20/15> ;
+    stress:occursInSession <https://example.org/trrraced-test/session/S_20> .
+
+<https://example.org/trrraced-test/phase/S_20/7> a stress:Intervention ;
+    dcterms:identifier "S_20-phase-07" ;
+    stress:hasAnnotation <https://example.org/trrraced-test/annotation/S_20/18> ;
+    stress:hasInterventionKind stress:IntroductionKind ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/phase/S_20/7/interval> ;
+    stress:inStimulusCycle <https://example.org/trrraced-test/cycle/S_20/2> ;
+    stress:interventionOrder "7"^^xsd:positiveInteger ;
+    stress:isAppliedTo <https://example.org/trrraced-test/participant/S_20> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_20/18> ;
+    stress:occursInSession <https://example.org/trrraced-test/session/S_20> .
+
+<https://example.org/trrraced-test/phase/S_20/8> a stress:Intervention ;
+    dcterms:identifier "S_20-phase-08" ;
+    stress:hasAnnotation <https://example.org/trrraced-test/annotation/S_20/19>,
+        <https://example.org/trrraced-test/annotation/S_20/20>,
+        <https://example.org/trrraced-test/annotation/S_20/21>,
+        <https://example.org/trrraced-test/annotation/S_20/22> ;
+    stress:hasInterventionKind stress:StimulusKind ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/phase/S_20/8/interval> ;
+    stress:inStimulusCycle <https://example.org/trrraced-test/cycle/S_20/2> ;
+    stress:interventionOrder "8"^^xsd:positiveInteger ;
+    stress:isAppliedTo <https://example.org/trrraced-test/participant/S_20> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_20/19> ;
+    stress:occursInSession <https://example.org/trrraced-test/session/S_20> ;
+    stress:usesStimulus <https://example.org/trrraced-test/stimulus/PhysicalAndCognitive> .
+
+<https://example.org/trrraced-test/phase/S_20/9> a stress:Intervention ;
+    dcterms:identifier "S_20-phase-09" ;
+    stress:administersInstrument <https://example.org/trrraced-test/instrument/SR-004> ;
+    stress:hasAnnotation <https://example.org/trrraced-test/annotation/S_20/23> ;
+    stress:hasInterventionKind stress:SelfReportKind ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/phase/S_20/9/interval> ;
+    stress:inStimulusCycle <https://example.org/trrraced-test/cycle/S_20/2> ;
+    stress:interventionOrder "9"^^xsd:positiveInteger ;
+    stress:isAppliedTo <https://example.org/trrraced-test/participant/S_20> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_20/23> ;
+    stress:occursInSession <https://example.org/trrraced-test/session/S_20> .
+
+<https://example.org/trrraced-test/recording/S_15/hr> a sosa:ObservationCollection,
+        stress:SignalRecording ;
+    rdfs:label "Synthetic heart rate" ;
+    dcterms:identifier "S_15-hr" ;
+    dcterms:subject ex:SyntheticSignal ;
+    schema1:encoding <https://example.org/trrraced-test/media/S_15/hr> ;
+    stress:actualSamplingFrequency <https://example.org/trrraced-test/recording/S_15/hr/rate> ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/recording/S_15/hr/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/recording/S_15/ppg> .
+
+<https://example.org/trrraced-test/recording/S_15/ppg> a sosa:ObservationCollection,
+        stress:SignalRecording ;
+    rdfs:label "Synthetic green PPG" ;
+    dcterms:identifier "S_15-ppg" ;
+    dcterms:relation <https://example.org/trrraced-test/sensor/DEV-001/SEN-001> ;
+    dcterms:subject ex:SyntheticSignal ;
+    schema1:encoding <https://example.org/trrraced-test/media/S_15/ppg> ;
+    stress:actualSamplingFrequency <https://example.org/trrraced-test/recording/S_15/ppg/rate> ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/recording/S_15/ppg/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_15/1> .
+
+<https://example.org/trrraced-test/recording/S_20/hr> a sosa:ObservationCollection,
+        stress:SignalRecording ;
+    rdfs:label "Synthetic heart rate" ;
+    dcterms:identifier "S_20-hr" ;
+    dcterms:subject ex:SyntheticSignal ;
+    schema1:encoding <https://example.org/trrraced-test/media/S_20/hr> ;
+    stress:actualSamplingFrequency <https://example.org/trrraced-test/recording/S_20/hr/rate> ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/recording/S_20/hr/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/recording/S_20/ppg> .
+
+<https://example.org/trrraced-test/recording/S_20/ppg> a sosa:ObservationCollection,
+        stress:SignalRecording ;
+    rdfs:label "Synthetic green PPG" ;
+    dcterms:identifier "S_20-ppg" ;
+    dcterms:relation <https://example.org/trrraced-test/sensor/DEV-001/SEN-001> ;
+    dcterms:subject ex:SyntheticSignal ;
+    schema1:encoding <https://example.org/trrraced-test/media/S_20/ppg> ;
+    stress:actualSamplingFrequency <https://example.org/trrraced-test/recording/S_20/ppg/rate> ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/recording/S_20/ppg/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_20/1> .
+
+ex:EquipmentIssue a skos:Concept ;
+    skos:prefLabel "Equipment or software issue"@en .
+
+<https://example.org/trrraced-test/annotation/S_15/1> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_15-ann-01" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_15/1/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/phase/S_15/2> ;
+    stress:postureValue stress:Sitting .
+
+<https://example.org/trrraced-test/annotation/S_15/12> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_15-ann-12" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_15/12/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_15/13> ;
+    stress:postureValue stress:Sitting .
+
+<https://example.org/trrraced-test/annotation/S_15/13> a stress:AnnotationRecording,
+        stress:CommentAnnotation ;
+    dcterms:identifier "S_15-ann-13" ;
+    dcterms:subject ex:ProtocolTimingDeviation ;
+    time:hasTime <https://example.org/trrraced-test/annotation/S_15/13/hasTime> ;
+    stress:afterCompletion false ;
+    stress:annotationType stress:Comment ;
+    stress:commentText "self report started 10 seconds earlier" ;
+    stress:nextInTimeline <https://example.org/trrraced-test/phase/S_15/6> .
+
+<https://example.org/trrraced-test/annotation/S_15/14> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_15-ann-14" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_15/14/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/phase/S_15/7> ;
+    stress:postureValue stress:Sitting .
+
+<https://example.org/trrraced-test/annotation/S_15/15> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_15-ann-15" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_15/15/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_15/16> ;
+    stress:postureValue stress:Sitting .
+
+<https://example.org/trrraced-test/annotation/S_15/17> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_15-ann-17" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_15/17/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_15/18> ;
+    stress:postureValue stress:Sitting .
+
+<https://example.org/trrraced-test/annotation/S_15/18> a stress:AnnotationRecording,
+        stress:CommentAnnotation ;
+    dcterms:identifier "S_15-ann-18" ;
+    dcterms:subject ex:ProtocolTimingDeviation ;
+    time:hasTime <https://example.org/trrraced-test/annotation/S_15/18/hasTime> ;
+    stress:afterCompletion false ;
+    stress:annotationType stress:Comment ;
+    stress:commentText "stimulus started 10 seconds earlier" ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_15/19> .
+
+<https://example.org/trrraced-test/annotation/S_15/19> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_15-ann-19" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_15/19/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_15/20> ;
+    stress:postureValue stress:Walking .
+
+<https://example.org/trrraced-test/annotation/S_15/2> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_15-ann-02" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_15/2/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_15/3> ;
+    stress:postureValue stress:Sitting .
+
+<https://example.org/trrraced-test/annotation/S_15/20> a stress:AnnotationRecording,
+        stress:CommentAnnotation ;
+    dcterms:identifier "S_15-ann-20" ;
+    time:hasTime <https://example.org/trrraced-test/annotation/S_15/20/hasTime> ;
+    stress:afterCompletion false ;
+    stress:annotationType stress:Comment ;
+    stress:commentText "4 speed" ;
+    stress:nextInTimeline <https://example.org/trrraced-test/phase/S_15/9> .
+
+<https://example.org/trrraced-test/annotation/S_15/21> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_15-ann-21" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_15/21/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_15/22> ;
+    stress:postureValue stress:Walking .
+
+<https://example.org/trrraced-test/annotation/S_15/22> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_15-ann-22" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_15/22/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/phase/S_15/10> ;
+    stress:postureValue stress:Sitting .
+
+<https://example.org/trrraced-test/annotation/S_15/23> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_15-ann-23" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_15/23/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_15/24> ;
+    stress:postureValue stress:Sitting .
+
+<https://example.org/trrraced-test/annotation/S_15/26> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_15-ann-26" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_15/26/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/phase/S_15/12> ;
+    stress:postureValue stress:Standing .
+
+<https://example.org/trrraced-test/annotation/S_15/27> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_15-ann-27" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_15/27/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_15/28> ;
+    stress:postureValue stress:Standing .
+
+<https://example.org/trrraced-test/annotation/S_15/29> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_15-ann-29" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_15/29/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_15/30> ;
+    stress:postureValue stress:Walking .
+
+<https://example.org/trrraced-test/annotation/S_15/30> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_15-ann-30" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_15/30/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/phase/S_15/14> ;
+    stress:postureValue stress:Sitting .
+
+<https://example.org/trrraced-test/annotation/S_15/31> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_15-ann-31" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_15/31/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_15/32> ;
+    stress:postureValue stress:Sitting .
+
+<https://example.org/trrraced-test/annotation/S_15/33> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_15-ann-33" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_15/33/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/phase/S_15/16> ;
+    stress:postureValue stress:Standing .
+
+<https://example.org/trrraced-test/annotation/S_15/34> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_15-ann-34" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_15/34/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_15/35> ;
+    stress:postureValue stress:Standing .
+
+<https://example.org/trrraced-test/annotation/S_15/35> a stress:AnnotationRecording,
+        stress:CommentAnnotation ;
+    dcterms:identifier "S_15-ann-35" ;
+    time:hasTime <https://example.org/trrraced-test/annotation/S_15/35/hasTime> ;
+    stress:afterCompletion false ;
+    stress:annotationType stress:Comment ;
+    stress:commentText "3 walking" ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_15/36> .
+
+<https://example.org/trrraced-test/annotation/S_15/36> a stress:AnnotationRecording,
+        stress:CommentAnnotation ;
+    dcterms:identifier "S_15-ann-36" ;
+    time:hasTime <https://example.org/trrraced-test/annotation/S_15/36/hasTime> ;
+    stress:afterCompletion false ;
+    stress:annotationType stress:Comment ;
+    stress:commentText "4 walking" ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_15/37> .
+
+<https://example.org/trrraced-test/annotation/S_15/37> a stress:AnnotationRecording,
+        stress:CommentAnnotation ;
+    dcterms:identifier "S_15-ann-37" ;
+    time:hasTime <https://example.org/trrraced-test/annotation/S_15/37/hasTime> ;
+    stress:afterCompletion false ;
+    stress:annotationType stress:Comment ;
+    stress:commentText "6 fast walking" ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_15/38> .
+
+<https://example.org/trrraced-test/annotation/S_15/38> a stress:AnnotationRecording,
+        stress:CommentAnnotation ;
+    dcterms:identifier "S_15-ann-38" ;
+    time:hasTime <https://example.org/trrraced-test/annotation/S_15/38/hasTime> ;
+    stress:afterCompletion false ;
+    stress:annotationType stress:Comment ;
+    stress:commentText "8 jogging" ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_15/39> .
+
+<https://example.org/trrraced-test/annotation/S_15/39> a stress:AnnotationRecording,
+        stress:CommentAnnotation ;
+    dcterms:identifier "S_15-ann-39" ;
+    time:hasTime <https://example.org/trrraced-test/annotation/S_15/39/hasTime> ;
+    stress:afterCompletion false ;
+    stress:annotationType stress:Comment ;
+    stress:commentText "8 jogging" ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_15/40> .
+
+<https://example.org/trrraced-test/annotation/S_15/4> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_15-ann-04" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_15/4/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/phase/S_15/4> ;
+    stress:postureValue stress:Walking .
+
+<https://example.org/trrraced-test/annotation/S_15/40> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_15-ann-40" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_15/40/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_15/41> ;
+    stress:postureValue stress:Walking .
+
+<https://example.org/trrraced-test/annotation/S_15/45> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_15-ann-45" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_15/45/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/phase/S_15/18> ;
+    stress:postureValue stress:Sitting .
+
+<https://example.org/trrraced-test/annotation/S_15/46> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_15-ann-46" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_15/46/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/phase/S_15/19> ;
+    stress:postureValue stress:Sitting .
+
+<https://example.org/trrraced-test/annotation/S_15/47> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_15-ann-47" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_15/47/interval> ;
+    stress:postureValue stress:Sitting .
+
+<https://example.org/trrraced-test/annotation/S_15/5> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_15-ann-05" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_15/5/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_15/6> ;
+    stress:postureValue stress:Walking .
+
+<https://example.org/trrraced-test/annotation/S_15/6> a stress:AnnotationRecording,
+        stress:CommentAnnotation ;
+    dcterms:identifier "S_15-ann-06" ;
+    dcterms:subject ex:TaskMistake ;
+    time:hasTime <https://example.org/trrraced-test/annotation/S_15/6/hasTime> ;
+    stress:afterCompletion false ;
+    stress:annotationType stress:Comment ;
+    stress:commentText "Mistake" ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_15/7> .
+
+<https://example.org/trrraced-test/annotation/S_15/7> a stress:AnnotationRecording,
+        stress:CommentAnnotation ;
+    dcterms:identifier "S_15-ann-07" ;
+    dcterms:subject ex:TaskMistake ;
+    time:hasTime <https://example.org/trrraced-test/annotation/S_15/7/hasTime> ;
+    stress:afterCompletion false ;
+    stress:annotationType stress:Comment ;
+    stress:commentText "Mistake" ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_15/8> .
+
+<https://example.org/trrraced-test/annotation/S_15/8> a stress:AnnotationRecording,
+        stress:CommentAnnotation ;
+    dcterms:identifier "S_15-ann-08" ;
+    dcterms:subject ex:TaskMistake ;
+    time:hasTime <https://example.org/trrraced-test/annotation/S_15/8/hasTime> ;
+    stress:afterCompletion false ;
+    stress:annotationType stress:Comment ;
+    stress:commentText "Mistake" ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_15/9> .
+
+<https://example.org/trrraced-test/annotation/S_15/9> a stress:AnnotationRecording,
+        stress:CommentAnnotation ;
+    dcterms:identifier "S_15-ann-09" ;
+    dcterms:subject ex:TaskMistake ;
+    time:hasTime <https://example.org/trrraced-test/annotation/S_15/9/hasTime> ;
+    stress:afterCompletion false ;
+    stress:annotationType stress:Comment ;
+    stress:commentText "Mistake" ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_15/10> .
+
+<https://example.org/trrraced-test/annotation/S_20/1> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_20-ann-01" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_20/1/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/phase/S_20/2> ;
+    stress:postureValue stress:Sitting .
+
+<https://example.org/trrraced-test/annotation/S_20/10> a stress:AnnotationRecording,
+        stress:CommentAnnotation ;
+    dcterms:identifier "S_20-ann-10" ;
+    dcterms:subject ex:TaskMistake ;
+    time:hasTime <https://example.org/trrraced-test/annotation/S_20/10/hasTime> ;
+    stress:afterCompletion false ;
+    stress:annotationType stress:Comment ;
+    stress:commentText "Mistake" ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_20/11> .
+
+<https://example.org/trrraced-test/annotation/S_20/11> a stress:AnnotationRecording,
+        stress:CommentAnnotation ;
+    dcterms:identifier "S_20-ann-11" ;
+    dcterms:subject ex:TaskMistake ;
+    time:hasTime <https://example.org/trrraced-test/annotation/S_20/11/hasTime> ;
+    stress:afterCompletion false ;
+    stress:annotationType stress:Comment ;
+    stress:commentText "Mistake" ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_20/12> .
+
+<https://example.org/trrraced-test/annotation/S_20/14> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_20-ann-14" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_20/14/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/phase/S_20/6> ;
+    stress:postureValue stress:Sitting .
+
+<https://example.org/trrraced-test/annotation/S_20/15> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_20-ann-15" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_20/15/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_20/16> ;
+    stress:postureValue stress:Sitting .
+
+<https://example.org/trrraced-test/annotation/S_20/16> a stress:AnnotationRecording,
+        stress:CommentAnnotation ;
+    dcterms:identifier "S_20-ann-16" ;
+    dcterms:subject ex:EquipmentIssue ;
+    time:hasTime <https://example.org/trrraced-test/annotation/S_20/16/hasTime> ;
+    stress:afterCompletion false ;
+    stress:annotationType stress:Comment ;
+    stress:commentText "ECG signal was lost for roughly 10 seconds" ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_20/17> .
+
+<https://example.org/trrraced-test/annotation/S_20/18> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_20-ann-18" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_20/18/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/phase/S_20/8> ;
+    stress:postureValue stress:Standing .
+
+<https://example.org/trrraced-test/annotation/S_20/19> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_20-ann-19" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_20/19/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_20/20> ;
+    stress:postureValue stress:Standing .
+
+<https://example.org/trrraced-test/annotation/S_20/2> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_20-ann-02" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_20/2/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_20/3> ;
+    stress:postureValue stress:Sitting .
+
+<https://example.org/trrraced-test/annotation/S_20/20> a stress:AnnotationRecording,
+        stress:CommentAnnotation ;
+    dcterms:identifier "S_20-ann-20" ;
+    time:hasTime <https://example.org/trrraced-test/annotation/S_20/20/hasTime> ;
+    stress:afterCompletion false ;
+    stress:annotationType stress:Comment ;
+    stress:commentText "3 speed" ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_20/21> .
+
+<https://example.org/trrraced-test/annotation/S_20/21> a stress:AnnotationRecording,
+        stress:CommentAnnotation ;
+    dcterms:identifier "S_20-ann-21" ;
+    time:hasTime <https://example.org/trrraced-test/annotation/S_20/21/hasTime> ;
+    stress:afterCompletion false ;
+    stress:annotationType stress:Comment ;
+    stress:commentText "4 speed" ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_20/22> .
+
+<https://example.org/trrraced-test/annotation/S_20/22> a stress:AnnotationRecording,
+        stress:CommentAnnotation ;
+    dcterms:identifier "S_20-ann-22" ;
+    dcterms:subject ex:EquipmentIssue ;
+    time:hasTime <https://example.org/trrraced-test/annotation/S_20/22/hasTime> ;
+    stress:afterCompletion false ;
+    stress:annotationType stress:Comment ;
+    stress:commentText "Voice recognition is not working properly, potentially an annoying factor for the subject" ;
+    stress:nextInTimeline <https://example.org/trrraced-test/phase/S_20/9> .
+
+<https://example.org/trrraced-test/annotation/S_20/23> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_20-ann-23" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_20/23/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/phase/S_20/10> ;
+    stress:postureValue stress:Standing .
+
+<https://example.org/trrraced-test/annotation/S_20/24> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_20-ann-24" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_20/24/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_20/25> ;
+    stress:postureValue stress:Standing .
+
+<https://example.org/trrraced-test/annotation/S_20/25> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_20-ann-25" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_20/25/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_20/26> ;
+    stress:postureValue stress:Sitting .
+
+<https://example.org/trrraced-test/annotation/S_20/28> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_20-ann-28" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_20/28/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/phase/S_20/12> ;
+    stress:postureValue stress:Walking .
+
+<https://example.org/trrraced-test/annotation/S_20/29> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_20-ann-29" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_20/29/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_20/30> ;
+    stress:postureValue stress:Walking .
+
+<https://example.org/trrraced-test/annotation/S_20/30> a stress:AnnotationRecording,
+        stress:CommentAnnotation ;
+    dcterms:identifier "S_20-ann-30" ;
+    dcterms:subject ex:EquipmentIssue ;
+    time:hasTime <https://example.org/trrraced-test/annotation/S_20/30/hasTime> ;
+    stress:afterCompletion false ;
+    stress:annotationType stress:Comment ;
+    stress:commentText "ECG signal was lost for roughly 10 seconds" ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_20/31> .
+
+<https://example.org/trrraced-test/annotation/S_20/31> a stress:AnnotationRecording,
+        stress:CommentAnnotation ;
+    dcterms:identifier "S_20-ann-31" ;
+    time:hasTime <https://example.org/trrraced-test/annotation/S_20/31/hasTime> ;
+    stress:afterCompletion false ;
+    stress:annotationType stress:Comment ;
+    stress:commentText "speed 4" ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_20/32> .
+
+<https://example.org/trrraced-test/annotation/S_20/32> a stress:AnnotationRecording,
+        stress:CommentAnnotation ;
+    dcterms:identifier "S_20-ann-32" ;
+    time:hasTime <https://example.org/trrraced-test/annotation/S_20/32/hasTime> ;
+    stress:afterCompletion false ;
+    stress:annotationType stress:Comment ;
+    stress:commentText "speed 3 prior to speed 4" ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_20/33> .
+
+<https://example.org/trrraced-test/annotation/S_20/33> a stress:AnnotationRecording,
+        stress:CommentAnnotation ;
+    dcterms:identifier "S_20-ann-33" ;
+    time:hasTime <https://example.org/trrraced-test/annotation/S_20/33/hasTime> ;
+    stress:afterCompletion false ;
+    stress:annotationType stress:Comment ;
+    stress:commentText "speed 6" ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_20/34> .
+
+<https://example.org/trrraced-test/annotation/S_20/34> a stress:AnnotationRecording,
+        stress:CommentAnnotation ;
+    dcterms:identifier "S_20-ann-34" ;
+    time:hasTime <https://example.org/trrraced-test/annotation/S_20/34/hasTime> ;
+    stress:afterCompletion false ;
+    stress:annotationType stress:Comment ;
+    stress:commentText "speed 8" ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_20/35> .
+
+<https://example.org/trrraced-test/annotation/S_20/35> a stress:AnnotationRecording,
+        stress:CommentAnnotation ;
+    dcterms:identifier "S_20-ann-35" ;
+    time:hasTime <https://example.org/trrraced-test/annotation/S_20/35/hasTime> ;
+    stress:afterCompletion false ;
+    stress:annotationType stress:Comment ;
+    stress:commentText "speed 10" ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_20/36> .
+
+<https://example.org/trrraced-test/annotation/S_20/38> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_20-ann-38" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_20/38/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/phase/S_20/14> ;
+    stress:postureValue stress:Sitting .
+
+<https://example.org/trrraced-test/annotation/S_20/39> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_20-ann-39" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_20/39/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_20/40> ;
+    stress:postureValue stress:Sitting .
+
+<https://example.org/trrraced-test/annotation/S_20/43> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_20-ann-43" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_20/43/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/phase/S_20/16> ;
+    stress:postureValue stress:Standing .
+
+<https://example.org/trrraced-test/annotation/S_20/44> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_20-ann-44" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_20/44/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_20/45> ;
+    stress:postureValue stress:Standing .
+
+<https://example.org/trrraced-test/annotation/S_20/45> a stress:AnnotationRecording,
+        stress:CommentAnnotation ;
+    dcterms:identifier "S_20-ann-45" ;
+    time:hasTime <https://example.org/trrraced-test/annotation/S_20/45/hasTime> ;
+    stress:afterCompletion false ;
+    stress:annotationType stress:Comment ;
+    stress:commentText "voice is a little bit low, seems a bit unsure/nervous" ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_20/46> .
+
+<https://example.org/trrraced-test/annotation/S_20/46> a stress:AnnotationRecording,
+        stress:CommentAnnotation ;
+    dcterms:identifier "S_20-ann-46" ;
+    time:hasTime <https://example.org/trrraced-test/annotation/S_20/46/hasTime> ;
+    stress:afterCompletion false ;
+    stress:annotationType stress:Comment ;
+    stress:commentText "playing with hands" ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_20/47> .
+
+<https://example.org/trrraced-test/annotation/S_20/47> a stress:AnnotationRecording,
+        stress:CommentAnnotation ;
+    dcterms:identifier "S_20-ann-47" ;
+    time:hasTime <https://example.org/trrraced-test/annotation/S_20/47/hasTime> ;
+    stress:afterCompletion false ;
+    stress:annotationType stress:Comment ;
+    stress:commentText "staring into distance" ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_20/48> .
+
+<https://example.org/trrraced-test/annotation/S_20/48> a stress:AnnotationRecording,
+        stress:CommentAnnotation ;
+    dcterms:identifier "S_20-ann-48" ;
+    time:hasTime <https://example.org/trrraced-test/annotation/S_20/48/hasTime> ;
+    stress:afterCompletion false ;
+    stress:annotationType stress:Comment ;
+    stress:commentText "question" ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_20/49> .
+
+<https://example.org/trrraced-test/annotation/S_20/49> a stress:AnnotationRecording,
+        stress:CommentAnnotation ;
+    dcterms:identifier "S_20-ann-49" ;
+    time:hasTime <https://example.org/trrraced-test/annotation/S_20/49/hasTime> ;
+    stress:afterCompletion false ;
+    stress:annotationType stress:Comment ;
+    stress:commentText "*question for the participant" ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_20/50> .
+
+<https://example.org/trrraced-test/annotation/S_20/52> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_20-ann-52" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_20/52/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/phase/S_20/18> ;
+    stress:postureValue stress:Sitting .
+
+<https://example.org/trrraced-test/annotation/S_20/53> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_20-ann-53" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_20/53/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/phase/S_20/19> ;
+    stress:postureValue stress:Sitting .
+
+<https://example.org/trrraced-test/annotation/S_20/54> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_20-ann-54" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_20/54/interval> ;
+    stress:postureValue stress:Sitting .
+
+<https://example.org/trrraced-test/annotation/S_20/6> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_20-ann-06" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_20/6/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/phase/S_20/4> ;
+    stress:postureValue stress:Standing .
+
+<https://example.org/trrraced-test/annotation/S_20/7> a stress:AnnotationRecording,
+        stress:PostureAnnotation ;
+    dcterms:identifier "S_20-ann-07" ;
+    stress:annotationType stress:Posture ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/annotation/S_20/7/interval> ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_20/8> ;
+    stress:postureValue stress:Standing .
+
+<https://example.org/trrraced-test/annotation/S_20/8> a stress:AnnotationRecording,
+        stress:CommentAnnotation ;
+    dcterms:identifier "S_20-ann-08" ;
+    dcterms:subject ex:TaskMistake ;
+    time:hasTime <https://example.org/trrraced-test/annotation/S_20/8/hasTime> ;
+    stress:afterCompletion false ;
+    stress:annotationType stress:Comment ;
+    stress:commentText "Mistake" ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_20/9> .
+
+<https://example.org/trrraced-test/annotation/S_20/9> a stress:AnnotationRecording,
+        stress:CommentAnnotation ;
+    dcterms:identifier "S_20-ann-09" ;
+    dcterms:subject ex:TaskMistake ;
+    time:hasTime <https://example.org/trrraced-test/annotation/S_20/9/hasTime> ;
+    stress:afterCompletion false ;
+    stress:annotationType stress:Comment ;
+    stress:commentText "Mistake" ;
+    stress:nextInTimeline <https://example.org/trrraced-test/annotation/S_20/10> .
+
+<https://example.org/trrraced-test/document/ethicalReview> a schema1:MediaObject,
+        stress:EthicalReview ;
+    rdfs:label "Ethical review" ;
+    dcterms:identifier "ethicalReview" ;
+    dcterms:references "/api/ethical-review-files/3841f1205dec13b47037b95275556444030a20b2acecfd687485c7854f1f615b.pdf"^^xsd:anyURI ;
+    schema1:contentUrl "/api/ethical-review-files/3841f1205dec13b47037b95275556444030a20b2acecfd687485c7854f1f615b.pdf"^^xsd:anyURI ;
+    schema1:encodingFormat "application/pdf" .
+
+<https://example.org/trrraced-test/sensor/DEV-001/SEN-001> a sosa:Sensor ;
+    rdfs:label "PPG (green/red/infrared)" ;
+    dcterms:identifier "SEN-001" ;
+    stress:samplingFrequency <https://example.org/trrraced-test/sensor/DEV-001/SEN-001/rate> ;
+    stress:sensorPlacement "wrist non-dominant hand" .
+
+ex:SyntheticSignal a skos:Concept ;
+    skos:prefLabel "Synthetic signal"@en .
+
+<https://example.org/trrraced-test/stimulus/MentalArithmetic> a stress:Stimulus ;
+    rdfs:label "CognitiveStress" ;
+    dcterms:description "The mental arithmetic task was adapted from the TSST to elicit cognitive stress. Participants repeatedly subtracted 13 from an arbitrary four-digit starting number (e.g., 2037) until they reached or approached zero. Following a mistake, an audible signal prompted them to restart from the initial number. The participants also performed the task in front of a camera and microphone." ;
+    dcterms:identifier "MentalArithmetic" ;
+    dcterms:references "DOI: https://doi.org/10.1159/000119004" ;
+    stress:buzzerEnabled true ;
+    stress:hasLocation "Room C" ;
+    stress:hasPlannedDuration "PT5M"^^xsd:duration ;
+    stress:targetsConstruct <https://example.org/trrraced-test/target/MentalArithmetic> .
+
+<https://example.org/trrraced-test/stimulus/PhysicalActivity> a stress:Stimulus ;
+    rdfs:label "PhysicalActivity" ;
+    dcterms:description "The physical task was designed to elicit a physiological stress response through exercise. Participants spent 10 minutes on a treadmill, beginning with a warm-up and progressing through successively faster speeds, with each pace maintained for two minutes. Speed levels from 3 to 10 km/h." ;
+    dcterms:identifier "PhysicalActivity" ;
+    dcterms:references "DOI: 10.1109/SiPS.2016.27, DOI: https://dl.acm.org/doi/full/10.1145/3716553.3754337" ;
+    stress:buzzerEnabled false ;
+    stress:hasLocation "Room B" ;
+    stress:hasPlannedDuration "PT10M"^^xsd:duration ;
+    stress:targetsConstruct <https://example.org/trrraced-test/target/PhysicalActivity> .
+
+<https://example.org/trrraced-test/stimulus/PhysicalAndCognitive> a stress:Stimulus ;
+    rdfs:label "PhysicalAndCognitiveStress" ;
+    dcterms:description "The combined task is designed to increase cognitive and coordination demands during physical activity. This task addresses a challenge in stress recognition posed by the concurrent presence of physical activity and cognitive stress. Participants completed a task-switching version of the Stroop test while walking on a treadmill at speeds of 3 and 4 km/h." ;
+    dcterms:identifier "PhysicalAndCognitive" ;
+    dcterms:references "DOI: https://doi.org/10.3389/fnins.2020.542934" ;
+    stress:buzzerEnabled false ;
+    stress:hasLocation "Room B" ;
+    stress:hasPlannedDuration "PT5M"^^xsd:duration ;
+    stress:targetsConstruct <https://example.org/trrraced-test/target/PhysicalAndCognitive> .
+
+<https://example.org/trrraced-test/stimulus/PublicSpeaking> a stress:Stimulus ;
+    rdfs:label "SocioEvaluativeStress" ;
+    dcterms:description "The public speaking task was adapted from the Trier Social Stress Test to elicit socio-evaluative stress. To simulate a job interview, participants were given five minutes to present their skills they had developed during their studies, as well as their personal strengths and weaknesses in regard of their prospective future employments. In the standard TSST, participants deliver their speech in front of an evaluative panel. In our setup, participants delivered their speech in front of the experiment supervisors and were told that the psychology department would evaluate their performance later. In this regard, a camera and a microphone were placed in the room to reinforce the expectation of being evaluated. The recordings were deleted after each session." ;
+    dcterms:identifier "PublicSpeaking" ;
+    dcterms:references "DOI: https://doi.org/10.1159/000119004" ;
+    stress:buzzerEnabled false ;
+    stress:hasLocation "Room C" ;
+    stress:hasPlannedDuration "PT5M"^^xsd:duration ;
+    stress:targetsConstruct <https://example.org/trrraced-test/target/PublicSpeaking> .
+
+<https://example.org/trrraced-test/cycle/S_15/1> a stress:StimulusCycle ;
+    stress:cycleNumber "1"^^xsd:positiveInteger .
+
+<https://example.org/trrraced-test/cycle/S_15/2> a stress:StimulusCycle ;
+    stress:cycleNumber "2"^^xsd:positiveInteger .
+
+<https://example.org/trrraced-test/cycle/S_15/3> a stress:StimulusCycle ;
+    stress:cycleNumber "3"^^xsd:positiveInteger .
+
+<https://example.org/trrraced-test/cycle/S_15/4> a stress:StimulusCycle ;
+    stress:cycleNumber "4"^^xsd:positiveInteger .
+
+<https://example.org/trrraced-test/cycle/S_20/1> a stress:StimulusCycle ;
+    stress:cycleNumber "1"^^xsd:positiveInteger .
+
+<https://example.org/trrraced-test/cycle/S_20/2> a stress:StimulusCycle ;
+    stress:cycleNumber "2"^^xsd:positiveInteger .
+
+<https://example.org/trrraced-test/cycle/S_20/3> a stress:StimulusCycle ;
+    stress:cycleNumber "3"^^xsd:positiveInteger .
+
+<https://example.org/trrraced-test/cycle/S_20/4> a stress:StimulusCycle ;
+    stress:cycleNumber "4"^^xsd:positiveInteger .
+
+ex:TaskMistake a skos:Concept ;
+    skos:prefLabel "Task mistake"@en .
+
+<https://example.org/trrraced-test/instrument/SR-004> a stress:SelfReportInstrument ;
+    rdfs:label "SelfAssessmentManikins" ;
+    dcterms:identifier "SR-004" ;
+    dcterms:references "doi: 10.1016/0005-7916(94)90063-9" ;
+    stress:hasSelfReportName "SelfAssessmentManikins" ;
+    stress:hasSelfReportReference "doi: 10.1016/0005-7916(94)90063-9" .
+
+<https://example.org/trrraced-test/participant/S_15> a stress:Participant ;
+    dcterms:identifier "S_15" ;
+    stress:ageYears "21"^^xsd:positiveInteger ;
+    stress:bodyHeight <https://example.org/trrraced-test/participant/S_15/heightCm> ;
+    stress:bodyMass <https://example.org/trrraced-test/participant/S_15/weightKg> ;
+    stress:gender "Female" ;
+    stress:hairDensity "Low" ;
+    stress:occupation "Student" ;
+    stress:skinColorDescription "Fitzpatrick III" .
+
+<https://example.org/trrraced-test/participant/S_20> a stress:Participant ;
+    dcterms:identifier "S_20" ;
+    stress:ageYears "25"^^xsd:positiveInteger ;
+    stress:bodyHeight <https://example.org/trrraced-test/participant/S_20/heightCm> ;
+    stress:bodyMass <https://example.org/trrraced-test/participant/S_20/weightKg> ;
+    stress:gender "Male" ;
+    stress:hairDensity "Low" ;
+    stress:occupation "Student" ;
+    stress:skinColorDescription "Fitzpatrick III" .
+
+<https://example.org/trrraced-test/session/S_15> a stress:ExperimentalSession ;
+    dcterms:identifier "VitaStress-S_15" ;
+    stress:briefingCompleted true ;
+    stress:debriefingCompleted true ;
+    stress:hasAnnotationRecording <https://example.org/trrraced-test/annotation/S_15/1>,
+        <https://example.org/trrraced-test/annotation/S_15/10>,
+        <https://example.org/trrraced-test/annotation/S_15/11>,
+        <https://example.org/trrraced-test/annotation/S_15/12>,
+        <https://example.org/trrraced-test/annotation/S_15/13>,
+        <https://example.org/trrraced-test/annotation/S_15/14>,
+        <https://example.org/trrraced-test/annotation/S_15/15>,
+        <https://example.org/trrraced-test/annotation/S_15/16>,
+        <https://example.org/trrraced-test/annotation/S_15/17>,
+        <https://example.org/trrraced-test/annotation/S_15/18>,
+        <https://example.org/trrraced-test/annotation/S_15/19>,
+        <https://example.org/trrraced-test/annotation/S_15/2>,
+        <https://example.org/trrraced-test/annotation/S_15/20>,
+        <https://example.org/trrraced-test/annotation/S_15/21>,
+        <https://example.org/trrraced-test/annotation/S_15/22>,
+        <https://example.org/trrraced-test/annotation/S_15/23>,
+        <https://example.org/trrraced-test/annotation/S_15/24>,
+        <https://example.org/trrraced-test/annotation/S_15/25>,
+        <https://example.org/trrraced-test/annotation/S_15/26>,
+        <https://example.org/trrraced-test/annotation/S_15/27>,
+        <https://example.org/trrraced-test/annotation/S_15/28>,
+        <https://example.org/trrraced-test/annotation/S_15/29>,
+        <https://example.org/trrraced-test/annotation/S_15/3>,
+        <https://example.org/trrraced-test/annotation/S_15/30>,
+        <https://example.org/trrraced-test/annotation/S_15/31>,
+        <https://example.org/trrraced-test/annotation/S_15/32>,
+        <https://example.org/trrraced-test/annotation/S_15/33>,
+        <https://example.org/trrraced-test/annotation/S_15/34>,
+        <https://example.org/trrraced-test/annotation/S_15/35>,
+        <https://example.org/trrraced-test/annotation/S_15/36>,
+        <https://example.org/trrraced-test/annotation/S_15/37>,
+        <https://example.org/trrraced-test/annotation/S_15/38>,
+        <https://example.org/trrraced-test/annotation/S_15/39>,
+        <https://example.org/trrraced-test/annotation/S_15/4>,
+        <https://example.org/trrraced-test/annotation/S_15/40>,
+        <https://example.org/trrraced-test/annotation/S_15/41>,
+        <https://example.org/trrraced-test/annotation/S_15/42>,
+        <https://example.org/trrraced-test/annotation/S_15/43>,
+        <https://example.org/trrraced-test/annotation/S_15/44>,
+        <https://example.org/trrraced-test/annotation/S_15/45>,
+        <https://example.org/trrraced-test/annotation/S_15/46>,
+        <https://example.org/trrraced-test/annotation/S_15/47>,
+        <https://example.org/trrraced-test/annotation/S_15/5>,
+        <https://example.org/trrraced-test/annotation/S_15/6>,
+        <https://example.org/trrraced-test/annotation/S_15/7>,
+        <https://example.org/trrraced-test/annotation/S_15/8>,
+        <https://example.org/trrraced-test/annotation/S_15/9> ;
+    stress:hasEthicalReview <https://example.org/trrraced-test/document/ethicalReview> ;
+    stress:hasIntervention <https://example.org/trrraced-test/phase/S_15/1>,
+        <https://example.org/trrraced-test/phase/S_15/10>,
+        <https://example.org/trrraced-test/phase/S_15/11>,
+        <https://example.org/trrraced-test/phase/S_15/12>,
+        <https://example.org/trrraced-test/phase/S_15/13>,
+        <https://example.org/trrraced-test/phase/S_15/14>,
+        <https://example.org/trrraced-test/phase/S_15/15>,
+        <https://example.org/trrraced-test/phase/S_15/16>,
+        <https://example.org/trrraced-test/phase/S_15/17>,
+        <https://example.org/trrraced-test/phase/S_15/18>,
+        <https://example.org/trrraced-test/phase/S_15/19>,
+        <https://example.org/trrraced-test/phase/S_15/2>,
+        <https://example.org/trrraced-test/phase/S_15/3>,
+        <https://example.org/trrraced-test/phase/S_15/4>,
+        <https://example.org/trrraced-test/phase/S_15/5>,
+        <https://example.org/trrraced-test/phase/S_15/6>,
+        <https://example.org/trrraced-test/phase/S_15/7>,
+        <https://example.org/trrraced-test/phase/S_15/8>,
+        <https://example.org/trrraced-test/phase/S_15/9> ;
+    stress:hasParticipant <https://example.org/trrraced-test/participant/S_15> ;
+    stress:hasSessionStatus stress:Complete ;
+    stress:hasSignalRecording <https://example.org/trrraced-test/recording/S_15/hr>,
+        <https://example.org/trrraced-test/recording/S_15/ppg> ;
+    stress:hasStimulusCycle <https://example.org/trrraced-test/cycle/S_15/1>,
+        <https://example.org/trrraced-test/cycle/S_15/2>,
+        <https://example.org/trrraced-test/cycle/S_15/3>,
+        <https://example.org/trrraced-test/cycle/S_15/4> ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/session/S_15/interval> ;
+    stress:separateBaselineReport true .
+
+<https://example.org/trrraced-test/session/S_20> a stress:ExperimentalSession ;
+    dcterms:identifier "VitaStress-S_20" ;
+    stress:hasAnnotationRecording <https://example.org/trrraced-test/annotation/S_20/1>,
+        <https://example.org/trrraced-test/annotation/S_20/10>,
+        <https://example.org/trrraced-test/annotation/S_20/11>,
+        <https://example.org/trrraced-test/annotation/S_20/12>,
+        <https://example.org/trrraced-test/annotation/S_20/13>,
+        <https://example.org/trrraced-test/annotation/S_20/14>,
+        <https://example.org/trrraced-test/annotation/S_20/15>,
+        <https://example.org/trrraced-test/annotation/S_20/16>,
+        <https://example.org/trrraced-test/annotation/S_20/17>,
+        <https://example.org/trrraced-test/annotation/S_20/18>,
+        <https://example.org/trrraced-test/annotation/S_20/19>,
+        <https://example.org/trrraced-test/annotation/S_20/2>,
+        <https://example.org/trrraced-test/annotation/S_20/20>,
+        <https://example.org/trrraced-test/annotation/S_20/21>,
+        <https://example.org/trrraced-test/annotation/S_20/22>,
+        <https://example.org/trrraced-test/annotation/S_20/23>,
+        <https://example.org/trrraced-test/annotation/S_20/24>,
+        <https://example.org/trrraced-test/annotation/S_20/25>,
+        <https://example.org/trrraced-test/annotation/S_20/26>,
+        <https://example.org/trrraced-test/annotation/S_20/27>,
+        <https://example.org/trrraced-test/annotation/S_20/28>,
+        <https://example.org/trrraced-test/annotation/S_20/29>,
+        <https://example.org/trrraced-test/annotation/S_20/3>,
+        <https://example.org/trrraced-test/annotation/S_20/30>,
+        <https://example.org/trrraced-test/annotation/S_20/31>,
+        <https://example.org/trrraced-test/annotation/S_20/32>,
+        <https://example.org/trrraced-test/annotation/S_20/33>,
+        <https://example.org/trrraced-test/annotation/S_20/34>,
+        <https://example.org/trrraced-test/annotation/S_20/35>,
+        <https://example.org/trrraced-test/annotation/S_20/36>,
+        <https://example.org/trrraced-test/annotation/S_20/37>,
+        <https://example.org/trrraced-test/annotation/S_20/38>,
+        <https://example.org/trrraced-test/annotation/S_20/39>,
+        <https://example.org/trrraced-test/annotation/S_20/4>,
+        <https://example.org/trrraced-test/annotation/S_20/40>,
+        <https://example.org/trrraced-test/annotation/S_20/41>,
+        <https://example.org/trrraced-test/annotation/S_20/42>,
+        <https://example.org/trrraced-test/annotation/S_20/43>,
+        <https://example.org/trrraced-test/annotation/S_20/44>,
+        <https://example.org/trrraced-test/annotation/S_20/45>,
+        <https://example.org/trrraced-test/annotation/S_20/46>,
+        <https://example.org/trrraced-test/annotation/S_20/47>,
+        <https://example.org/trrraced-test/annotation/S_20/48>,
+        <https://example.org/trrraced-test/annotation/S_20/49>,
+        <https://example.org/trrraced-test/annotation/S_20/5>,
+        <https://example.org/trrraced-test/annotation/S_20/50>,
+        <https://example.org/trrraced-test/annotation/S_20/51>,
+        <https://example.org/trrraced-test/annotation/S_20/52>,
+        <https://example.org/trrraced-test/annotation/S_20/53>,
+        <https://example.org/trrraced-test/annotation/S_20/54>,
+        <https://example.org/trrraced-test/annotation/S_20/6>,
+        <https://example.org/trrraced-test/annotation/S_20/7>,
+        <https://example.org/trrraced-test/annotation/S_20/8>,
+        <https://example.org/trrraced-test/annotation/S_20/9> ;
+    stress:hasEthicalReview <https://example.org/trrraced-test/document/ethicalReview> ;
+    stress:hasIntervention <https://example.org/trrraced-test/phase/S_20/1>,
+        <https://example.org/trrraced-test/phase/S_20/10>,
+        <https://example.org/trrraced-test/phase/S_20/11>,
+        <https://example.org/trrraced-test/phase/S_20/12>,
+        <https://example.org/trrraced-test/phase/S_20/13>,
+        <https://example.org/trrraced-test/phase/S_20/14>,
+        <https://example.org/trrraced-test/phase/S_20/15>,
+        <https://example.org/trrraced-test/phase/S_20/16>,
+        <https://example.org/trrraced-test/phase/S_20/17>,
+        <https://example.org/trrraced-test/phase/S_20/18>,
+        <https://example.org/trrraced-test/phase/S_20/19>,
+        <https://example.org/trrraced-test/phase/S_20/2>,
+        <https://example.org/trrraced-test/phase/S_20/3>,
+        <https://example.org/trrraced-test/phase/S_20/4>,
+        <https://example.org/trrraced-test/phase/S_20/5>,
+        <https://example.org/trrraced-test/phase/S_20/6>,
+        <https://example.org/trrraced-test/phase/S_20/7>,
+        <https://example.org/trrraced-test/phase/S_20/8>,
+        <https://example.org/trrraced-test/phase/S_20/9> ;
+    stress:hasParticipant <https://example.org/trrraced-test/participant/S_20> ;
+    stress:hasSessionStatus stress:Complete ;
+    stress:hasSignalRecording <https://example.org/trrraced-test/recording/S_20/hr>,
+        <https://example.org/trrraced-test/recording/S_20/ppg> ;
+    stress:hasStimulusCycle <https://example.org/trrraced-test/cycle/S_20/1>,
+        <https://example.org/trrraced-test/cycle/S_20/2>,
+        <https://example.org/trrraced-test/cycle/S_20/3>,
+        <https://example.org/trrraced-test/cycle/S_20/4> ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/session/S_20/interval> ;
+    stress:separateBaselineReport true .
+

@@ -1,0 +1,376 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ex: <https://example.org/trrraced-test/> .
+@prefix qudt: <http://qudt.org/schema/qudt/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema1: <http://schema.org/> .
+@prefix stress: <https://www.w3id.org/TRRRACED-O#> .
+@prefix time: <http://www.w3.org/2006/time#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://example.org/trrraced-test/phase/S_15/13> stress:recordsSelfReport <https://example.org/trrraced-test/sam/S_15/13> .
+
+<https://example.org/trrraced-test/phase/S_15/17> stress:recordsSelfReport <https://example.org/trrraced-test/sam/S_15/17> .
+
+<https://example.org/trrraced-test/phase/S_15/2> stress:recordsSelfReport <https://example.org/trrraced-test/sam/S_15/2> .
+
+<https://example.org/trrraced-test/phase/S_15/5> stress:recordsSelfReport <https://example.org/trrraced-test/sam/S_15/5> .
+
+<https://example.org/trrraced-test/phase/S_15/9> stress:recordsSelfReport <https://example.org/trrraced-test/sam/S_15/9> .
+
+<https://example.org/trrraced-test/phase/S_20/13> stress:recordsSelfReport <https://example.org/trrraced-test/sam/S_20/13> .
+
+<https://example.org/trrraced-test/phase/S_20/17> stress:recordsSelfReport <https://example.org/trrraced-test/sam/S_20/17> .
+
+<https://example.org/trrraced-test/phase/S_20/2> stress:recordsSelfReport <https://example.org/trrraced-test/sam/S_20/2> .
+
+<https://example.org/trrraced-test/phase/S_20/5> stress:recordsSelfReport <https://example.org/trrraced-test/sam/S_20/5> .
+
+<https://example.org/trrraced-test/phase/S_20/9> stress:recordsSelfReport <https://example.org/trrraced-test/sam/S_20/9> .
+
+<https://example.org/trrraced-test/session/S_15> stress:hasSelfReport <https://example.org/trrraced-test/sam/S_15/13>,
+        <https://example.org/trrraced-test/sam/S_15/17>,
+        <https://example.org/trrraced-test/sam/S_15/2>,
+        <https://example.org/trrraced-test/sam/S_15/5>,
+        <https://example.org/trrraced-test/sam/S_15/9> ;
+    stress:hasSignalRecording <https://example.org/trrraced-test/recording/S_15/acc>,
+        <https://example.org/trrraced-test/recording/S_15/eda> .
+
+<https://example.org/trrraced-test/session/S_20> stress:hasSelfReport <https://example.org/trrraced-test/sam/S_20/13>,
+        <https://example.org/trrraced-test/sam/S_20/17>,
+        <https://example.org/trrraced-test/sam/S_20/2>,
+        <https://example.org/trrraced-test/sam/S_20/5>,
+        <https://example.org/trrraced-test/sam/S_20/9> ;
+    stress:hasSignalRecording <https://example.org/trrraced-test/recording/S_20/acc>,
+        <https://example.org/trrraced-test/recording/S_20/eda> .
+
+<https://example.org/trrraced-test/recording/S_15/acc> a stress:SignalRecording ;
+    rdfs:label "Synthetic ACC" ;
+    dcterms:identifier "S_15-acc" ;
+    dcterms:relation <https://example.org/trrraced-test/sensor/DEV-001/SEN-002> ;
+    dcterms:subject ex:SyntheticSignal ;
+    schema1:encoding <https://example.org/trrraced-test/recording/S_15/acc/csv> ;
+    stress:actualSamplingFrequency <https://example.org/trrraced-test/recording/S_15/acc/rate> ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/recording/S_15/acc/interval> .
+
+<https://example.org/trrraced-test/recording/S_15/acc/csv> schema1:contentUrl <data/id_229c4597-3da2-5c6e-a91f-482573372203/229c4597-3da2-5c6e-a91f-482573372203_acc.csv> ;
+    schema1:encodingFormat "text/csv" .
+
+<https://example.org/trrraced-test/recording/S_15/acc/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/recording/S_15/acc/interval/start> ;
+    time:hasEnd <https://example.org/trrraced-test/recording/S_15/acc/interval/end> .
+
+<https://example.org/trrraced-test/recording/S_15/acc/interval/end> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T14:00:22.497000+00:00"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/recording/S_15/acc/interval/start> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T12:42:39.436000+00:00"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/recording/S_15/acc/rate> a qudt:QuantityValue ;
+    qudt:numericValue 32 ;
+    qudt:unit <http://qudt.org/vocab/unit/HZ> .
+
+<https://example.org/trrraced-test/recording/S_15/eda> a stress:SignalRecording ;
+    rdfs:label "Synthetic EDA" ;
+    dcterms:identifier "S_15-eda" ;
+    dcterms:relation <https://example.org/trrraced-test/sensor/DEV-001/SEN-005> ;
+    dcterms:subject ex:SyntheticSignal ;
+    schema1:encoding <https://example.org/trrraced-test/recording/S_15/eda/csv> ;
+    stress:actualSamplingFrequency <https://example.org/trrraced-test/recording/S_15/eda/rate> ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/recording/S_15/eda/interval> .
+
+<https://example.org/trrraced-test/recording/S_15/eda/csv> schema1:contentUrl <data/id_229c4597-3da2-5c6e-a91f-482573372203/229c4597-3da2-5c6e-a91f-482573372203_eda.csv> ;
+    schema1:encodingFormat "text/csv" .
+
+<https://example.org/trrraced-test/recording/S_15/eda/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/recording/S_15/eda/interval/start> ;
+    time:hasEnd <https://example.org/trrraced-test/recording/S_15/eda/interval/end> .
+
+<https://example.org/trrraced-test/recording/S_15/eda/interval/end> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T14:00:22.497000+00:00"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/recording/S_15/eda/interval/start> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-16T12:42:39.436000+00:00"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/recording/S_15/eda/rate> a qudt:QuantityValue ;
+    qudt:numericValue 4 ;
+    qudt:unit <http://qudt.org/vocab/unit/HZ> .
+
+<https://example.org/trrraced-test/recording/S_20/acc> a stress:SignalRecording ;
+    rdfs:label "Synthetic ACC" ;
+    dcterms:identifier "S_20-acc" ;
+    dcterms:relation <https://example.org/trrraced-test/sensor/DEV-001/SEN-002> ;
+    dcterms:subject ex:SyntheticSignal ;
+    schema1:encoding <https://example.org/trrraced-test/recording/S_20/acc/csv> ;
+    stress:actualSamplingFrequency <https://example.org/trrraced-test/recording/S_20/acc/rate> ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/recording/S_20/acc/interval> .
+
+<https://example.org/trrraced-test/recording/S_20/acc/csv> schema1:contentUrl <data/id_1e8ed1a2-4236-5e0a-b2a1-fc9d26d28a84/1e8ed1a2-4236-5e0a-b2a1-fc9d26d28a84_acc.csv> ;
+    schema1:encodingFormat "text/csv" .
+
+<https://example.org/trrraced-test/recording/S_20/acc/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/recording/S_20/acc/interval/start> ;
+    time:hasEnd <https://example.org/trrraced-test/recording/S_20/acc/interval/end> .
+
+<https://example.org/trrraced-test/recording/S_20/acc/interval/end> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T14:03:05.032000+00:00"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/recording/S_20/acc/interval/start> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T12:45:04.875000+00:00"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/recording/S_20/acc/rate> a qudt:QuantityValue ;
+    qudt:numericValue 32 ;
+    qudt:unit <http://qudt.org/vocab/unit/HZ> .
+
+<https://example.org/trrraced-test/recording/S_20/eda> a stress:SignalRecording ;
+    rdfs:label "Synthetic EDA" ;
+    dcterms:identifier "S_20-eda" ;
+    dcterms:relation <https://example.org/trrraced-test/sensor/DEV-001/SEN-005> ;
+    dcterms:subject ex:SyntheticSignal ;
+    schema1:encoding <https://example.org/trrraced-test/recording/S_20/eda/csv> ;
+    stress:actualSamplingFrequency <https://example.org/trrraced-test/recording/S_20/eda/rate> ;
+    stress:hasTimeInterval <https://example.org/trrraced-test/recording/S_20/eda/interval> .
+
+<https://example.org/trrraced-test/recording/S_20/eda/csv> schema1:contentUrl <data/id_1e8ed1a2-4236-5e0a-b2a1-fc9d26d28a84/1e8ed1a2-4236-5e0a-b2a1-fc9d26d28a84_eda.csv> ;
+    schema1:encodingFormat "text/csv" .
+
+<https://example.org/trrraced-test/recording/S_20/eda/interval> a time:Interval ;
+    time:hasBeginning <https://example.org/trrraced-test/recording/S_20/eda/interval/start> ;
+    time:hasEnd <https://example.org/trrraced-test/recording/S_20/eda/interval/end> .
+
+<https://example.org/trrraced-test/recording/S_20/eda/interval/end> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T14:03:05.032000+00:00"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/recording/S_20/eda/interval/start> a time:Instant ;
+    time:inXSDDateTimeStamp "2026-11-25T12:45:04.875000+00:00"^^xsd:dateTimeStamp .
+
+<https://example.org/trrraced-test/recording/S_20/eda/rate> a qudt:QuantityValue ;
+    qudt:numericValue 4 ;
+    qudt:unit <http://qudt.org/vocab/unit/HZ> .
+
+<https://example.org/trrraced-test/sam/S_15/13/arousal> a stress:SelfReportResponse ;
+    rdf:value 7 ;
+    stress:respondsTo <https://example.org/trrraced-test/sam/item/arousal> .
+
+<https://example.org/trrraced-test/sam/S_15/13/dominance> a stress:SelfReportResponse ;
+    rdf:value 3 ;
+    stress:respondsTo <https://example.org/trrraced-test/sam/item/dominance> .
+
+<https://example.org/trrraced-test/sam/S_15/13/pleasure> a stress:SelfReportResponse ;
+    rdf:value 3 ;
+    stress:respondsTo <https://example.org/trrraced-test/sam/item/pleasure> .
+
+<https://example.org/trrraced-test/sam/S_15/17/arousal> a stress:SelfReportResponse ;
+    rdf:value 8 ;
+    stress:respondsTo <https://example.org/trrraced-test/sam/item/arousal> .
+
+<https://example.org/trrraced-test/sam/S_15/17/dominance> a stress:SelfReportResponse ;
+    rdf:value 4 ;
+    stress:respondsTo <https://example.org/trrraced-test/sam/item/dominance> .
+
+<https://example.org/trrraced-test/sam/S_15/17/pleasure> a stress:SelfReportResponse ;
+    rdf:value 4 ;
+    stress:respondsTo <https://example.org/trrraced-test/sam/item/pleasure> .
+
+<https://example.org/trrraced-test/sam/S_15/2/arousal> a stress:SelfReportResponse ;
+    rdf:value 2 ;
+    stress:respondsTo <https://example.org/trrraced-test/sam/item/arousal> .
+
+<https://example.org/trrraced-test/sam/S_15/2/dominance> a stress:SelfReportResponse ;
+    rdf:value 7 ;
+    stress:respondsTo <https://example.org/trrraced-test/sam/item/dominance> .
+
+<https://example.org/trrraced-test/sam/S_15/2/pleasure> a stress:SelfReportResponse ;
+    rdf:value 7 ;
+    stress:respondsTo <https://example.org/trrraced-test/sam/item/pleasure> .
+
+<https://example.org/trrraced-test/sam/S_15/5/arousal> a stress:SelfReportResponse ;
+    rdf:value 6 ;
+    stress:respondsTo <https://example.org/trrraced-test/sam/item/arousal> .
+
+<https://example.org/trrraced-test/sam/S_15/5/dominance> a stress:SelfReportResponse ;
+    rdf:value 4 ;
+    stress:respondsTo <https://example.org/trrraced-test/sam/item/dominance> .
+
+<https://example.org/trrraced-test/sam/S_15/5/pleasure> a stress:SelfReportResponse ;
+    rdf:value 4 ;
+    stress:respondsTo <https://example.org/trrraced-test/sam/item/pleasure> .
+
+<https://example.org/trrraced-test/sam/S_15/9/arousal> a stress:SelfReportResponse ;
+    rdf:value 6 ;
+    stress:respondsTo <https://example.org/trrraced-test/sam/item/arousal> .
+
+<https://example.org/trrraced-test/sam/S_15/9/dominance> a stress:SelfReportResponse ;
+    rdf:value 5 ;
+    stress:respondsTo <https://example.org/trrraced-test/sam/item/dominance> .
+
+<https://example.org/trrraced-test/sam/S_15/9/pleasure> a stress:SelfReportResponse ;
+    rdf:value 5 ;
+    stress:respondsTo <https://example.org/trrraced-test/sam/item/pleasure> .
+
+<https://example.org/trrraced-test/sam/S_20/13/arousal> a stress:SelfReportResponse ;
+    rdf:value 7 ;
+    stress:respondsTo <https://example.org/trrraced-test/sam/item/arousal> .
+
+<https://example.org/trrraced-test/sam/S_20/13/dominance> a stress:SelfReportResponse ;
+    rdf:value 6 ;
+    stress:respondsTo <https://example.org/trrraced-test/sam/item/dominance> .
+
+<https://example.org/trrraced-test/sam/S_20/13/pleasure> a stress:SelfReportResponse ;
+    rdf:value 6 ;
+    stress:respondsTo <https://example.org/trrraced-test/sam/item/pleasure> .
+
+<https://example.org/trrraced-test/sam/S_20/17/arousal> a stress:SelfReportResponse ;
+    rdf:value 6 ;
+    stress:respondsTo <https://example.org/trrraced-test/sam/item/arousal> .
+
+<https://example.org/trrraced-test/sam/S_20/17/dominance> a stress:SelfReportResponse ;
+    rdf:value 5 ;
+    stress:respondsTo <https://example.org/trrraced-test/sam/item/dominance> .
+
+<https://example.org/trrraced-test/sam/S_20/17/pleasure> a stress:SelfReportResponse ;
+    rdf:value 4 ;
+    stress:respondsTo <https://example.org/trrraced-test/sam/item/pleasure> .
+
+<https://example.org/trrraced-test/sam/S_20/2/arousal> a stress:SelfReportResponse ;
+    rdf:value 3 ;
+    stress:respondsTo <https://example.org/trrraced-test/sam/item/arousal> .
+
+<https://example.org/trrraced-test/sam/S_20/2/dominance> a stress:SelfReportResponse ;
+    rdf:value 8 ;
+    stress:respondsTo <https://example.org/trrraced-test/sam/item/dominance> .
+
+<https://example.org/trrraced-test/sam/S_20/2/pleasure> a stress:SelfReportResponse ;
+    rdf:value 7 ;
+    stress:respondsTo <https://example.org/trrraced-test/sam/item/pleasure> .
+
+<https://example.org/trrraced-test/sam/S_20/5/arousal> a stress:SelfReportResponse ;
+    rdf:value 7 ;
+    stress:respondsTo <https://example.org/trrraced-test/sam/item/arousal> .
+
+<https://example.org/trrraced-test/sam/S_20/5/dominance> a stress:SelfReportResponse ;
+    rdf:value 4 ;
+    stress:respondsTo <https://example.org/trrraced-test/sam/item/dominance> .
+
+<https://example.org/trrraced-test/sam/S_20/5/pleasure> a stress:SelfReportResponse ;
+    rdf:value 3 ;
+    stress:respondsTo <https://example.org/trrraced-test/sam/item/pleasure> .
+
+<https://example.org/trrraced-test/sam/S_20/9/arousal> a stress:SelfReportResponse ;
+    rdf:value 8 ;
+    stress:respondsTo <https://example.org/trrraced-test/sam/item/arousal> .
+
+<https://example.org/trrraced-test/sam/S_20/9/dominance> a stress:SelfReportResponse ;
+    rdf:value 3 ;
+    stress:respondsTo <https://example.org/trrraced-test/sam/item/dominance> .
+
+<https://example.org/trrraced-test/sam/S_20/9/pleasure> a stress:SelfReportResponse ;
+    rdf:value 4 ;
+    stress:respondsTo <https://example.org/trrraced-test/sam/item/pleasure> .
+
+<https://example.org/trrraced-test/sam/S_15/13> a stress:SelfReport ;
+    dcterms:subject ex:SyntheticSelfReport ;
+    stress:assessesIntervention <https://example.org/trrraced-test/phase/S_15/12> ;
+    stress:hasResponse <https://example.org/trrraced-test/sam/S_15/13/arousal>,
+        <https://example.org/trrraced-test/sam/S_15/13/dominance>,
+        <https://example.org/trrraced-test/sam/S_15/13/pleasure> ;
+    stress:reportedBy <https://example.org/trrraced-test/participant/S_15> ;
+    stress:usesInstrument <https://example.org/trrraced-test/instrument/SR-004> .
+
+<https://example.org/trrraced-test/sam/S_15/17> a stress:SelfReport ;
+    dcterms:subject ex:SyntheticSelfReport ;
+    stress:assessesIntervention <https://example.org/trrraced-test/phase/S_15/16> ;
+    stress:hasResponse <https://example.org/trrraced-test/sam/S_15/17/arousal>,
+        <https://example.org/trrraced-test/sam/S_15/17/dominance>,
+        <https://example.org/trrraced-test/sam/S_15/17/pleasure> ;
+    stress:reportedBy <https://example.org/trrraced-test/participant/S_15> ;
+    stress:usesInstrument <https://example.org/trrraced-test/instrument/SR-004> .
+
+<https://example.org/trrraced-test/sam/S_15/2> a stress:SelfReport ;
+    dcterms:subject ex:SyntheticSelfReport ;
+    stress:assessesIntervention <https://example.org/trrraced-test/phase/S_15/1> ;
+    stress:hasResponse <https://example.org/trrraced-test/sam/S_15/2/arousal>,
+        <https://example.org/trrraced-test/sam/S_15/2/dominance>,
+        <https://example.org/trrraced-test/sam/S_15/2/pleasure> ;
+    stress:reportedBy <https://example.org/trrraced-test/participant/S_15> ;
+    stress:usesInstrument <https://example.org/trrraced-test/instrument/SR-004> .
+
+<https://example.org/trrraced-test/sam/S_15/5> a stress:SelfReport ;
+    dcterms:subject ex:SyntheticSelfReport ;
+    stress:assessesIntervention <https://example.org/trrraced-test/phase/S_15/4> ;
+    stress:hasResponse <https://example.org/trrraced-test/sam/S_15/5/arousal>,
+        <https://example.org/trrraced-test/sam/S_15/5/dominance>,
+        <https://example.org/trrraced-test/sam/S_15/5/pleasure> ;
+    stress:reportedBy <https://example.org/trrraced-test/participant/S_15> ;
+    stress:usesInstrument <https://example.org/trrraced-test/instrument/SR-004> .
+
+<https://example.org/trrraced-test/sam/S_15/9> a stress:SelfReport ;
+    dcterms:subject ex:SyntheticSelfReport ;
+    stress:assessesIntervention <https://example.org/trrraced-test/phase/S_15/8> ;
+    stress:hasResponse <https://example.org/trrraced-test/sam/S_15/9/arousal>,
+        <https://example.org/trrraced-test/sam/S_15/9/dominance>,
+        <https://example.org/trrraced-test/sam/S_15/9/pleasure> ;
+    stress:reportedBy <https://example.org/trrraced-test/participant/S_15> ;
+    stress:usesInstrument <https://example.org/trrraced-test/instrument/SR-004> .
+
+<https://example.org/trrraced-test/sam/S_20/13> a stress:SelfReport ;
+    dcterms:subject ex:SyntheticSelfReport ;
+    stress:assessesIntervention <https://example.org/trrraced-test/phase/S_20/12> ;
+    stress:hasResponse <https://example.org/trrraced-test/sam/S_20/13/arousal>,
+        <https://example.org/trrraced-test/sam/S_20/13/dominance>,
+        <https://example.org/trrraced-test/sam/S_20/13/pleasure> ;
+    stress:reportedBy <https://example.org/trrraced-test/participant/S_20> ;
+    stress:usesInstrument <https://example.org/trrraced-test/instrument/SR-004> .
+
+<https://example.org/trrraced-test/sam/S_20/17> a stress:SelfReport ;
+    dcterms:subject ex:SyntheticSelfReport ;
+    stress:assessesIntervention <https://example.org/trrraced-test/phase/S_20/16> ;
+    stress:hasResponse <https://example.org/trrraced-test/sam/S_20/17/arousal>,
+        <https://example.org/trrraced-test/sam/S_20/17/dominance>,
+        <https://example.org/trrraced-test/sam/S_20/17/pleasure> ;
+    stress:reportedBy <https://example.org/trrraced-test/participant/S_20> ;
+    stress:usesInstrument <https://example.org/trrraced-test/instrument/SR-004> .
+
+<https://example.org/trrraced-test/sam/S_20/2> a stress:SelfReport ;
+    dcterms:subject ex:SyntheticSelfReport ;
+    stress:assessesIntervention <https://example.org/trrraced-test/phase/S_20/1> ;
+    stress:hasResponse <https://example.org/trrraced-test/sam/S_20/2/arousal>,
+        <https://example.org/trrraced-test/sam/S_20/2/dominance>,
+        <https://example.org/trrraced-test/sam/S_20/2/pleasure> ;
+    stress:reportedBy <https://example.org/trrraced-test/participant/S_20> ;
+    stress:usesInstrument <https://example.org/trrraced-test/instrument/SR-004> .
+
+<https://example.org/trrraced-test/sam/S_20/5> a stress:SelfReport ;
+    dcterms:subject ex:SyntheticSelfReport ;
+    stress:assessesIntervention <https://example.org/trrraced-test/phase/S_20/4> ;
+    stress:hasResponse <https://example.org/trrraced-test/sam/S_20/5/arousal>,
+        <https://example.org/trrraced-test/sam/S_20/5/dominance>,
+        <https://example.org/trrraced-test/sam/S_20/5/pleasure> ;
+    stress:reportedBy <https://example.org/trrraced-test/participant/S_20> ;
+    stress:usesInstrument <https://example.org/trrraced-test/instrument/SR-004> .
+
+<https://example.org/trrraced-test/sam/S_20/9> a stress:SelfReport ;
+    dcterms:subject ex:SyntheticSelfReport ;
+    stress:assessesIntervention <https://example.org/trrraced-test/phase/S_20/8> ;
+    stress:hasResponse <https://example.org/trrraced-test/sam/S_20/9/arousal>,
+        <https://example.org/trrraced-test/sam/S_20/9/dominance>,
+        <https://example.org/trrraced-test/sam/S_20/9/pleasure> ;
+    stress:reportedBy <https://example.org/trrraced-test/participant/S_20> ;
+    stress:usesInstrument <https://example.org/trrraced-test/instrument/SR-004> .
+
+<https://example.org/trrraced-test/instrument/SR-004> stress:hasQuestionnaireItem <https://example.org/trrraced-test/sam/item/arousal>,
+        <https://example.org/trrraced-test/sam/item/dominance>,
+        <https://example.org/trrraced-test/sam/item/pleasure> .
+
+<https://example.org/trrraced-test/sam/item/arousal> a stress:QuestionnaireItem ;
+    rdfs:label "arousal" ;
+    dcterms:identifier "arousal" .
+
+<https://example.org/trrraced-test/sam/item/dominance> a stress:QuestionnaireItem ;
+    rdfs:label "dominance" ;
+    dcterms:identifier "dominance" .
+
+<https://example.org/trrraced-test/sam/item/pleasure> a stress:QuestionnaireItem ;
+    rdfs:label "pleasure" ;
+    dcterms:identifier "pleasure" .
+
