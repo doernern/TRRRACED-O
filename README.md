@@ -12,7 +12,12 @@ TRRRACED-O is an ontology for the semantic representation and annotation of expe
 * Real-time annotation — Support timestamped annotations of body positions, task errors, unexpected events, and free-text observations.
 * Temporal modelling — Represent instantaneous events and time intervals using OWL-Time.
 * Physiological signal integration — Link sensor recordings to experimental sessions and temporally associated interventions and annotations.
-* Self-report integration — Represent questionnaires, individual items, and participant responses in their experimental context
+* Self-report integration — Represent questionnaires, individual items, and participant responses in their experimental context.
+
+## Annotation framework
+
+The framework provides a browser interface for annotating experimental sessions
+and saving them as RDF in GraphDB. [Setup and test instructions](framework/README.md).
 
 ## Documentation
 
